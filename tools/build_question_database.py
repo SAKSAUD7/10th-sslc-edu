@@ -285,3 +285,4 @@ stats = dict(papers=N_ALL, records=len(records), questions=len({(r['year'], r['q
              ap=len(ap), exact=len(exact_rows), similar=len(sim_rows), concepts=len(concept_rows))
 json.dump(stats, open(f'{ROOT}/09_SOURCE_REGISTER/stats.json', 'w'), indent=1) if os.path.isdir(f'{ROOT}/09_SOURCE_REGISTER') else None
 print(json.dumps(stats))
+json.dump(PAPERS, open(f'{ROOT}/09_SOURCE_REGISTER/papers_meta.json', 'w'), indent=1)

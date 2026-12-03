@@ -1,0 +1,119 @@
+part,chapter_no,chapter,example_no,first_line,printed_page,pdf_page
+Part 1,1,Real Numbers,1,"Consider the numbers 4n, where n is a natural number. Check whether",4,16
+Part 1,1,Real Numbers,2,Find the LCM and HCF of 6 and 20 by the prime factorisation method.,4,16
+Part 1,1,Real Numbers,3,"Find the HCF of 96 and 404 by the prime factorisation method. Hence,",4,16
+Part 1,1,Real Numbers,4,"Find the HCF and LCM of 6, 72 and 120, using the prime factorisation",5,17
+Part 1,1,Real Numbers,5,Prove that 3 is irrational.,7,19
+Part 1,1,Real Numbers,6,Show that 5 – 3 is irrational.,8,20
+Part 1,1,Real Numbers,7,Show that 3 2 is irrational.,8,20
+Part 1,2,Polynomials,1,"Look at the graphs in Fig. 2.9 given below. Each is the graph of y = p(x),",17,29
+Part 1,2,Polynomials,2,"Find the zeroes of the quadratic polynomial x2 + 7x + 10, and verify the",20,32
+Part 1,2,Polynomials,3,Find the zeroes of the polynomial x2 – 3 and verify the relationship,20,32
+Part 1,2,Polynomials,4,"Find a quadratic polynomial, the sum and product of whose zeroes are",21,33
+Part 1,2,Polynomials,5,"* : Verify that 3, –1,  are the zeroes of the cubic polynomial",22,34
+Part 1,3,Pair of Linear Equations in Two Variables,1,Check graphically whether the pair of equations,26,38
+Part 1,3,Pair of Linear Equations in Two Variables,2,"Graphically, find whether the following pair of equations has no solution,",27,39
+Part 1,3,Pair of Linear Equations in Two Variables,3,Champa went to a ‘Sale’ to purchase some pants and skirts. When her,27,39
+Part 1,3,Pair of Linear Equations in Two Variables,4,Solve the following pair of equations by substitution method:,30,42
+Part 1,3,Pair of Linear Equations in Two Variables,5,"Solve the following question—Aftab tells his daughter, “Seven years",31,43
+Part 1,3,Pair of Linear Equations in Two Variables,6,In a shop the cost of 2 pencils and 3 erasers is `9 and the cost of 4,32,44
+Part 1,3,Pair of Linear Equations in Two Variables,7,Two rails are represented by the equations,32,44
+Part 1,3,Pair of Linear Equations in Two Variables,8,The ratio of incomes of two persons is 9 : 7 and the ratio of their,34,46
+Part 1,3,Pair of Linear Equations in Two Variables,9,Use elimination method to find all possible solutions of the following pair,35,47
+Part 1,3,Pair of Linear Equations in Two Variables,10,The sum of a two-digit number and the number obtained by reversing,35,47
+Part 1,4,Quadratic Equations,1,Represent the following situations mathematically:,39,51
+Part 1,4,Quadratic Equations,2,Check whether the following are quadratic equations:,40,52
+Part 1,4,Quadratic Equations,3,"Find the roots of the equation 2x2 – 5x + 3 = 0, by factorisation.",42,54
+Part 1,4,Quadratic Equations,4,Find the roots of the quadratic equation 6x2 – x – 2 = 0.,43,55
+Part 1,4,Quadratic Equations,5,Find the roots of the quadratic equation 3 x2  2 6 x  2  0 .,43,55
+Part 1,4,Quadratic Equations,6,Find the dimensions of the prayer hall discussed in Section 4.1.,44,56
+Part 1,4,Quadratic Equations,7,"Find the discriminant of the quadratic equation 2x2 – 4x + 3 = 0, and",45,57
+Part 1,4,Quadratic Equations,8,A pole has to be erected at a point on the boundary of a circular park of,45,57
+Part 1,4,Quadratic Equations,9,Find the discriminant of the equation 3x2 – 2x + = 0 and hence find the,46,58
+Part 1,5,Arithmetic Progressions,1,"For the AP : , ,– ,– , . . ., write the first term a and the",53,65
+Part 1,5,Arithmetic Progressions,2,"Which of the following list of numbers form an AP? If they form an AP,",53,65
+Part 1,5,Arithmetic Progressions,3,"Find the 10th term of the AP : 2, 7, 12, . . .",57,69
+Part 1,5,Arithmetic Progressions,4,"Which term of the AP : 21, 18, 15, . . . is – 81? Also, is any term 0? Give",57,69
+Part 1,5,Arithmetic Progressions,5,Determine the AP whose 3rd term is 5 and the 7th term is 9.,57,69
+Part 1,5,Arithmetic Progressions,6,"Check whether 301 is a term of the list of numbers 5, 11, 17, 23, . . .",58,70
+Part 1,5,Arithmetic Progressions,7,How many two-digit numbers are divisible by 3?,58,70
+Part 1,5,Arithmetic Progressions,8,Find the 11th term from the last term (towards the first term) of the,58,70
+Part 1,5,Arithmetic Progressions,9,A sum of ` 1000 is invested at 8% simple interest per year. Calculate the,59,71
+Part 1,5,Arithmetic Progressions,10,"In a flower bed, there are 23 rose plants in the first row, 21 in the",60,72
+Part 1,5,Arithmetic Progressions,11,"Find the sum of the first 22 terms of the AP : 8, 3, –2, . . .",64,76
+Part 1,5,Arithmetic Progressions,12,"If the sum of the first 14 terms of an AP is 1050 and its first term is 10,",64,76
+Part 1,5,Arithmetic Progressions,13,"How many terms of the AP : 24, 21, 18, . . . must be taken so that their",65,77
+Part 1,5,Arithmetic Progressions,14,Find the sum of :,65,77
+Part 1,5,Arithmetic Progressions,15,Find the sum of first 24 terms of the list of numbers whose nth term is,66,78
+Part 1,5,Arithmetic Progressions,16,A manufacturer of TV sets produced 600 sets in the third year and 700,66,78
+Part 1,6,Triangles,1,If a line intersects sides AB and AC of a  ABC at D and E respectively,81,93
+Part 1,6,Triangles,2,ABCD is a trapezium with AB || DC. E,82,94
+Part 1,6,Triangles,3,"In Fig. 6.16, = and  PST =",82,94
+Part 1,6,Triangles,4,"In Fig. 6.29, if PQ || RS, prove that  POQ ~  SOR.",90,102
+Part 1,6,Triangles,5,Observe Fig. 6.30 and then find  P.,90,102
+Part 1,6,Triangles,6,"In Fig. 6.31,",91,103
+Part 1,6,Triangles,7,A girl of height 90 cm is,91,103
+Part 1,6,Triangles,8,"In Fig. 6.33, CM and RN are",92,104
+Part 1,7,Coordinate Geometry,1,"Do the points (3, 2), (–2, –3) and (2, 3) form a triangle? If so, name the",101,113
+Part 1,7,Coordinate Geometry,2,"Show that the points (1, 7), (4, 2), (–1, –1) and (– 4, 4) are the vertices",102,114
+Part 1,7,Coordinate Geometry,3,Fig. 7.6 shows the,102,114
+Part 1,7,Coordinate Geometry,4,"Find a relation between x and y such that the point (x , y) is equidistant",103,115
+Part 1,7,Coordinate Geometry,5,Find a point on the y-axis which,103,115
+Part 1,7,Coordinate Geometry,6,Find the coordinates of the point which divides the line segment joining,107,119
+Part 1,7,Coordinate Geometry,7,"In what ratio does the point (– 4, 6) divide the line segment joining the",107,119
+Part 1,7,Coordinate Geometry,8,"Find the coordinates of the points of trisection (i.e., points dividing in",108,120
+Part 1,7,Coordinate Geometry,9,Find the ratio in which the y-axis divides the line segment joining the,109,121
+Part 1,7,Coordinate Geometry,10,"If the points A(6, 1), B(8, 2), C(9, 4) and D(p, 3) are the vertices of a",109,121
+Part 2,8,Introduction to Trigonometry,1,"Given tan A = , find the other",6,10
+Part 2,8,Introduction to Trigonometry,2,If  B and  Q are,6,10
+Part 2,8,Introduction to Trigonometry,3,"Consider  ACB, right-angled at C, in",7,11
+Part 2,8,Introduction to Trigonometry,4,"In a right triangle ABC, right-angled at B,",8,12
+Part 2,8,Introduction to Trigonometry,5,"In  OPQ, right-angled at P,",8,12
+Part 2,8,Introduction to Trigonometry,6,"In  ABC, right-angled at B,",13,17
+Part 2,8,Introduction to Trigonometry,7,"In  PQR, right - angled at",14,18
+Part 2,8,Introduction to Trigonometry,8,"If sin (A – B) = , cos (A + B) = , 0° < A + B  90°, A > B, find A",14,18
+Part 2,8,Introduction to Trigonometry,9,"Express the ratios cos A, tan A and sec A in terms of sin A.",17,21
+Part 2,8,Introduction to Trigonometry,10,Prove that sec A (1 – sin A)(sec A + tan A) = 1.,17,21
+Part 2,8,Introduction to Trigonometry,11,Prove that ,18,22
+Part 2,8,Introduction to Trigonometry,12,Prove that ,18,22
+Part 2,9,Some Applications of Trigonometry,1,"A tower stands vertically on the ground. From a point on the ground,",23,27
+Part 2,9,Some Applications of Trigonometry,2,An electrician has to repair an,24,28
+Part 2,9,Some Applications of Trigonometry,3,An observer 1.5 m tall is 28.5 m away,25,29
+Part 2,9,Some Applications of Trigonometry,4,From a point P on the ground the angle of elevation of the top of a 10 m,25,29
+Part 2,9,Some Applications of Trigonometry,5,The shadow of a tower standing,26,30
+Part 2,9,Some Applications of Trigonometry,6,The angles of depression of the top and the bottom of an 8 m tall building,27,31
+Part 2,9,Some Applications of Trigonometry,7,"From a point on a bridge across a river, the angles of depression of",28,32
+Part 2,10,Circles,1,"Prove that in two concentric circles,",37,41
+Part 2,10,Circles,2,Two tangents TP and TQ are drawn,38,42
+Part 2,10,Circles,3,PQ is a chord of length 8 cm of a,38,42
+Part 2,11,Areas Related to Circles,1,Find the area of the sector of a circle,44,48
+Part 2,11,Areas Related to Circles,2,Find the area of the segment AYB,45,49
+Part 2,12,Surface Areas and Volumes,1,Rasheed got a playing top (lattu) as his,51,55
+Part 2,12,Surface Areas and Volumes,2,The decorative block shown,52,56
+Part 2,12,Surface Areas and Volumes,3,A wooden toy rocket is in the,53,57
+Part 2,12,Surface Areas and Volumes,4,Mayank made a bird-bath for his garden,54,58
+Part 2,12,Surface Areas and Volumes,5,Shanta runs an industry in,55,59
+Part 2,12,Surface Areas and Volumes,6,A juice seller was serving his,56,60
+Part 2,12,Surface Areas and Volumes,7,A solid toy is in the form of a,57,61
+Part 2,13,Statistics,1,The marks obtained by 30 students of Class X of a certain school in a,60,64
+Part 2,13,Statistics,2,The table below gives the percentage distribution of female teachers in,66,70
+Part 2,13,Statistics,3,The distribution below shows the number of wickets taken by bowlers in,68,72
+Part 2,13,Statistics,4,The wickets taken by a bowler in 10 cricket matches are as follows:,71,75
+Part 2,13,Statistics,5,A survey conducted on 20 households in a locality by a group of students,72,76
+Part 2,13,Statistics,6,The marks distribution of 30 students in a mathematics examination are,73,77
+Part 2,13,Statistics,7,A survey regarding the heights (in cm) of 51 girls of Class X of a school,82,86
+Part 2,13,Statistics,8,"The median of the following data is 525. Find the values of x and y, if the",83,87
+Part 2,14,Probability,1,Find the probability of getting a head when a coin is tossed once. Also,92,96
+Part 2,14,Probability,2,"A bag contains a red ball, a blue ball and a yellow ball, all the balls being",92,96
+Part 2,14,Probability,2,", all the three events, Y, B and R are elementary events.",93,97
+Part 2,14,Probability,3,Suppose we throw a die once. (i) What is the probability of getting a,93,97
+Part 2,14,Probability,4,One card is drawn from a well-shuffled deck of 52 cards. Calculate the,95,99
+Part 2,14,Probability,5,"Two players, Sangeeta and Reshma, play a tennis match. It is known",96,100
+Part 2,14,Probability,6,Savita and Hamida are friends. What is the probability that both will,96,100
+Part 2,14,Probability,7,There are 40 students in Class X of a school of whom 25 are girls and 15,97,101
+Part 2,14,Probability,8,"A box contains 3 blue, 2 white, and 4 red marbles. If a marble is drawn",97,101
+Part 2,14,Probability,9,"Harpreet tosses two different coins simultaneously (say, one is of ` 1",98,102
+Part 2,14,Probability,10,"* : In a musical chair game, the person playing the music has been",98,102
+Part 2,14,Probability,11,* : A missing helicopter is reported to have crashed somewhere in the,99,103
+Part 2,14,Probability,12,"A carton consists of 100 shirts of which 88 are good, 8 have minor",100,104
+Part 2,14,Probability,13,"Two dice, one blue and one grey, are thrown at the same time. Write",100,104

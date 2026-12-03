@@ -1,0 +1,370 @@
+{
+ "pdf": "2025/SSLC_2025_Maths_81E_QP.pdf",
+ "year": "2025",
+ "session": "Main",
+ "pages": 16,
+ "questions": [
+  {
+   "q_no": 1,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "LCM of 2 and 3 is (A) 2 (B) 3 (C) 5 (D) 6",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 2,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "If the lines represented by the equations a1x + b1y + c1 = 0 and a 2 x + b 2y + c 2 = 0 are coincident, then the correct relation is a1 b1 c1 a1 b1 (A) = = (B) ≠ a2 b2 c2 a2 b2 a1 b1 c1 a1 b1 c1 (C) = ≠ (D) ≠ = a2 b2 c2 a2 b2 c2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 3,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "The quadratic equation in the following is (A) x 3 − 6x (B) p ( x ) = x 2 + 7x (C) 3x = 9 (D) x 2 + 3x + 4 = 0",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 4,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "In the following, the shapes which are always similar, are (A) any two equilateral triangles (B) square and rectangle (C) square and rhombus (D) any two trapeziums",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 5,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "The volume of a sphere of radius ‘r’ units is 2 4 (A) π r 3 cubic units (B) π r 3 cubic units 3 3 1 3 (C) π r 3 cubic units (D) π r 3 cubic units 3 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 6,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "The distance of a point P ( x, y ) from the origin is (A) x2 − y2 (B) x +y (C) x2 + y2 (D) x −y",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 7,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "The common difference of the arithmetic progression – 1, – 3, – 5 ... is (A) –1 (B) 2 (C) –2 (D) 3",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 8,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "In the given figure ‘O’ is the centre of the circle and the length of the arc APB is 4 π cm. If OB = 9 cm, then the measure of angle θ is (A) 60° (B) 80° (C) 85° (D) 70°",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 9,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 5,
+   "text": "Write the degree of a linear polynomial.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 10,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 5,
+   "text": "Write the formula to find the total surface area of a cube of edge ‘a’ units.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 11,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 5,
+   "text": "In the given frequency distribution table, write the modal class : Class-interval Frequency 1–3 4 3–5 8 5–7 2 7–9 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 12,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 5,
+   "text": "Write the probability of an impossible event.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 13,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 5,
+   "text": "How many solutions do the pair of linear equations 2x + 3y – 9 = 0 and 3x + 2y – 6 = 0 has ? (A)/101/1811 81-E",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 14,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "Write the zeroes of the polynomial y = p ( x ) in the given graph.",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 15,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "Write the roots of the quadratic equation x ( x + 2 ) = 0.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 16,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 7,
+   "text": "In the given figure, write the similarity criterion used to show that ∆ ABC ~ ∆ QRP.",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 17,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 7,
+   "text": "In the given figure, ABC = 90°. Write the values of the following : i) sin α ii) tan θ",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 18,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 8,
+   "text": "Prove that 6 + 2 is an irrational number. OR The HCF and LCM of two positive integers are respectively 4 and 60. If one of the integers is 20, then find the other integer.",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 19,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 8,
+   "text": "Solve the given pair of linear equations by elimination method : 2x + y = 10 x–y =2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 20,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 8,
+   "text": "Find the roots of the quadratic equation x 2 + 8x + 12 = 0. OR Find the discriminant of the quadratic equation x 2 + 4x + 5 = 0 and hence write the nature of the roots.",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 21,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 8,
+   "text": "Find the sum of first 20 terms of the arithmetic progression 5, 9, 13, ... using formula.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 22,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 9,
+   "text": "In the given figure, PA and PB are tangents to the circle with centre ‘O’. If PA = 4 cm and APO = 40°, then find the measure of AOB and length of PB.",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 23,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 9,
+   "text": "According to Fundamental Theorem of Arithmetic, if 40 = x y . z , then find the values of x, y and z.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 24,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 9,
+   "text": "If A ( 1, y ), B ( 4, 3 ), C ( x, 6 ) and D ( 3, 5 ) are the vertices of a parallelogram taken in an order, then find the values of x and y.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 25,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 10,
+   "text": "Find the zeroes of the quadratic polynomial p ( x ) = x 2 + 7x + 10 and verify the relationship between the zeroes and the coefficients.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 26,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 10,
+   "text": "Prove that “The tangent at any point of a circle is perpendicular to the radius through the point of contact”.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 27,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 10,
+   "text": "Prove that : cos A 1 + sin A + = 2 sec A. 1 + sin A cos A OR Find the value of :  5 cos 2 60 o + 4 sec 2 30 o − tan 2 45 o     sin2 30 o + cos 2 30 o   ",
+   "has_or_choice": true,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 28,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 10,
+   "text": "In the given figure ‘O’ is the centre of the circle of radius 21 cm. If AOB = 60°, then find the area of the segment APB. [ Take 3 = 1·73 ]",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 29,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 11,
+   "text": "Find the coordinates of a point which divides the line segment joining the points ( – 1, 7 ) and ( 4, – 3 ) internally in the ratio 2 : 3. OR Find a relation between x and y such that the point ( x, y ) is equidistant from the points ( 3, 6 ) and ( – 3, 4 )",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 30,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 11,
+   "text": "Find the mean for the following data : Class-interval Frequency 10 – 20 2 20 – 30 3 30 – 40 6 40 – 50 5 50 – 60 4 OR Find the median for the following data : Class-interval Frequency 15 – 20 4 20 – 25 5 25 – 30 10 30 – 35 5 35 – 40 6",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 31,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 12,
+   "text": "A box contains 20 cards numbered from 1 to 20. One card is drawn randomly from the box. Find the probability of getting a card bearing — i) a perfect square number ii) a number which is divisible by both 2 and 3.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 32,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 12,
+   "text": "The difference between the altitude and base of a right angled triangle is 5 cm. If the area of the triangle is 150 cm 2 , then find the base and altitude of the triangle. OR The sum of the squares of two consecutive even positive integers is 164. Find the integers.",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 33,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 12,
+   "text": "Two line segments AB and CD intersect each other at a point ‘O’. Join AC and BD such that AC || BD and prove that ∆ AOC ~ ∆ BOD.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 34,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 13,
+   "text": "Find the solution of the given pair of linear equations by graphical method : x + 2y = 8 x+y = 5",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 35,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 13,
+   "text": "Prove that “If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio”.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 36,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 13,
+   "text": "A solid consisting of a right circular cone of height 120 cm and radius 60 cm standing on a hemisphere of radius 60 cm is placed upright in a right circular cylinder full of water such that it touches the bottom as shown in the figure. If the radius of the cylinder is 60 cm and height is 180 cm, then find the volume of water left in the cylinder in terms of π. OR A solid is made of a cylinder with a hemispherical depression having the same radius ( ‘r’ cm ) as that of cylinder at the top end as shown in the figure. The volume of the hemispherical depression is 18000 π cm 3 . If the height of the cylinder is 145 cm, then find the total surface area of the solid.",
+   "has_or_choice": true,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 37,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 14,
+   "text": "An arithmetic progression consists of 16 terms. The sum of all its terms is 768. If the last term of the progression is 93, then find the arithmetic progression. Also show that the sum of all the terms of this progression is equal to 3 times the sum of first 16 odd natural numbers using formula.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 38,
+   "section": "VI",
+   "marks": 5,
+   "pdf_page": 15,
+   "text": "A pole and a tower are standing vertically on a level ground. The height of the pole is 6 m and the angle of elevation to the top of the pole from the bottom of the tower is 30°. The angle of elevation to the top of the tower from the top of the pole is 60° as shown in the figure. Find the height of the tower ( CD ). Also find the distance ( AC ) between the top of the pole and the top of the tower.",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  }
+ ]
+}

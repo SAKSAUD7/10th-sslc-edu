@@ -1,0 +1,55 @@
+part,chapter_no,section_no,section_title,printed_page,pdf_page,source,chapter
+Part 1,1,1.1,Introduction,1,13,Contents page,Real Numbers
+Part 1,1,1.2,The Fundamental Theorem of Arithmetic,2,14,Contents page,Real Numbers
+Part 1,1,1.3,Revisiting Irrational Numbers,6,18,Contents page,Real Numbers
+Part 1,1,1.4,Summary,9,21,Contents page,Real Numbers
+Part 1,2,2.1,Introduction,10,22,Contents page,Polynomials
+Part 1,2,2.2,Geometrical Meaning of the Zeroes of a Polynomial,11,23,Contents page,Polynomials
+Part 1,2,2.3,Relationship between Zeroes and Coefficients of a Polynomial,18,30,Contents page,Polynomials
+Part 1,2,2.4,Summary,23,35,Contents page,Polynomials
+Part 1,3,3.1,Introduction,24,36,Contents page,Pair of Linear Equations in Two Variables
+Part 1,3,3.2,Graphical Method of Solution of a Pair of Linear Equations,25,37,Contents page,Pair of Linear Equations in Two Variables
+Part 1,3,3.3,Algebraic Methods of Solving a Pair of Linear Equations,30,42,Contents page,Pair of Linear Equations in Two Variables
+Part 1,3,3.4,Summary,37,49,Contents page,Pair of Linear Equations in Two Variables
+Part 1,4,4.1,Introduction,38,50,Contents page,Quadratic Equations
+Part 1,4,4.2,Quadratic Equations,39,51,Contents page,Quadratic Equations
+Part 1,4,4.3,Solution of a Quadratic Equation by Factorisation,42,54,Contents page,Quadratic Equations
+Part 1,4,4.4,Nature of Roots,44,56,Contents page,Quadratic Equations
+Part 1,4,4.5,Summary,47,59,Contents page,Quadratic Equations
+Part 1,5,5.1,Introduction,48,60,Contents page,Arithmetic Progressions
+Part 1,5,5.2,Arithmetic Progressions,50,62,Contents page,Arithmetic Progressions
+Part 1,5,5.3,nth Term of an AP,55,67,Contents page,Arithmetic Progressions
+Part 1,5,5.4,Sum of First n Terms of an AP,62,74,Contents page,Arithmetic Progressions
+Part 1,5,5.5,Summary,71,83,Contents page,Arithmetic Progressions
+Part 1,6,6.1,Introduction,72,84,Contents page,Triangles
+Part 1,6,6.2,Similar Figures,73,85,Contents page,Triangles
+Part 1,6,6.3,Similarity of Triangles,78,90,Contents page,Triangles
+Part 1,6,6.4,Criteria for Similarity of Triangles,84,96,Contents page,Triangles
+Part 1,6,6.5,Summary,96,108,Contents page,Triangles
+Part 1,7,7.1,Introduction,98,110,Contents page,Coordinate Geometry
+Part 1,7,7.2,Distance Formula,99,111,Contents page,Coordinate Geometry
+Part 1,7,7.3,Section Formula,105,117,Contents page,Coordinate Geometry
+Part 1,7,7.4,Summary,111,123,Contents page,Coordinate Geometry
+Part 2,8,8.1,Introduction,1,5,Contents page,Introduction to Trigonometry
+Part 2,8,8.2,Trigonometric Ratios,2,6,Contents page,Introduction to Trigonometry
+Part 2,8,8.3,Trigonometric Ratios of Some Specific Angles,9,13,Contents page,Introduction to Trigonometry
+Part 2,8,8.4,Trigonometric Identities,16,20,Contents page,Introduction to Trigonometry
+Part 2,8,8.5,Summary,20,24,Contents page,Introduction to Trigonometry
+Part 2,9,9.1,Heights and Distances,21,25,Contents page,Some Applications of Trigonometry
+Part 2,9,9.2,Summary I,31,35,Contents page,Some Applications of Trigonometry
+Part 2,10,10.1,Introduction,32,36,Contents page,Circles
+Part 2,10,10.2,Tangent to a Circle,33,37,Contents page,Circles
+Part 2,10,10.3,Number of Tangents from a Point on a Circle,35,39,Contents page,Circles
+Part 2,10,10.4,Summary,41,45,Contents page,Circles
+Part 2,11,11.1,Areas of Sector and Segment of a Circle,42,46,Contents page,Areas Related to Circles
+Part 2,11,11.2,Summary,48,52,Contents page,Areas Related to Circles
+Part 2,12,12.1,Introduction,49,53,Contents page,Surface Areas and Volumes
+Part 2,12,12.2,Surface Area of a Combination of Solids,50,54,Contents page,Surface Areas and Volumes
+Part 2,12,12.3,Volume of a Combination of Solids,55,59,Contents page,Surface Areas and Volumes
+Part 2,12,12.4,Summary,58,62,Contents page,Surface Areas and Volumes
+Part 2,13,13.1,Introduction,59,63,Contents page,Statistics
+Part 2,13,13.2,Mean of Grouped Data,59,63,Contents page,Statistics
+Part 2,13,13.3,Mode of Grouped Data,71,75,Contents page,Statistics
+Part 2,13,13.4,Median of Grouped Data,76,80,Contents page,Statistics
+Part 2,13,13.5,Summary,88,92,Contents page,Statistics
+Part 2,14,14.2,Summary,105,109,Contents page,Probability

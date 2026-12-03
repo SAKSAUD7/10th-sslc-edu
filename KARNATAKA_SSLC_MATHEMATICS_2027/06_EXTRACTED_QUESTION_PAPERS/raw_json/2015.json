@@ -1,0 +1,418 @@
+{
+ "pdf": "2015/SSLC_2015_Maths_81E_QP.pdf",
+ "year": "2015",
+ "session": "Main",
+ "pages": 8,
+ "questions": [
+  {
+   "q_no": 1,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "By applying Euclid‘s division lemma 72 and 28 can be expressed as (A) 28 = ( 72 – 16 )  2 (B) 72 = ( 28  2 ) + 16 (C) 72 = ( 28  2 ) – 16 (D) 16 = 72 – ( 28 + 2 ).",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 2,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "A and B are two sets. If n ( A ) = 20, n ( B ) = 30 and n ( A  B ) = 40, then n ( A  B ) is equal to (A) 50 (B) 10 (C) 40 (D) 70. b a",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 3,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "If a, b and c are in Arithmetic progression then is equal to c b b (A) (B) 0 a (C) 1 (D) 2a.",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 4,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "―The occurrence of one event excludes the occurrence of other event.‖ In a random experiment of probability theory it is called (A) Complementary event (B) Impossible event (C) Mutually exclusive event (D) Certain event.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 5,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "The standard deviation of a set of scores is 1·6. The variance of these scores is (A) 0·4 (B) 1·96 (C) 0·04 (D) 2·56. 991408 RR-602 3 3",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 6,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "The product of 2 2 and 3 4 is (A) 6 (B) 8 (C) 10 (D) 12.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 7,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "In the following figure  ABC = 90° and BD  AC. If AD = 8 cm, CD = 2 cm, then the length of BD is (A) 4 cm (B) 8 cm (C) 16 cm (D) 10 cm.",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)",
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 8,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "In the following figure AB  BC and  ACB = 30°, given BC = 300 m. The length of AB is (A) 10 m (B) 100 m (C) 10 3 m (D) 100 3 m. 81-E 4 CCE RR",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)",
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 9,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "If Tn  2n  5 then find T 3 .",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 10,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "Write the degree of the polynomial 19x  3x 3  14 .",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 11,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "Rationalise the surd  5  2  to get a rational number.",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 12,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "PQ and PR are tangents to given circle as shown in the figure. If  RPQ = 90° and PQ = 8 cm, find the radius of the circle.",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)",
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 13,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "Write the ‗discriminant‘ of the equation ax 2  bx  c  0 .",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 14,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "Write the formula to find the total surface area of a right circular cylinder.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 15,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "Show that 3 + 5 is an irrational number. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 16,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "Draw Venn diagrams to illustrate the following sets : (i) ( A  B )l (ii) A l  B. 2 1 1",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 17,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "In a Harmonic Progression T5  and T11  . Find T1 . 2 12 15 n",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 18,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "If P2  90 , then find the value of n. 2",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 19,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "An unbiased cubical die whose faces are numbered 1 to 6 is rolled once. Find the probability of getting a square number on the top face. 2 991408 RR-602",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 20,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "Rationalise the denominator and simplify : 2 1 1 4  48 . 3 2",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 21,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "Find the roots of the equation x 2  7x  12  0 by using the formula. 2 OR Solve x 2  6x  7  0 by the method of completing the square.",
+   "has_or_choice": true,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 22,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "The length of a rectangular playground is 2 m longer than its breadth. If the area of the playground is 195 sq.m, find the length and breadth of the field. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 23,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "In the following figure, AC || BD and CE || DF. If OA = 12 cm, AB = 9 cm, OC = 8 cm and EF = 4·5 cm, find OE. OR If the area of two similar triangles are equal, then they are congruent. Prove. 2",
+   "has_or_choice": true,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 24,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "If 24 tan  = 7, then find (i) sin , (ii) cos . 2",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 25,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "Find the equation of a straight line having angle of inclination 60° and y-intercept 2. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 26,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "The distance between the points ( 3, 1 ) and ( 0, x ) is 5 units. Find x. 2 81-E 6 CCE RR",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 27,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 6,
+   "text": "In the given figure, AB, BC and AC are tangents to the circle at P, Q and R. If AB = AC, show that Q is the mid-point of BC. 2",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 28,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 6,
+   "text": "The radii of two circular ends of a frustum of a cone shaped dust bin are 15 cm and 8 cm. If its depth is 63 cm, find the volume of the dust bin. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 29,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 6,
+   "text": "Draw a plan for the recordings from Surveyor‘s field work book given below : 2 [ Scale : 20 m = 1 cm ] To D ( m ) 150 120 60 to C To E 60 80 30 40 to B From A",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 30,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 6,
+   "text": "Verify Euler‘s formula for the given network : 2 991408 RR-602 n Cr n",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 31,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 7,
+   "text": "Prove that  where 1≤ r ≤ n. (n  1) r Cr  1 OR A polygon has 44 diagonals. Find the number of sides of the polygon. 3",
+   "has_or_choice": true,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 32,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 7,
+   "text": "Calculate the standard deviation of the following data ( by Assumed mean method ). 3 Assumed Mean = 25 C.I. 0 — 10 10 — 20 20 — 30 30 — 40 40 — 50 f 7 10 15 8 10",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 33,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 7,
+   "text": "The polynomials P ( x ) = ax 3  3x 2  13 and g ( x ) = 2x 3  4x  a are divided by ( x – 3 ). If the remainder in each case is the same, find the value of a. OR If the quotient obtained on dividing x 4  10x 3  35x 2  50x  29 by ( x + 4 ) is x 3  ax 2  bx  6 then find a and b. Also find the remainder. ( Hint : Apply Synthetic division ) 3",
+   "has_or_choice": true,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 34,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 7,
+   "text": "In an equilateral triangle ABC, AD  BC. Prove that 5 AB 2  CD 2  AC 2 . 4 OR In  ABC, AD  BC and BD : CD = 3 : 1. Prove that   2 AB 2  AC 2  BC 2 . 3 81-E 8 CCE RR",
+   "has_or_choice": true,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 35,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 8,
+   "text": "Prove that ( sin  + cosec  ) 2 + ( cos  + sec  ) 2 = 7 + tan 2  + cot 2 . OR 1  cos  Prove that = cosec  + cot . 3 1  cos ",
+   "has_or_choice": true,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 36,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 8,
+   "text": "Prove that the tangents drawn to a circle from an external point are equal. 3",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 37,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 8,
+   "text": "The product of three consecutive terms of a geometric progression is 216 and the sum of their products taken in pairs is 156. Find the terms of the progression. OR Find three consecutive terms in an Arithmetic progression whose sum is 18 and sum of their squares is 140. 4",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 38,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 8,
+   "text": "Draw a transverse common tangent to two circles of radii 4 cm and 2 cm whose centres are 9 cm apart. Measure the length of the tangent. 4",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 39,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 8,
+   "text": "Prove that ―If two triangles are equiangular, then their corresponding sides are proportional‖. 4",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 40,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 8,
+   "text": "Solve the quadratic equation x 2  x  6  0 graphically. 4 graph 991408 RR-602",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)",
+    "refers to figure/graph not captured"
+   ]
+  }
+ ]
+}

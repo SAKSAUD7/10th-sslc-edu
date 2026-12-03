@@ -1,0 +1,362 @@
+{
+ "pdf": "2022/SSLC_2022_Maths_81E_QP.pdf",
+ "year": "2022",
+ "session": "Main",
+ "pages": 16,
+ "questions": [
+  {
+   "q_no": 1,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "The graphical representation of the pair of lines x + 2y – 4 = 0 and 2x + 4y – 12 = 0 is (A) intersecting lines (B) parallel lines (C) coincident lines (D) perpendicular lines.",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 2,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "The common difference of the Arithmetic progression 8, 5, 2, – 1, ... is (A) –3 (B) –2 (C) 3 (D) 8. RF/RR (A)-(200)-9020",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 3,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "The standard form of 2x 2 = x − 7 is (A) 2x 2 − x = − 7 (B) 2x 2 + x − 7 = 0 (C) 2x 2 − x + 7 = 0 (D) 2x 2 + x + 7 = 0 .",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 4,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "The value of cos ( 90° – 30° ) is (A) –1 1 (B) 2 (C) 0 (D) 1. 81-E 4 CCE RF & RR",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 5,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "The distance of the point P ( x, y ) from the origin is (A) x2 + y2 (B) x2 + y2 (C) x2 − y2 (D) x2 − y2 .",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 6,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "In a circle, the angle between the tangent and the radius at the point of contact is (A) 30° (B) 60° (C) 90° (D) 180°. RF/RR (A)-(200)-9020",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 7,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 5,
+   "text": "In the given figure, the volume of the frustum of a cone is (A) π ( r1 + r 2 )l (B) π ( r1 − r 2 )l 1 (C) π h ( r12 − r2 2 − r 1 r 2 ) 3 1 (D) π h ( r12 + r2 2 + r 1 r 2 ) 3",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 8,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 5,
+   "text": "Surface area of a sphere of radius ‘r’ unit is (A) π r 2 sq.units (B) 2 π r 2 sq.units (C) 3 π r 2 sq.units (D) 4 π r 2 sq.units. 81-E 6 CCE RF & RR",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 9,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "If the pair of linear equations in two variables are inconsistent, then how many solutions do they have ?",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 10,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "In an Arithmetic progression if ‘a’ is the first term and ‘d’ is the common difference, then write its n th term.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 11,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "Write the standard form of quadratic equation. sin 18 o",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 12,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "Write the value of . cos 72o",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 13,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "Write the distance of the point ( 4, 3 ) from x-axis.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 14,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "Find the median of the scores 6, 4, 2, 10 and 7.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 15,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "Write the statement of “Basic Proportionality” theorem ( Thales theorem ). RF/RR (A)-(200)-9020",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 16,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 7,
+   "text": "In the given figure, write the formula used to find the curved surface area of the cone.",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 17,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 7,
+   "text": "Solve the given pair of linear equations by Elimination method : 2x + y = 8 x – y = 1",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 18,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 7,
+   "text": "Find the 30th term of the arithmetic progression 5, 8, 11, ..... by using formula. 81-E 8 CCE RF & RR",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 19,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 8,
+   "text": "Find the sum of first 20 terms of the Arithmetic progression 10, 15, 20, .......... by using formula. OR Find the sum of first 20 positive integers using formula.",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 20,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 8,
+   "text": "Find the roots of x 2 + 5x + 2 = 0 by using quadratic formula.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 21,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 8,
+   "text": "Find the value of the discriminant and hence write the nature of roots of the quadratic equation x 2 + 4x + 4 = 0.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 22,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 8,
+   "text": "Find the distance between the points A ( 2, 6 ) and B (5, 10 ) by using distance formula. OR Find the coordinates of the mid-point of the line segment joining the points P ( 3, 4 ) and Q ( 5, 6 ) by using ‘mid-point’ formula. RF/RR (A)-(200)-9020",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 23,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 9,
+   "text": "Draw a line segment of length 10 cm and divide it in the ratio 2 : 3 by geometric construction.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 24,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 9,
+   "text": "In the given figure find the values of i) sin θ ii) tan α.",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 25,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 9,
+   "text": "The sum of first 9 terms of an Arithmetic progression is 144 and its 9th term is 28. Then find the first term and common difference of the Arithmetic progression. 81-E 10 CCE RF & RR",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 26,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 10,
+   "text": "The diagonal of a rectangular field is 60 m more than its shorter side. If the longer side is 30 m more than the shorter side, then find the sides of the field. OR In a right angled triangle, the length of the hypotenuse is 13 cm. Among the remaining two sides, the length of one side is 7 cm more than the other side. Find the sides of the triangle.",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 27,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 10,
+   "text": "Prove that ( sin A + cosec A ) 2 + ( cos A + sec A ) 2 = 7 + tan 2 A + cot 2 A. OR Prove that sec θ ( 1 – sin θ ) ( sec θ + tan θ ) = 1. RF/RR (A)-(200)-9020",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 28,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 11,
+   "text": "Find the coordinates of the point on the line segment joining the points A ( – 1, 7 ) and B ( 4, – 3 ) which divides AB internally in the ratio 2 : 3. OR Find the area of triangle PQR with vertices P ( 0, 4 ), Q ( 3, 0 ) and R ( 3, 5 ).",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 29,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 11,
+   "text": "Find the mean for the following grouped data by Direct method : Class-interval Frequency 10 — 20 2 20 — 30 3 30 — 40 5 40 — 50 7 50 — 60 3 OR 81-E 12 CCE RF & RR Find the mode for the following grouped data : Class-interval Frequency 5 — 15 3 15 — 25 4 25 — 35 8 35 — 45 7 45 — 55 3",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 30,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 12,
+   "text": "During a medical check-up of 50 students of a class, their heights were recorded as follows : Draw “less than type” ogive for the given data : Height in cm Number of students ( Cumulative frequency ) Less than 140 5 Less than 145 10 Less than 150 15 Less than 155 25 Less than 160 40 Less than 165 50 RF/RR (A)-(200)-9020",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 31,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 13,
+   "text": "Prove that “the lengths of tangents drawn from an external point to a circle are equal”.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 32,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 13,
+   "text": "Construct two tangents to a circle of radius 3 cm from a point 8 cm away from its centre.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 33,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 13,
+   "text": "The volume of a solid right circular cylinder is 2156 cm 3 . If the height of the cylinder is 14 cm, then find its curved surface area. 22 [ Take π = ] 7",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 34,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 13,
+   "text": "Find the solution of the given pair of linear equations by graphical method : x + 2y = 6 x+y= 5",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 35,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 13,
+   "text": "The angle of elevation of the top of a building from the foot of a tower is 30° and the angle of elevation of the top of the tower from the foot of the building is 60°. Both the tower and building are on the same 81-E 14 CCE RF & RR level ground. If the height of the tower is 50 m, then find the height of the building. OR As observed from the top of a 75 m high light house from the sea- level, the angles of depression of two ships are 30° and 45°. If one ship is exactly behind the other on the same side of the light house, then find the distance between the two ships. RF/RR (A)-(200)-9020",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 36,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 15,
+   "text": "Construct a triangle with sides 4·5 cm, 6 cm and 8 cm. Then 3 construct another triangle whose sides are of the corresponding 4 sides of the first triangle.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 37,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 15,
+   "text": "In the figure AXB and CYD are the arcs of two concentric circles with centre O. The length of the arc AXB is 11 cm. If OC = 7 cm and ∠ AOB = 30°, then find the area of the shaded region. 22 [ Take π = ] 7",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 38,
+   "section": "VI",
+   "marks": 5,
+   "pdf_page": 15,
+   "text": "Prove that “the ratio of the areas of two similar triangles is equal to the square of the ratio of their corresponding sides”. 81-E 16 CCE RF & RR RF/RR (A)-(200)-9020",
+   "has_or_choice": false,
+   "flags": []
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-# 360Devraise · Karnataka SSLC 10th
+# ACE · Karnataka SSLC 10th
 
 An educational video series and research for Karnataka SSLC Class 10 (2027 exam).
 

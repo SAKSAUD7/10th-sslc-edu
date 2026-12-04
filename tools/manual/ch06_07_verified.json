@@ -1,0 +1,618 @@
+{
+ "2015-Q23": {
+  "chapter": "Ch 6: Triangles",
+  "text": "In the following figure, AC || BD and CE || DF. If OA = 12 cm, AB = 9 cm, OC = 8 cm and EF = 4.5 cm, find OE.",
+  "topic": "6.3 Basic Proportionality Theorem",
+  "textbook_ref": "Theorem 6.1 (p.79–80); Examples 1–3 (p.81–82); Exercise 6.2 (p.83); Exercise 6.2 Q5–Q6 (similar figure)",
+  "answer": "OE = 6 cm",
+  "solution": "In ΔOBD, AC || BD: OA/AB = OC/CD → 12/9 = 8/CD → CD = 6. In ΔODF, CE || DF: OC/CD = OE/EF → 8/6 = OE/4.5 → OE = 6 cm."
+ },
+ "2015-Q23-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "If the area of two similar triangles are equal, then they are congruent. Prove.",
+  "topic": "Areas of similar triangles (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": ""
+ },
+ "2015-Q26": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "The distance between the points (3, 1) and (0, x) is 5 units. Find x.",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Sec 7.2 (p.99–104); Exercise 7.1 (p.104); Exercise 7.1 Q8 (p.104) is the same type",
+  "answer": "x = 5 or x = −3",
+  "solution": "(3 − 0)² + (1 − x)² = 25 → (1 − x)² = 16 → 1 − x = ±4 → x = −3 or 5."
+ },
+ "2015-Q34": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "In an equilateral triangle ABC, AD ⊥ BC. Prove that AB² + CD² = (5/4)AC².",
+  "topic": "Pythagoras theorem (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": ""
+ },
+ "2015-Q39": {
+  "chapter": "Ch 6: Triangles",
+  "text": "Prove that \"If two triangles are equiangular, then their corresponding sides are proportional\".",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "Theorem 6.3 (p.86–87); Exercise 6.3 (p.93)",
+  "answer": "Proof (Theorem 6.3)",
+  "solution": "Proof of Theorem 6.3: take ΔABC and ΔDEF with ∠A = ∠D, ∠B = ∠E, ∠C = ∠F. Cut DP = AB and DQ = AC on DE and DF. ΔABC ≅ ΔDPQ (SAS), so ∠B = ∠P = ∠E, hence PQ || EF. By BPT, DP/PE = DQ/QF, so AB/DE = AC/DF; similarly AB/DE = BC/EF."
+ },
+ "2016-Q05": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "The distance between the origin and the point (4, −3) is (A) 1 unit (B) 5 units (C) 7 units (D) −12 units",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Sec 7.2 (p.99–104); Exercise 7.1 (p.104)",
+  "answer": "(B) 5 units",
+  "solution": "√(4² + 3²) = √25 = 5."
+ },
+ "2016-Q13": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "State Pythagoras theorem.",
+  "topic": "Pythagoras theorem (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides.",
+  "solution": ""
+ },
+ "2016-Q21": {
+  "chapter": "Ch 6: Triangles",
+  "text": "In the following figure, DE || AB. If AD = 7 cm, CD = 5 cm and BC = 18 cm, find CE.",
+  "topic": "6.3 Basic Proportionality Theorem",
+  "textbook_ref": "Theorem 6.1 (p.79–80); Examples 1–3 (p.81–82); Exercise 6.2 (p.83)",
+  "answer": "CE = 7.5 cm",
+  "solution": "By BPT in ΔCAB: CD/DA = CE/EB → 5/7 = CE/(18 − CE) → 12 CE = 90 → CE = 7.5 cm."
+ },
+ "2016-Q23": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the coordinates of the mid-point of the line segment joining the points (2, 3) and (4, 7).",
+  "topic": "7.3 Section Formula (mid-point)",
+  "textbook_ref": "Mid-point formula, Sec 7.3 (p.107); Exercise 7.2 (p.110)",
+  "answer": "(3, 5)",
+  "solution": "((2 + 4)/2, (3 + 7)/2) = (3, 5)."
+ },
+ "2016-Q37": {
+  "chapter": "Ch 6: Triangles",
+  "text": "Prove that \"If two triangles are equiangular then their corresponding sides are in proportion.\"",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "Theorem 6.3 (p.86–87); Exercise 6.3 (p.93)",
+  "answer": "Proof (Theorem 6.3)",
+  "solution": "Proof of Theorem 6.3: take ΔABC and ΔDEF with ∠A = ∠D, ∠B = ∠E, ∠C = ∠F. Cut DP = AB and DQ = AC on DE and DF. ΔABC ≅ ΔDPQ (SAS), so ∠B = ∠P = ∠E, hence PQ || EF. By BPT, DP/PE = DQ/QF, so AB/DE = AC/DF; similarly AB/DE = BC/EF."
+ },
+ "2017-Q13": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "State Pythagoras theorem.",
+  "topic": "Pythagoras theorem (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides.",
+  "solution": ""
+ },
+ "2017-Q23": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Area of an equilateral triangle is given by A = (√3/4)a², where A is the area and a is the side. Find the perimeter of the triangle if A = 16√3 sq.cm.",
+  "topic": "Class 9 mensuration (not a 2026-27 Class 10 topic)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "24 cm",
+  "solution": "(√3/4)a² = 16√3 → a² = 64 → a = 8; perimeter = 24 cm."
+ },
+ "2017-Q28": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the co-ordinates of the mid-point of the line joining the points (2, 3) and (4, 7).",
+  "topic": "7.3 Section Formula (mid-point)",
+  "textbook_ref": "Mid-point formula, Sec 7.3 (p.107); Exercise 7.2 (p.110)",
+  "answer": "(3, 5)",
+  "solution": "((2 + 4)/2, (3 + 7)/2) = (3, 5)."
+ },
+ "2017-Q38": {
+  "chapter": "Ch 6: Triangles",
+  "text": "State and prove Basic proportionality (Thales) theorem.",
+  "topic": "6.3 Basic Proportionality Theorem",
+  "textbook_ref": "Theorem 6.1 (p.79–80); Examples 1–3 (p.81–82); Exercise 6.2 (p.83)",
+  "answer": "Proof (Theorem 6.1)",
+  "solution": "Proof of Theorem 6.1: join BE and CD, draw DM ⊥ AC and EN ⊥ AB. ar(ADE)/ar(BDE) = AD/DB and ar(ADE)/ar(DEC) = AE/EC. Triangles BDE and DEC are on the same base DE between the same parallels, so their areas are equal. Hence AD/DB = AE/EC."
+ },
+ "2018-Q06": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "The distance between the co-ordinates of a point (p, q) from the origin is (A) p² − q² (B) √(p² − q²) (C) √(p² + q²) (D) q² − p²",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Sec 7.2 (p.99–104); Exercise 7.1 (p.104)",
+  "answer": "(C) √(p² + q²)",
+  "solution": "Distance from (0, 0) to (p, q) = √(p² + q²)."
+ },
+ "2018-Q26-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "In ΔABC, XY || BC and XY = ½BC. If the area of ΔAXY = 10 cm², find the area of trapezium XYCB.",
+  "topic": "Areas of similar triangles (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "30 cm²",
+  "solution": "ΔAXY ~ ΔABC with ratio 1 : 2, so areas are 1 : 4; ar(ABC) = 40, trapezium = 30 cm²."
+ },
+ "2018-Q39": {
+  "chapter": "Ch 6: Triangles",
+  "text": "State and prove Basic Proportionality (Thale's) theorem.",
+  "topic": "6.3 Basic Proportionality Theorem",
+  "textbook_ref": "Theorem 6.1 (p.79–80); Examples 1–3 (p.81–82); Exercise 6.2 (p.83)",
+  "answer": "Proof (Theorem 6.1)",
+  "solution": "Proof of Theorem 6.1: join BE and CD, draw DM ⊥ AC and EN ⊥ AB. ar(ADE)/ar(BDE) = AD/DB and ar(ADE)/ar(DEC) = AE/EC. Triangles BDE and DEC are on the same base DE between the same parallels, so their areas are equal. Hence AD/DB = AE/EC."
+ },
+ "2018-Q40-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "In ΔABC, AD is drawn perpendicular to BC. If BD : CD = 3 : 1, then prove that BC² = 2(AB² − AC²).",
+  "topic": "Pythagoras theorem (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": ""
+ },
+ "2019-Q16": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "In ΔABC, AD ⊥ BC and AD² = BD × CD. Prove that AB² + AC² = (BD + CD)².",
+  "topic": "Pythagoras theorem (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": ""
+ },
+ "2019-Q17": {
+  "chapter": "Ch 6: Triangles",
+  "text": "In ΔABC, DE || BC. If AD = 5 cm, BD = 7 cm and AC = 18 cm, find the length of AE.",
+  "topic": "6.3 Basic Proportionality Theorem",
+  "textbook_ref": "Theorem 6.1 (p.79–80); Examples 1–3 (p.81–82); Exercise 6.2 (p.83)",
+  "answer": "AE = 7.5 cm",
+  "solution": "AD/DB = AE/EC → 5/7 = AE/(18 − AE) → 12 AE = 90 → AE = 7.5 cm."
+ },
+ "2019-Q17-OR": {
+  "chapter": "Ch 6: Triangles",
+  "text": "In the given figure if PQ || RS, prove that ΔPOQ ~ ΔSOR.",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "Example 4 (p.90), the same question; Exercise 6.3 (p.93)",
+  "answer": "Proof (AA)",
+  "solution": "PQ || RS, so ∠P = ∠S and ∠Q = ∠R (alternate angles); ∠POQ = ∠SOR (vertically opposite). By AA, ΔPOQ ~ ΔSOR."
+ },
+ "2019-Q21": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the co-ordinates of point which divides the line segment joining the points A(4, −3) and B(8, 5) in the ratio 3 : 1 internally.",
+  "topic": "7.3 Section Formula",
+  "textbook_ref": "Sec 7.3 (p.105–110); Exercise 7.2 (p.110)",
+  "answer": "(7, 3)",
+  "solution": "x = (3×8 + 1×4)/4 = 7; y = (3×5 + 1×(−3))/4 = 3."
+ },
+ "2019-Q35": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "The vertices of a ΔABC are A(−3, 2), B(−1, −4) and C(5, 2). If M and N are the mid-points of AB and AC respectively, show that 2MN = BC.",
+  "topic": "7.3 Section Formula (mid-point)",
+  "textbook_ref": "Mid-point formula, Sec 7.3 (p.107); Exercise 7.2 (p.110); Sec 7.2 (p.99–104); Exercise 7.1 (p.104)",
+  "answer": "Shown",
+  "solution": "M = (−2, −1), N = (1, 2). MN = √(9 + 9) = 3√2. BC = √(36 + 36) = 6√2 = 2MN."
+ },
+ "2019-Q35-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "The vertices of a ΔABC are A(−5, −1), B(3, −5), C(5, 2). Show that the area of the ΔABC is four times the area of the triangle formed by joining the mid-points of the sides of the triangle.",
+  "topic": "Area of a triangle from coordinates (not in 2026-27 Ch 7)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Shown",
+  "solution": "ar(ABC) = ½|−5(−7) + 3(3) + 5(4)| = 32; mid-points (−1, −3), (4, −1.5), (0, 0.5) give area 8."
+ },
+ "2019-Q40": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Prove that \"the ratio of the areas of two similar triangles is equal to the square of the ratio of their corresponding sides\".",
+  "topic": "Areas of similar triangles (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": ""
+ },
+ "2020-Q05": {
+  "chapter": "Ch 6: Triangles",
+  "text": "In the figure, if ΔPOQ ~ ΔSOR and PQ : RS = 1 : 2, then OP : OS is (A) 1 : 2 (B) 2 : 1 (C) 3 : 1 (D) 1 : 3",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "Sec 6.4 (p.84–92); Example 4 (p.90)",
+  "answer": "(A) 1 : 2",
+  "solution": "Corresponding sides of similar triangles are in the same ratio: OP/OS = PQ/SR = 1/2."
+ },
+ "2020-Q12": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the coordinates of the mid-point of the line joining the points (x1, y1) and (x2, y2).",
+  "topic": "7.3 Section Formula (mid-point)",
+  "textbook_ref": "Mid-point formula, Sec 7.3 (p.107); Exercise 7.2 (p.110)",
+  "answer": "((x1 + x2)/2, (y1 + y2)/2)",
+  "solution": "Mid-point formula."
+ },
+ "2020-Q13": {
+  "chapter": "Ch 6: Triangles",
+  "text": "State \"Basic proportionality theorem\".",
+  "topic": "6.3 Basic Proportionality Theorem",
+  "textbook_ref": "Theorem 6.1 (p.79–80); Examples 1–3 (p.81–82); Exercise 6.2 (p.83)",
+  "answer": "If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio.",
+  "solution": "Statement of Theorem 6.1."
+ },
+ "2020-Q22": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the distance between the points (−5, 7) and (−1, 3).",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Sec 7.2 (p.99–104); Exercise 7.1 (p.104); Exercise 7.1 Q1(iii) (p.104)",
+  "answer": "4√2 units",
+  "solution": "√((−1 + 5)² + (3 − 7)²) = √(16 + 16) = 4√2."
+ },
+ "2020-Q22-OR": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the coordinates of the point which divides the line joining the points (1, 6) and (4, 3) in the ratio 1 : 2.",
+  "topic": "7.3 Section Formula",
+  "textbook_ref": "Sec 7.3 (p.105–110); Exercise 7.2 (p.110)",
+  "answer": "(2, 5)",
+  "solution": "x = (1×4 + 2×1)/3 = 2; y = (1×3 + 2×6)/3 = 5."
+ },
+ "2020-Q23": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "The points A(1, 1), B(3, 2) and C(5, 3) cannot be the vertices of the triangle ABC. Justify.",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Sec 7.2 (p.99–104); Exercise 7.1 (p.104); Exercise 7.1 Q3 (collinearity, p.104)",
+  "answer": "They are collinear",
+  "solution": "AB = √5, BC = √5, AC = √20 = 2√5. AB + BC = AC, so the points lie on one line."
+ },
+ "2020-Q38": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "State and prove Pythagoras theorem.",
+  "topic": "Pythagoras theorem (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": ""
+ },
+ "2021-Q21": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "The formula to find the mid-point of the line segment joining the points A(x1, y1) and B(x2, y2) is (A) ((x2 + x1)/2, (y2 + y1)/2) (B) ((x2 − x1)/2, (y2 − y1)/2) (C) ((x2 + y2)/3, (x1 + y1)/3) (D) ((x2 + x1)/3, (y2 + y1)/3)",
+  "topic": "7.3 Section Formula (mid-point)",
+  "textbook_ref": "Mid-point formula, Sec 7.3 (p.107); Exercise 7.2 (p.110)",
+  "answer": "(A)",
+  "solution": "Mid-point formula."
+ },
+ "2021-Q22": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "The distance between the points (x1, y1) and (x2, y2) is (A) √((x1 − x2)² + (y1 − y2)²) (B) √((x2 − x1)² − (y2 − y1)²) (C) √((x1 + x2)² − (y1 + y2)²) (D) √((x2 + x1)² + (y2 + y1)²)",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Sec 7.2 (p.99–104); Exercise 7.1 (p.104)",
+  "answer": "(A)",
+  "solution": "Distance formula."
+ },
+ "2021-Q28": {
+  "chapter": "Ch 6: Triangles",
+  "text": "In the ΔABC, XY || BC then (A) AX/AB = AC/AY (B) AX/BX = AY/CY (C) AX/BX = XY/AY (D) AB/BX = AC/AY",
+  "topic": "6.3 Basic Proportionality Theorem",
+  "textbook_ref": "Theorem 6.1 (p.79–80); Examples 1–3 (p.81–82); Exercise 6.2 (p.83)",
+  "answer": "(B) AX/BX = AY/CY",
+  "solution": "Basic Proportionality Theorem."
+ },
+ "2021-Q29": {
+  "chapter": "Ch 6: Triangles",
+  "text": "Observe the given two triangles and then identify the length of DF in the following: (A) 6√2 cm (B) 3√2 cm (C) 4.2 cm (D) 8.4 cm [Figure: ΔABC with AB = 3.8 cm, BC = 6 cm, ∠B = 60°, AC = 3√2 cm; ΔDEF with DE = 7.6 cm, EF = 12 cm, ∠E = 60°]",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "SAS criterion, Theorem 6.5 (p.89)",
+  "answer": "(A) 6√2 cm",
+  "solution": "DE/AB = EF/BC = 2 and ∠E = ∠B, so ΔDEF ~ ΔABC (SAS). DF = 2 × AC = 6√2 cm."
+ },
+ "2022-Q05": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "The distance of the point P(x, y) from the origin is (A) √(x² + y²) (B) x² + y² (C) x² − y² (D) √(x² − y²)",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Sec 7.2 (p.99–104); Exercise 7.1 (p.104)",
+  "answer": "(A) √(x² + y²)",
+  "solution": "Distance from (0, 0)."
+ },
+ "2022-Q13": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Write the distance of the point (4, 3) from x-axis.",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Sec 7.1–7.2 (p.98–99)",
+  "answer": "3 units",
+  "solution": "The distance from the x-axis is the absolute value of the y-coordinate."
+ },
+ "2022-Q15": {
+  "chapter": "Ch 6: Triangles",
+  "text": "Write the statement of \"Basic Proportionality\" theorem (Thales theorem).",
+  "topic": "6.3 Basic Proportionality Theorem",
+  "textbook_ref": "Theorem 6.1 (p.79–80); Examples 1–3 (p.81–82); Exercise 6.2 (p.83)",
+  "answer": "If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio.",
+  "solution": "Statement of Theorem 6.1."
+ },
+ "2022-Q22": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the distance between the points A(2, 6) and B(5, 10) by using distance formula.",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Sec 7.2 (p.99–104); Exercise 7.1 (p.104)",
+  "answer": "5 units",
+  "solution": "√(3² + 4²) = 5."
+ },
+ "2022-Q22-OR": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the coordinates of the mid-point of the line segment joining the points P(3, 4) and Q(5, 6) by using 'mid-point' formula.",
+  "topic": "7.3 Section Formula (mid-point)",
+  "textbook_ref": "Mid-point formula, Sec 7.3 (p.107); Exercise 7.2 (p.110)",
+  "answer": "(4, 5)",
+  "solution": "((3 + 5)/2, (4 + 6)/2) = (4, 5)."
+ },
+ "2022-Q26-OR": {
+  "chapter": "Ch 4: Quadratic Equations",
+  "text": "In a right angled triangle, the length of the hypotenuse is 13 cm. Among the remaining two sides, the length of one side is 7 cm more than the other side. Find the sides of the triangle.",
+  "topic": "4.2/4.3 Forming and solving a quadratic equation (word problem)",
+  "textbook_ref": "Exercise 4.2 Q5 (p.44), the same problem",
+  "answer": "5 cm and 12 cm",
+  "solution": "x² + (x + 7)² = 169 → x² + 7x − 60 = 0 → (x + 12)(x − 5) = 0 → x = 5; sides 5 cm and 12 cm."
+ },
+ "2022-Q28": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the coordinates of the point on the line segment joining the points A(−1, 7) and B(4, −3) which divides AB internally in the ratio 2 : 3.",
+  "topic": "7.3 Section Formula",
+  "textbook_ref": "Exercise 7.2 Q1 (p.110), the same question",
+  "answer": "(1, 3)",
+  "solution": "x = (2×4 + 3×(−1))/5 = 1; y = (2×(−3) + 3×7)/5 = 3."
+ },
+ "2022-Q28-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Find the area of triangle PQR with vertices P(0, 4), Q(3, 0) and R(3, 5).",
+  "topic": "Area of a triangle from coordinates (not in 2026-27 Ch 7)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "7.5 sq. units",
+  "solution": "QR is vertical with length 5; the distance of P from it is 3. Area = ½ × 5 × 3 = 7.5."
+ },
+ "2022-Q38": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Prove that \"the ratio of the areas of two similar triangles is equal to the square of the ratio of their corresponding sides\".",
+  "topic": "Areas of similar triangles (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": ""
+ },
+ "2023-Q06": {
+  "chapter": "Ch 6: Triangles",
+  "text": "In the figure, if DE || BC, then the correct relation among the following is (A) AD/AB = AE/EC (B) AD/DB = EC/AE (C) AD/DB = AE/EC (D) DB/AD = AE/EC",
+  "topic": "6.3 Basic Proportionality Theorem",
+  "textbook_ref": "Theorem 6.1 (p.79–80); Examples 1–3 (p.81–82); Exercise 6.2 (p.83)",
+  "answer": "(C) AD/DB = AE/EC",
+  "solution": "Basic Proportionality Theorem."
+ },
+ "2023-Q08": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "The distance of the point (−8, 3) from the x-axis is (A) −8 units (B) 3 units (C) −3 units (D) 8 units",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Sec 7.1–7.2 (p.98–99)",
+  "answer": "(B) 3 units",
+  "solution": "Distance from the x-axis = |y| = 3."
+ },
+ "2023-Q11": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "ΔABC ~ ΔPQR. Area of the ΔABC is 64 cm² and the area of the ΔPQR is 100 cm². If AB = 8 cm, then find the length of PQ.",
+  "topic": "Areas of similar triangles (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "PQ = 10 cm",
+  "solution": "(AB/PQ)² = 64/100 → AB/PQ = 4/5 → PQ = 10 cm."
+ },
+ "2023-Q14": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the coordinates of the mid-point of the line segment joining the points (6, 3) and (4, 7).",
+  "topic": "7.3 Section Formula (mid-point)",
+  "textbook_ref": "Mid-point formula, Sec 7.3 (p.107); Exercise 7.2 (p.110)",
+  "answer": "(5, 5)",
+  "solution": "((6 + 4)/2, (3 + 7)/2) = (5, 5)."
+ },
+ "2023-Q23": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "In the given figure, ABCD is a trapezium in which AB || DC, and BC ⊥ DC. If AB = 6 cm, CD = 10 cm and AD = 5 cm, then find the distance between the parallel lines.",
+  "topic": "Pythagoras theorem (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "3 cm",
+  "solution": "Drop AE ⊥ DC: DE = 10 − 6 = 4, so AE = √(25 − 16) = 3 cm."
+ },
+ "2023-Q28-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Find the area of a triangle whose vertices are A(1, −1), B(−4, 6) and C(−3, −5).",
+  "topic": "Area of a triangle from coordinates (not in 2026-27 Ch 7)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "24 sq. units",
+  "solution": "½|1(6 + 5) + (−4)(−5 + 1) + (−3)(−1 − 6)| = ½|11 + 16 + 21| = 24."
+ },
+ "2023-Q36": {
+  "chapter": "Ch 6: Triangles",
+  "text": "Prove that \"If in two triangles, corresponding angles are equal, then their corresponding sides are in the same ratio (or proportion) and hence the two triangles are similar\".",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "Theorem 6.3 (p.86–87); Exercise 6.3 (p.93)",
+  "answer": "Proof (Theorem 6.3)",
+  "solution": "Proof of Theorem 6.3: take ΔABC and ΔDEF with ∠A = ∠D, ∠B = ∠E, ∠C = ∠F. Cut DP = AB and DQ = AC on DE and DF. ΔABC ≅ ΔDPQ (SAS), so ∠B = ∠P = ∠E, hence PQ || EF. By BPT, DP/PE = DQ/QF, so AB/DE = AC/DF; similarly AB/DE = BC/EF."
+ },
+ "2024-Q09": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "In the figure, ΔADE ~ ΔABC and DE : BC = 2 : 3. Find Area of ΔADE : Area of ΔABC.",
+  "topic": "Areas of similar triangles (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "4 : 9",
+  "solution": "Ratio of areas = (2/3)² = 4/9."
+ },
+ "2024-Q22": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the coordinates of the point P and Q in the given graph and hence find the length of PQ using distance formula. [Graph: P(1, 1), Q(5, 4)]",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Sec 7.2 (p.99–104); Exercise 7.1 (p.104)",
+  "answer": "P(1, 1), Q(5, 4), PQ = 5 units",
+  "solution": "PQ = √(4² + 3²) = 5."
+ },
+ "2024-Q22-OR": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the coordinates of the point which divides the line segment joining the points (4, −3) and (8, 5) in the ratio 3 : 1 internally.",
+  "topic": "7.3 Section Formula",
+  "textbook_ref": "Sec 7.3 (p.105–110); Exercise 7.2 (p.110)",
+  "answer": "(7, 3)",
+  "solution": "x = (24 + 4)/4 = 7; y = (15 − 3)/4 = 3. (Same as 2019 Q21.)"
+ },
+ "2024-Q27": {
+  "chapter": "Ch 6: Triangles",
+  "text": "'D' is a point on the side BC of a ΔABC such that ∠ADC = ∠BAC. Then prove that CA² = CB · CD.",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "Exercise 6.3 Q13 (p.95), the same question",
+  "answer": "Proof (AA)",
+  "solution": "In ΔADC and ΔBAC: ∠ADC = ∠BAC and ∠C is common, so ΔADC ~ ΔBAC (AA). Hence CA/CB = CD/CA → CA² = CB · CD."
+ },
+ "2024-Q27-OR": {
+  "chapter": "Ch 6: Triangles",
+  "text": "In the figure, ΔABC and ΔAMP are right angled triangles, right angled at B and M respectively. Then prove that CA/PA = BC/MP.",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "Exercise 6.3 Q9 (p.94), the same question",
+  "answer": "Proof (AA)",
+  "solution": "∠B = ∠M = 90° and ∠A is common, so ΔABC ~ ΔAMP (AA). Hence CA/PA = BC/MP."
+ },
+ "2024-Q31": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "In the figure, ABC is a triangle whose vertices are A(x, 10), B(2, 2) and C(12, 2). If Q(9, 6) is the mid-point of AC and area of ΔAPQ is 12 cm², then find the area of quadrilateral PBCQ.",
+  "topic": "7.3 Section Formula (mid-point)",
+  "textbook_ref": "Mid-point formula, Sec 7.3 (p.107); Exercise 7.2 (p.110); area of ΔABC from base and height",
+  "answer": "x = 6; area of PBCQ = 28 cm²",
+  "solution": "Mid-point of AC: (x + 12)/2 = 9 → x = 6. BC = 10 and the height from A(6, 10) to BC (y = 2) is 8, so ar(ABC) = ½ × 10 × 8 = 40. ar(PBCQ) = 40 − 12 = 28 cm²."
+ },
+ "2024-Q37": {
+  "chapter": "Ch 6: Triangles",
+  "text": "Prove: \"Basic proportionality theorem\" or \"Thales theorem\".",
+  "topic": "6.3 Basic Proportionality Theorem",
+  "textbook_ref": "Theorem 6.1 (p.79–80); Examples 1–3 (p.81–82); Exercise 6.2 (p.83)",
+  "answer": "Proof (Theorem 6.1)",
+  "solution": "Proof of Theorem 6.1: join BE and CD, draw DM ⊥ AC and EN ⊥ AB. ar(ADE)/ar(BDE) = AD/DB and ar(ADE)/ar(DEC) = AE/EC. Triangles BDE and DEC are on the same base DE between the same parallels, so their areas are equal. Hence AD/DB = AE/EC."
+ },
+ "2025-Q04": {
+  "chapter": "Ch 6: Triangles",
+  "text": "In the following, the shapes which are always similar, are (A) any two equilateral triangles (B) square and rectangle (C) square and rhombus (D) any two trapeziums",
+  "topic": "6.2 Similar Figures",
+  "textbook_ref": "Sec 6.2 (p.73–77); Exercise 6.1 (p.77)",
+  "answer": "(A) any two equilateral triangles",
+  "solution": "All angles are 60° and the sides are in one ratio."
+ },
+ "2025-Q06": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "The distance of a point P(x, y) from the origin is (A) √(x² − y²) (B) √(x + y) (C) √(x² + y²) (D) √(x − y)",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Sec 7.2 (p.99–104); Exercise 7.1 (p.104)",
+  "answer": "(C) √(x² + y²)",
+  "solution": "Distance from (0, 0)."
+ },
+ "2025-Q16": {
+  "chapter": "Ch 6: Triangles",
+  "text": "In the given figure, write the similarity criterion used to show that ΔABC ~ ΔQRP. [Figure: AB = 2, BC = 2.5, CA = 3; QR = 4, RP = 5, PQ = 6]",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "Theorem 6.4 SSS (p.87); Exercise 6.3 Q1 (p.93)",
+  "answer": "SSS similarity criterion",
+  "solution": "AB/QR = 2/4, BC/RP = 2.5/5, CA/PQ = 3/6; all equal 1/2."
+ },
+ "2025-Q24": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "If A(1, y), B(4, 3), C(x, 6) and D(3, 5) are the vertices of a parallelogram taken in an order, then find the values of x and y.",
+  "topic": "7.3 Section Formula (mid-point)",
+  "textbook_ref": "Exercise 7.2 Q6 (p.110), the same type",
+  "answer": "x = 6, y = 2",
+  "solution": "Diagonals bisect each other: mid-point of AC = mid-point of BD = (3.5, 4). (1 + x)/2 = 3.5 → x = 6; (y + 6)/2 = 4 → y = 2."
+ },
+ "2025-Q29": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the coordinates of a point which divides the line segment joining the points (−1, 7) and (4, −3) internally in the ratio 2 : 3.",
+  "topic": "7.3 Section Formula",
+  "textbook_ref": "Exercise 7.2 Q1 (p.110), the same question",
+  "answer": "(1, 3)",
+  "solution": "x = (8 − 3)/5 = 1; y = (−6 + 21)/5 = 3. (Same as 2022 Q28.)"
+ },
+ "2025-Q29-OR": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find a relation between x and y such that the point (x, y) is equidistant from the points (3, 6) and (−3, 4).",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Exercise 7.1 Q10 (p.104), the same question; Example 4 (p.103)",
+  "answer": "3x + y − 5 = 0",
+  "solution": "(x − 3)² + (y − 6)² = (x + 3)² + (y − 4)² → −6x − 12y + 45 = 6x − 8y + 25 → 12x + 4y = 20 → 3x + y − 5 = 0."
+ },
+ "2025-Q32": {
+  "chapter": "Ch 4: Quadratic Equations",
+  "text": "The difference between the altitude and base of a right angled triangle is 5 cm. If the area of the triangle is 150 cm², then find the base and altitude of the triangle.",
+  "topic": "4.2/4.3 Forming and solving a quadratic equation (word problem)",
+  "textbook_ref": "Sec 4.2–4.3 (p.39–44)",
+  "answer": "Base 15 cm, altitude 20 cm",
+  "solution": "½ b(b + 5) = 150 → b² + 5b − 300 = 0 → (b + 20)(b − 15) = 0 → b = 15."
+ },
+ "2025-Q33": {
+  "chapter": "Ch 6: Triangles",
+  "text": "Two line segments AB and CD intersect each other at a point 'O'. Join AC and BD such that AC || BD and prove that ΔAOC ~ ΔBOD.",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "Example 4 (p.90) is the same idea; Exercise 6.3 (p.93)",
+  "answer": "Proof (AA)",
+  "solution": "AC || BD, so ∠A = ∠B and ∠C = ∠D (alternate angles); ∠AOC = ∠BOD (vertically opposite). By AA, ΔAOC ~ ΔBOD."
+ },
+ "2025-Q35": {
+  "chapter": "Ch 6: Triangles",
+  "text": "Prove that \"If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio\".",
+  "topic": "6.3 Basic Proportionality Theorem",
+  "textbook_ref": "Theorem 6.1 (p.79–80); Examples 1–3 (p.81–82); Exercise 6.2 (p.83)",
+  "answer": "Proof (Theorem 6.1)",
+  "solution": "Proof of Theorem 6.1: join BE and CD, draw DM ⊥ AC and EN ⊥ AB. ar(ADE)/ar(BDE) = AD/DB and ar(ADE)/ar(DEC) = AE/EC. Triangles BDE and DEC are on the same base DE between the same parallels, so their areas are equal. Hence AD/DB = AE/EC."
+ },
+ "2026-Q07": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "The coordinates of the mid-point of the line segment joining the points (2, 3) and (4, 7) are (A) (3, 5) (B) (5, 3) (C) (1, 2) (D) (6, 10)",
+  "topic": "7.3 Section Formula (mid-point)",
+  "textbook_ref": "Mid-point formula, Sec 7.3 (p.107); Exercise 7.2 (p.110)",
+  "answer": "(A) (3, 5)",
+  "solution": "((2 + 4)/2, (3 + 7)/2) = (3, 5). Same points as 2016 Q23 and 2017 Q28."
+ },
+ "2026-Q08": {
+  "chapter": "Ch 6: Triangles",
+  "text": "In trapezium ABCD, AB || DC and P, Q are points on the sides AD and BC respectively. If PQ || DC, PD = 18 cm, BQ = 35 cm and QC = 15 cm, then length of AD is (A) 5 cm (B) 50 cm (C) 57 cm (D) 60 cm",
+  "topic": "6.3 Basic Proportionality Theorem",
+  "textbook_ref": "Theorem 6.1 (p.79–80); Examples 1–3 (p.81–82); Exercise 6.2 (p.83); Exercise 6.2 Q9 (p.84)",
+  "answer": "(D) 60 cm",
+  "solution": "PQ || DC || AB, so AP/PD = BQ/QC → AP/18 = 35/15 → AP = 42. AD = 42 + 18 = 60 cm."
+ },
+ "2026-Q12": {
+  "chapter": "Ch 6: Triangles",
+  "text": "In the figure, D and E are the mid-points of sides AB and AC respectively. If DE = 4 cm, then write the measure of BC.",
+  "topic": "6.3 Basic Proportionality Theorem",
+  "textbook_ref": "Exercise 6.2 Q7–Q8 (p.84) (mid-point theorem via BPT)",
+  "answer": "8 cm",
+  "solution": "The segment joining the mid-points of two sides is half the third side: BC = 2 × 4 = 8 cm."
+ },
+ "2026-Q23": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "A(x, 5) and B(2, y) are the coordinates of the end points of the diameter AB of a circle with centre P(4, 3). Find the values of 'x' and 'y'. Also find the length of the diameter of the circle.",
+  "topic": "7.3 Section Formula (mid-point)",
+  "textbook_ref": "Exercise 7.2 Q7 (p.110), the same type; Sec 7.2 (p.99–104); Exercise 7.1 (p.104)",
+  "answer": "x = 6, y = 1, diameter 4√2 units",
+  "solution": "The centre is the mid-point: (x + 2)/2 = 4 → x = 6; (5 + y)/2 = 3 → y = 1. AB = √((6 − 2)² + (5 − 1)²) = √32 = 4√2."
+ },
+ "2026-Q27": {
+  "chapter": "Ch 6: Triangles",
+  "text": "ΔABC ~ ΔPQR. In ΔABC, ∠A = 55°, ∠C = 35° and the sides of ΔABC are in the ratio 3 : 4 : 5. If the perimeter of ΔPQR is 60 cm, then find the measure of sides and angles of ΔPQR.",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "Sec 6.3–6.4 (p.78–92)",
+  "answer": "Sides 15 cm, 20 cm, 25 cm; ∠P = 55°, ∠Q = 90°, ∠R = 35°",
+  "solution": "∠B = 180° − 55° − 35° = 90°. Similar triangles have equal angles and sides in the same ratio 3 : 4 : 5; with perimeter 60 the sides are 15, 20, 25 cm."
+ },
+ "2026-Q32": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "In the figure, find the coordinates of the point which divides the line segment AB internally in the ratio 1 : 2 using section formula. [Graph: A(2, 5), B(5, 2)]",
+  "topic": "7.3 Section Formula",
+  "textbook_ref": "Sec 7.3 (p.105–110); Exercise 7.2 (p.110)",
+  "answer": "(3, 4)",
+  "solution": "x = (1×5 + 2×2)/3 = 3; y = (1×2 + 2×5)/3 = 4."
+ },
+ "2026-Q32-OR": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Verify whether the points A(1, 5), B(2, 4) and C(9, −3) are collinear with the help of 'distance formula'.",
+  "topic": "7.2 Distance Formula",
+  "textbook_ref": "Exercise 7.1 Q3 (p.104), the same type",
+  "answer": "Collinear",
+  "solution": "AB = √2, BC = √98 = 7√2, AC = √128 = 8√2. AB + BC = AC, so the points are collinear."
+ },
+ "2026-Q36": {
+  "chapter": "Ch 6: Triangles",
+  "text": "Prove that, \"If in two triangles, corresponding angles are equal, then their corresponding sides are in the same ratio (or proportion) and hence the two triangles are similar\".",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "Theorem 6.3 (p.86–87); Exercise 6.3 (p.93)",
+  "answer": "Proof (Theorem 6.3)",
+  "solution": "Proof of Theorem 6.3: take ΔABC and ΔDEF with ∠A = ∠D, ∠B = ∠E, ∠C = ∠F. Cut DP = AB and DQ = AC on DE and DF. ΔABC ≅ ΔDPQ (SAS), so ∠B = ∠P = ∠E, hence PQ || EF. By BPT, DP/PE = DQ/QF, so AB/DE = AC/DF; similarly AB/DE = BC/EF."
+ },
+ "2026-Q36-OR": {
+  "chapter": "Ch 6: Triangles",
+  "text": "Prove that, \"If one angle of a triangle is equal to one angle of the other triangle and the sides including these angles are proportional, then the two triangles are similar\".",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "Theorem 6.5 SAS (p.89)",
+  "answer": "Proof (Theorem 6.5)",
+  "solution": "Take ΔABC, ΔDEF with ∠A = ∠D and AB/DE = AC/DF. Cut DP = AB, DQ = AC on DE, DF. Then DP/PE = DQ/QF, so PQ || EF (converse of BPT), giving ∠P = ∠E, ∠Q = ∠F. ΔABC ≅ ΔDPQ (SAS), so ΔABC ~ ΔDEF."
+ }
+}

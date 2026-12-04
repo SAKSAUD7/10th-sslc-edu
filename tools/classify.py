@@ -40,7 +40,7 @@ RULES = [
  # surface area / volume
  (r'cylinder|cone|sphere|hemisphere|frustum|cuboid|\bcube\b|volume|surface area|recast|melted|solid', 12, None),
  # probability
- (r'P\s*\(\s*A|probab|dice|\bdie\b|coin|cards?\b|random|event|outcome|sample space|drawn at random', 14, None),
+ (r'P\s*\(\s*A|probab|dice|\bdie\b|\bcoins?\b|cards?\b|random|event|outcome|sample space|drawn at random', 14, None),
  # statistics
  (r'\bmean\b|median|\bmode\b|modal|frequency|class[- ]interval|cumulative|observations|scores', 13, None),
  # triangles

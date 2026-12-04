@@ -1,0 +1,122 @@
+{
+ "2015-Q21-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Solve x² + 6x − 7 = 0 by the method of completing the square.",
+  "topic": "Completing the square (method not in 2026-27 Ch 4)",
+  "textbook_ref": "The 2026-27 Ch 4 teaches factorisation and the quadratic formula only",
+  "answer": "x = 1 or x = −7",
+  "solution": "x² + 6x + 9 = 16 → (x + 3)² = 16 → x + 3 = ±4 → x = 1 or −7."
+ },
+ "2015-Q31": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Prove that ⁿCᵣ / ⁽ⁿ⁻¹⁾Cᵣ₋₁ = n/r, where 1 ≤ r ≤ n.",
+  "topic": "Permutations and combinations (not in 2026-27 book)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": ""
+ },
+ "2015-Q34-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "In ΔABC, AD ⊥ BC and BD : CD = 3 : 1. Prove that 2(AB² − AC²) = BC².",
+  "topic": "Pythagoras theorem (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": ""
+ },
+ "2016-Q33-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "If 16 · ⁿP₃ = 13 · ⁿ⁺¹P₃ then find n.",
+  "topic": "Permutations (not in 2026-27 book)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "n = 15",
+  "solution": "16n(n−1)(n−2) = 13(n+1)n(n−1) → 16(n − 2) = 13(n + 1) → 3n = 45 → n = 15."
+ },
+ "2016-Q35": {
+  "chapter": "Ch 4: Quadratic Equations",
+  "text": "Pupils of Xth Standard of a school had arranged for a function at a total cost of Rs. 1,000 which was to be shared equally among them. Since 10 of them failed to join the function each of them had to pay Rs. 5 more. Find the number of pupils in the class.",
+  "topic": "4.2/4.3 Forming and solving a quadratic equation (word problem)",
+  "textbook_ref": "Sec 4.2–4.3 (p.39–44); Exercise 4.2 (p.44)",
+  "answer": "50 pupils",
+  "solution": "Let there be x pupils. 1000/(x − 10) − 1000/x = 5 → 10000 = 5x(x − 10) → x² − 10x − 2000 = 0 → (x − 50)(x + 40) = 0 → x = 50."
+ },
+ "2016-Q36-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "In the rhombus ABCD, show that 4AB² = AC² + BD².",
+  "topic": "Pythagoras theorem (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": ""
+ },
+ "2018-Q26": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "In ΔABC, ∠ABC = 90°, BD ⊥ AC. If BD = 8 cm, AD = 4 cm, find CD and AB.",
+  "topic": "Similar right triangles / Pythagoras (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "CD = 16 cm, AB = 4√5 cm",
+  "solution": "BD² = AD × CD → 64 = 4 × CD → CD = 16. AB² = AD² + BD² = 16 + 64 = 80 → AB = 4√5 cm."
+ },
+ "2018-Q33-OR": {
+  "chapter": "Ch 4: Quadratic Equations",
+  "text": "A dealer sells an article for Rs. 16 and loses as much per cent as the cost price of the article. Find the cost price of the article.",
+  "topic": "4.2/4.3 Forming and solving a quadratic equation (word problem)",
+  "textbook_ref": "Sec 4.2–4.3 (p.39–44)",
+  "answer": "Rs. 20 or Rs. 80",
+  "solution": "Let CP = x, loss = x% of x = x²/100. x − x²/100 = 16 → x² − 100x + 1600 = 0 → (x − 20)(x − 80) = 0 → x = 20 or 80."
+ },
+ "2018-Q40": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "A vertical tree is broken by the wind at a height of 6 metre from its foot and its top touches the ground at a distance of 8 metre from the foot of the tree. Calculate the distance between the top of the tree before breaking and the point at which tip of the tree touches the ground, after it breaks.",
+  "topic": "Pythagoras theorem (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "8√5 m ≈ 17.9 m",
+  "solution": "Broken part = √(6² + 8²) = 10 m, so the tree was 16 m tall. Distance from the old top (0, 16) to (8, 0) = √(64 + 256) = √320 = 8√5 m."
+ },
+ "2019-Q24": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Find the quotient and the remainder when P(x) = 3x³ + x² + 2x + 5 is divided by g(x) = x² + 2x + 1.",
+  "topic": "Division algorithm for polynomials (not in 2026-27 book)",
+  "textbook_ref": "Not in the 2026-27 Ch 2",
+  "answer": "q(x) = 3x − 5, r(x) = 9x + 10",
+  "solution": "3x³ + x² + 2x + 5 = (x² + 2x + 1)(3x − 5) + (9x + 10)."
+ },
+ "2023-Q25": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Divide p(x) = 3x³ + x² + 2x + 5 by g(x) = x² + 2x + 1 and find the quotient [q(x)] and remainder [r(x)].",
+  "topic": "Division algorithm for polynomials (not in 2026-27 book)",
+  "textbook_ref": "Not in the 2026-27 Ch 2",
+  "answer": "q(x) = 3x − 5, r(x) = 9x + 10",
+  "solution": "Same polynomial as 2019 Q24: (x² + 2x + 1)(3x − 5) = 3x³ + x² − 7x − 5; remainder 9x + 10."
+ },
+ "2024-Q25": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Divide p(x) = x³ + 3x² + 4x + 5 by g(x) = x² − x + 1 and find the quotient [q(x)] and remainder [r(x)].",
+  "topic": "Division algorithm for polynomials (not in 2026-27 book)",
+  "textbook_ref": "Not in the 2026-27 Ch 2",
+  "answer": "q(x) = x + 4, r(x) = 7x + 1",
+  "solution": "(x² − x + 1)(x + 4) = x³ + 3x² − 3x + 4; remainder (4x + 5) − (−3x + 4) = 7x + 1."
+ },
+ "2022-Q26": {
+  "chapter": "Ch 4: Quadratic Equations",
+  "text": "The diagonal of a rectangular field is 60 m more than its shorter side. If the longer side is 30 m more than the shorter side, then find the sides of the field.",
+  "topic": "4.2/4.3 Forming and solving a quadratic equation (word problem)",
+  "textbook_ref": "Sec 4.2–4.3 (p.39–44)",
+  "answer": "90 m and 120 m",
+  "solution": "Shorter side x: x² + (x + 30)² = (x + 60)² → x² − 60x − 2700 = 0 → (x − 90)(x + 30) = 0 → x = 90; longer side 120 m."
+ },
+ "2023-Q28": {
+  "chapter": "Ch 7: Coordinate Geometry",
+  "text": "Find the ratio in which the line segment joining the points A(−6, 10) and B(3, −8) is divided by the point (−4, 6).",
+  "topic": "7.3 Section Formula",
+  "textbook_ref": "Example 7 (p.107), the same question; Exercise 7.2 (p.110)",
+  "answer": "2 : 7",
+  "solution": "Let the ratio be k : 1. x: (3k − 6)/(k + 1) = −4 → 7k = 2 → k = 2/7. Check y: (−8k + 10)/(k + 1) = (54/7)/(9/7) = 6. Ratio 2 : 7."
+ },
+ "2025-Q32-OR": {
+  "chapter": "Ch 4: Quadratic Equations",
+  "text": "The sum of the squares of two consecutive even positive integers is 164. Find the integers.",
+  "topic": "4.2/4.3 Forming and solving a quadratic equation (word problem)",
+  "textbook_ref": "Sec 4.2–4.3 (p.39–44)",
+  "answer": "8 and 10",
+  "solution": "x² + (x + 2)² = 164 → x² + 2x − 80 = 0 → (x + 10)(x − 8) = 0 → x = 8; the integers are 8 and 10."
+ }
+}

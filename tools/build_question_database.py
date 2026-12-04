@@ -111,7 +111,9 @@ def chapter_label(ch):
 
 records = []
 ap_verified = json.load(open(f'{TOOLS}/manual/ap_verified.json'))
-ap_verified.update(json.load(open(f'{TOOLS}/manual/ch1_verified.json')))
+import glob as _glob
+for _f in sorted(_glob.glob(f'{TOOLS}/manual/ch*_verified.json')):
+    ap_verified.update({re.sub(r'-Q0(\d)', r'-Q\1', k): v for k, v in json.load(open(_f)).items()})
 for year in sorted(PAPERS):
     meta = PAPERS[year]
     src_url = f'https://drive.google.com/file/d/{meta["drive"]}/view (linked from {KS})'
@@ -154,7 +156,7 @@ for year in sorted(PAPERS):
             if apv:
                 text, chap, topic, mapping = apv['text'], apv.get('chapter', 'Ch 5: Arithmetic Progressions'), apv['topic'], 'manual (verified against page image)'
             if apv:
-                status = 'Verified'
+                status = apv.get('status', 'Verified')
             elif year == '2026':
                 status = 'Verified (manual transcription; stamps overlap some words)'
             elif flags:

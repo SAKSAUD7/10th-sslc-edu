@@ -4,8 +4,8 @@
 |---|---|---|
 | 1 | Ch05_01 Understanding an AP | done |
 | 2 | Ch05_02 The nth Term | done |
-| 3 | Ch05_03 Sum of the first n terms | in production |
-| 4 | Ch05_04 Finding missing values | planned |
+| 3 | Ch05_03 Sum of the First n Terms | done |
+| 4 | Ch05_04 Finding missing values | in production |
 | 5 | Ch05_05 AP word problems | planned |
 | 6 | Ch05_06 Previous board questions, solved | planned |
 

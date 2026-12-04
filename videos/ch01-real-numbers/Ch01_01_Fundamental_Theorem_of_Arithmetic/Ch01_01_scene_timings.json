@@ -1,0 +1,487 @@
+{
+ "s1": {
+  "dur": 21.55,
+  "marks": [
+   [
+    "Every substance around you, water, salt, even the air, is built from a small set of building blocks called atoms.",
+    0.0,
+    6.98
+   ],
+   [
+    "Numbers have atoms too.",
+    7.28,
+    1.54
+   ],
+   [
+    "In this video, you'll discover the atoms of numbers, and one of the most important results in all of mathematics.",
+    9.11,
+    6.49
+   ],
+   [
+    "The Fundamental Theorem of Arithmetic.",
+    15.9,
+    2.43
+   ],
+   [
+    "Chapter one, Real Numbers. Let's begin.",
+    18.63,
+    2.62
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 26.46,
+  "marks": [
+   [
+    "First, a quick refresh. Here are the numbers from one to thirty.",
+    0.0,
+    3.8
+   ],
+   [
+    "A prime number has exactly two factors: one, and the number itself.",
+    4.1,
+    4.35
+   ],
+   [
+    "Two, three, five, seven, eleven, thirteen, and so on.",
+    8.75,
+    3.22
+   ],
+   [
+    "A composite number has more than two factors. Like four, six, eight, nine, and twelve.",
+    12.27,
+    5.53
+   ],
+   [
+    "And the number one? It has only one factor, so it is neither prime nor composite.",
+    18.1,
+    4.86
+   ],
+   [
+    "Notice: two is the only even prime number.",
+    23.26,
+    2.9
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 30.66,
+  "marks": [
+   [
+    "Now, let's think like the textbook does. Take a few primes: two, three, seven, eleven and twenty-three.",
+    0.0,
+    6.36
+   ],
+   [
+    "Multiply some of them together, repeating them as often as you like.",
+    6.66,
+    3.82
+   ],
+   [
+    "Seven times eleven times twenty-three gives seventeen seventy-one.",
+    10.78,
+    4.27
+   ],
+   [
+    "Three times seven times eleven times twenty-three gives fifty-three thirteen.",
+    15.34,
+    4.54
+   ],
+   [
+    "Since there are infinitely many primes, we can make infinitely many numbers this way.",
+    20.19,
+    4.65
+   ],
+   [
+    "So here is the big question. Can every composite number be built from primes like this?",
+    25.14,
+    5.23
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 54.31,
+  "marks": [
+   [
+    "Let's go the other way, and break a big number down. The textbook takes thirty-two thousand, seven hundred and sixty.",
+    0.0,
+    6.95
+   ],
+   [
+    "It is even, so split off a two. Sixteen thousand, three hundred and eighty.",
+    7.25,
+    4.54
+   ],
+   [
+    "Still even. Another two. Eight thousand, one hundred and ninety.",
+    12.1,
+    4.12
+   ],
+   [
+    "Another two. Four thousand and ninety-five.",
+    16.52,
+    2.67
+   ],
+   [
+    "Its digits add up to eighteen, so three divides it. One thousand, three hundred and sixty-five.",
+    19.48,
+    6.06
+   ],
+   [
+    "Three again. Four hundred and fifty-five.",
+    25.84,
+    2.5
+   ],
+   [
+    "It ends in five, so five divides it. Ninety-one.",
+    28.64,
+    3.24
+   ],
+   [
+    "And ninety-one is seven times thirteen. Both are prime, so the tree stops.",
+    32.18,
+    4.8
+   ],
+   [
+    "Collect the leaves. Two, three times. Three, twice. Then five, seven and thirteen.",
+    37.28,
+    5.38
+   ],
+   [
+    "So, thirty-two thousand, seven hundred and sixty equals two cubed, times three squared, times five, times seven, times thirteen. A product of powers of primes.",
+    42.96,
+    11.05
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 57.19,
+  "marks": [
+   [
+    "But here's a deeper question. If two people factorise the same number in different ways, could they end up with different primes?",
+    0.0,
+    7.17
+   ],
+   [
+    "Let's test it with sixty. One student splits sixty as six times ten.",
+    7.47,
+    4.39
+   ],
+   [
+    "Another student splits it as four times fifteen.",
+    12.16,
+    2.82
+   ],
+   [
+    "Keep breaking both trees down.",
+    15.28,
+    1.81
+   ],
+   [
+    "Both arrive at exactly the same primes: two, two, three and five. Only the order can change.",
+    17.39,
+    6.12
+   ],
+   [
+    "This is always true, for every composite number. And that is the Fundamental Theorem of Arithmetic.",
+    23.81,
+    6.12
+   ],
+   [
+    "Every composite number can be expressed, or factorised, as a product of primes, and this factorisation is unique, apart from the order in which the prime factors occur.",
+    30.24,
+    10.62
+   ],
+   [
+    "Think of it as a fingerprint. Every composite number has exactly one prime fingerprint.",
+    41.16,
+    5.65
+   ],
+   [
+    "An equivalent version was recorded in Euclid's Elements, and the first correct proof was given by Carl Friedrich Gauss, often called the Prince of Mathematicians.",
+    47.11,
+    9.77
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 29.15,
+  "marks": [
+   [
+    "Uniqueness is powerful. Here is the textbook's Example 1.",
+    0.0,
+    3.67
+   ],
+   [
+    "Check whether four to the power n can end with the digit zero, for any natural number n.",
+    3.97,
+    5.14
+   ],
+   [
+    "A number ending in zero is a multiple of ten, and ten is two times five.",
+    9.41,
+    4.74
+   ],
+   [
+    "So its prime fingerprint must contain both two and five.",
+    14.45,
+    3.01
+   ],
+   [
+    "But four to the power n equals two to the power two n. The only prime in it is two.",
+    17.75,
+    4.93
+   ],
+   [
+    "By uniqueness, no five can ever appear. So four to the power n can never end with zero.",
+    22.98,
+    5.87
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 13.23,
+  "marks": [
+   [
+    "Now, exam time. Over the past ten years, questions on this topic have appeared again and again in the SSLC board papers.",
+    0.0,
+    8.15
+   ],
+   [
+    "Let's solve real ones, step by step, starting with the most common type.",
+    8.45,
+    4.48
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 29.26,
+  "marks": [
+   [
+    "Question one. From the SSLC twenty twenty-four paper, for one mark.",
+    0.0,
+    4.65
+   ],
+   [
+    "If two hundred equals two to the power m, times five to the power n, find m and n.",
+    4.95,
+    5.61
+   ],
+   [
+    "Make a factor tree. Two hundred is two times one hundred.",
+    10.86,
+    3.31
+   ],
+   [
+    "One hundred is two times fifty. Fifty is two times twenty-five. And twenty-five is five times five.",
+    14.47,
+    6.95
+   ],
+   [
+    "So two hundred equals two cubed, times five squared.",
+    21.72,
+    3.29
+   ],
+   [
+    "Compare the powers. m equals three, and n equals two.",
+    25.31,
+    3.65
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 27.23,
+  "marks": [
+   [
+    "Question two. From the SSLC twenty twenty-five paper.",
+    0.0,
+    3.8
+   ],
+   [
+    "According to the Fundamental Theorem of Arithmetic, if forty equals x to the power y, times z, find x, y and z.",
+    4.1,
+    8.0
+   ],
+   [
+    "Forty is two times twenty. Twenty is two times ten. Ten is two times five.",
+    12.4,
+    5.42
+   ],
+   [
+    "So forty equals two cubed, times five.",
+    18.12,
+    2.69
+   ],
+   [
+    "Match it with x to the power y, times z. So x is two, y is three, and z is five.",
+    21.1,
+    5.82
+   ]
+  ]
+ },
+ "s10": {
+  "dur": 50.74,
+  "marks": [
+   [
+    "Question three. This one comes from the textbook, Exercise one point one, question six, and it also appeared as a multiple choice question in the twenty seventeen paper.",
+    0.0,
+    11.07
+   ],
+   [
+    "Is seven times eleven times thirteen, plus thirteen, prime or composite?",
+    11.37,
+    5.03
+   ],
+   [
+    "Don't multiply it out. Look for a common factor. Thirteen appears in both parts.",
+    16.71,
+    5.06
+   ],
+   [
+    "Take thirteen out. We get thirteen times, seven times eleven plus one.",
+    22.06,
+    4.71
+   ],
+   [
+    "That is thirteen times seventy-eight.",
+    27.08,
+    1.98
+   ],
+   [
+    "It has factors other than one and itself, so it is a composite number.",
+    29.36,
+    3.99
+   ],
+   [
+    "The same exercise asks about seven times six times five times four times three times two times one, plus five.",
+    33.65,
+    7.72
+   ],
+   [
+    "Take out five. We get five times, one thousand and eight plus one, which is five times one thousand and nine. Again, composite.",
+    41.67,
+    8.77
+   ]
+  ]
+ },
+ "s11": {
+  "dur": 29.02,
+  "marks": [
+   [
+    "Question four. Exercise one point one, question five. Check whether six to the power n can end with the digit zero, for any natural number n.",
+    0.0,
+    9.81
+   ],
+   [
+    "Use the same idea as Example 1. Six to the power n equals two to the power n, times three to the power n.",
+    10.11,
+    7.51
+   ],
+   [
+    "The primes in its fingerprint are only two and three. There is no five.",
+    17.92,
+    3.95
+   ],
+   [
+    "So, by the uniqueness of prime factorisation, six to the power n can never end with the digit zero.",
+    22.17,
+    6.55
+   ]
+  ]
+ },
+ "s12": {
+  "dur": 20.97,
+  "marks": [
+   [
+    "Question five. From the SSLC twenty twenty-six paper, for one mark. State the Fundamental Theorem of Arithmetic.",
+    0.0,
+    7.72
+   ],
+   [
+    "Write it exactly like this, and you get the full mark.",
+    8.02,
+    3.07
+   ],
+   [
+    "Every composite number can be expressed as a product of primes, and this factorisation is unique, apart from the order in which the prime factors occur.",
+    11.39,
+    9.28
+   ]
+  ]
+ },
+ "s13": {
+  "dur": 42.8,
+  "marks": [
+   [
+    "Now it's your turn. Pause the video and try these.",
+    0.0,
+    3.01
+   ],
+   [
+    "Express each number as a product of its prime factors: one hundred and forty, one fifty-six, thirty-eight twenty-five, fifty-oh-oh-five, and seventy-four twenty-nine.",
+    3.31,
+    10.77
+   ],
+   [
+    "Hint: always try the smallest primes first, two, then three, then five, and keep going.",
+    14.38,
+    5.46
+   ],
+   [
+    "For seventy-four twenty-nine, try seventeen.",
+    20.14,
+    2.77
+   ],
+   [
+    "Next, express ninety-six as a product of prime factors. Hint: keep halving.",
+    23.22,
+    5.12
+   ],
+   [
+    "Write the smallest number which has only seven and three as its prime factors. Hint: use each prime just once.",
+    28.64,
+    6.85
+   ],
+   [
+    "And finally, check whether twelve to the power n can end with zero. Hint: find its prime fingerprint first.",
+    35.78,
+    6.72
+   ]
+  ]
+ },
+ "s14": {
+  "dur": 31.05,
+  "marks": [
+   [
+    "Let's recap.",
+    0.0,
+    1.0
+   ],
+   [
+    "Primes are the atoms of numbers.",
+    1.3,
+    1.88
+   ],
+   [
+    "Every composite number is a product of primes, and that product is unique, apart from order. That is the Fundamental Theorem of Arithmetic.",
+    3.48,
+    9.05
+   ],
+   [
+    "To check whether a number can end in zero, look for both two and five in its prime fingerprint.",
+    12.83,
+    5.7
+   ],
+   [
+    "In the next video, we'll use prime factorisation to find the HCF and LCM of any numbers, quickly and correctly.",
+    18.82,
+    7.83
+   ],
+   [
+    "This was ACE. Keep practising, and see you in the next one.",
+    26.95,
+    3.8
+   ]
+  ]
+ }
+}

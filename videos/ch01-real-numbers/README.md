@@ -8,7 +8,7 @@ Blueprint weight: 5 marks (one 1-mark + two 2-mark questions).
 | 02 | HCF and LCM by Prime Factorisation (7:08) | done |
 | 03 | HCF × LCM = Product of the Numbers (7:35) | done |
 | 04 | HCF and LCM Word Problems (7:29) | done |
-| 05 | Why √2 Is Irrational | planned |
+| 05 | Why √2 Is Irrational (6:11) | done |
 | 06 | Proving Numbers Irrational (p ± √q) | planned |
 
 Each folder has the 1080p mp4, a teacher-facing source sheet (verified refs only), the narration, scene timings, a contact sheet and the render source.

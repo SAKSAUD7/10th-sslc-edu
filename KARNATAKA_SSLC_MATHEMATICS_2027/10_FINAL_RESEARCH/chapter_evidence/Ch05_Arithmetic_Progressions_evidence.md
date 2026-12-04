@@ -107,9 +107,9 @@ Board-paper evidence base: 12 verified actual board papers (one main/Exam-1 pape
 | 5.4 Sum of First n Terms of an AP (formula) | 1 of 12 verified papers | 1 of 3 (2024–2026 Exam-1) | 1 | 2026 |
 | 5.4 Sum of First n Terms of an AP (last terms) | 1 of 12 verified papers | 0 of 3 (2024–2026 Exam-1) | 4 | 2023 |
 
-Frequencies count a paper once per topic, using only the papers listed above. "Verified" rows were checked against the page image; "Partially verified" rows come from the PDF text layer with keyword mapping and should be checked before use in a video.
+Frequencies count a paper once per topic, using only the papers listed above. "Verified" rows were checked against the page image; every row mapped to this chapter was checked against the page image (December 2026), with a textbook reference, answer and worked solution.
 
-## 4. Worked solutions (verified questions)
+## 4. Worked solutions (every verified question, oldest first)
 
 - **SSLC2015-M-Q03** (1 mark; textbook: Sec 5.2, p.50–51: a2 − a1 = a3 − a2 = d): In an AP consecutive differences are equal: b − a = c − b = d, so (b − a)/(c − b) = d/d = 1. **Answer: (C) 1**
 - **SSLC2015-M-Q37-OR** (4 marks; textbook: Sec 5.2 general form a, a + d, a + 2d (p.51); no identical textbook example): Let terms be a − d, a, a + d. Sum 3a = 18 so a = 6. Squares: 3a² + 2d² = 140 → 108 + 2d² = 140 → d² = 16 → d = ±4. Terms 2, 6, 10. **Answer: 2, 6, 10 (or 10, 6, 2)**

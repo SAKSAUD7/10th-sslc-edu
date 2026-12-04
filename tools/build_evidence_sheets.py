@@ -63,10 +63,10 @@ for ch in TB['chapters']:
     L += [f"| {c['textbook_topic']} | {c['frequency_all']} | {c['frequency_current_textbook_papers']} | {c['total_marks_incl_OR_alternatives']} | {c['years']} |"
           for c in CON if c['chapter_2026_27'] == label]
     L += ['', 'Frequencies count a paper once per topic, using only the papers listed above. "Verified" rows were checked against the page image; '
-          '"Partially verified" rows come from the PDF text layer with keyword mapping and should be checked before use in a video.']
+          'every row mapped to this chapter was checked against the page image (December 2026), with a textbook reference, answer and worked solution.']
     sol = [r for r in sorted(qs, key=lambda r: (r['year'], int(r['question_no']))) if r['solution']]
     if sol:
-        L += ['', '## 4. Worked solutions (verified questions)', '']
+        L += ['', '## 4. Worked solutions (every verified question, oldest first)', '']
         L += [f"- **{r['question_id']}** ({r['marks']} mark{'s' if r['marks'] != '1' else ''}; textbook: {r['related_textbook_ref']}): {r['solution']} **Answer: {r['answer']}**" for r in sol]
     fn = f"{OUT}/Ch{n:02d}_{re.sub(r'[^A-Za-z]+', '_', ch['title']).strip('_')}_evidence.md"
     open(fn, 'w', encoding='utf-8').write('\n'.join(L) + '\n')

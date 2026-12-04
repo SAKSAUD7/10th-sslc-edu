@@ -62,7 +62,7 @@ cm = list(csv.DictReader(open(f'{ROOT}/06_EXTRACTED_QUESTION_PAPERS/Chapter_Mark
 yrs = [k for k in cm[0] if k.startswith('marks_')]
 L += ['| Chapter | ' + ' | '.join(y[6:] for y in yrs) + ' |', '|---|' + '---|' * len(yrs)]
 L += [f"| {c['chapter_2026_27']} | " + ' | '.join(c[y] for y in yrs) + ' |' for c in cm]
-L += ['', 'Check: the 2026 column (fully hand-verified) matches the 2026–27 blueprint marks for every chapter. Chapter marks for other papers outside Ch 1 and Ch 5 come from keyword mapping and are approximate.', '',
+L += ['', 'Check: the 2026 column (fully hand-verified) matches the 2026–27 blueprint marks for every chapter. Since 4 December 2026 every question mapped to a 2026–27 chapter has also been checked against its page image, so the other columns are verified too; differences from the blueprint in older years reflect older blueprints.', '',
       '## 6. Topic priority (evidence-based, not a prediction)', '', '| Chapter | Topic | Priority | Evidence |', '|---|---|---|---|']
 L += [f"| {p['chapter']} | {p['topic']} | {p['priority']} | {p['evidence']} |" for p in sorted(pri, key=lambda p: (p['chapter'], p['priority']))]
 L += ['', '## 7. Files', '', '- `05_EXTRACTED_TEXTBOOK_DATA/` chapter, topic, example, exercise and theorem indexes (CSV + XLSX)',
@@ -72,7 +72,8 @@ L += ['', '## 7. Files', '', '- `05_EXTRACTED_TEXTBOOK_DATA/` chapter, topic, ex
       '## 8. Method and limits', '',
       '- Text-layer papers (2015–2025) were parsed with pdftotext. Fractions, roots and figures can be garbled; those rows are flagged "needs manual review".',
       '- 2026 Exam-1 is a scanned photocopy and was transcribed by reading each page image.',
-      '- Chapter mapping for chapters other than 1 and 5 uses keyword rules plus manual overrides; treat it as partially verified.',
+      '- Every question mapped to a 2026–27 chapter (Ch 1–14) was checked against the page image, with a corrected wording, textbook reference, answer and worked solution (tools/manual/ch*_verified.json). Rows still marked "Partially verified" are old-syllabus questions (not in the 2026–27 book), which were not solved.',
+      '- Topics removed in the rationalised 2026–27 book are filed as "Not in 2026-27 textbook": polynomial division algorithm, completing the square, graphical solution of quadratics, Pythagoras theorem, areas of similar triangles, area of a triangle from coordinates, complementary-angle ratios, frustum, conversion of solids, ogives, mutually exclusive events, plus the older sets, permutations, progressions other than AP, surds, constructions and networks.',
       '- Type 1 and 2 pairs are found by text similarity (Type 1 also requires identical numbers and operators). Review them before relying on them.',
       '- Frequencies use only the 12 collected papers as the denominator. Model papers are never counted.',
       '- Reproduced question wording is for internal research; check KSEAB/KTBS permissions before publishing paper content.']

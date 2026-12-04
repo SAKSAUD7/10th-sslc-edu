@@ -2,11 +2,10 @@
  "sources": 25,
  "missing": 10,
  "status": {
-  "Partially verified \u2013 needs manual review": 157,
-  "Verified": 63,
-  "Partially verified \u2013 wording from text layer, mapping auto": 268,
-  "Partially verified \u2013 wording from text layer, mapping manual": 20,
-  "Verified (manual transcription; stamps overlap some words)": 39
+  "Partially verified \u2013 needs manual review": 25,
+  "Verified": 437,
+  "Partially verified \u2013 wording from text layer, mapping auto": 67,
+  "Partially verified \u2013 wording from text layer, mapping manual": 18
  },
  "by_paper": [
   {
@@ -15,11 +14,11 @@
    "questions": 40,
    "records_incl_OR": 47,
    "marks_total_main": 80,
-   "verified": 3,
-   "partially_verified": 16,
-   "needs_manual_review": 28,
-   "not_in_2026_27_textbook": 20,
-   "mapping_needs_review": 3
+   "verified": 28,
+   "partially_verified": 8,
+   "needs_manual_review": 11,
+   "not_in_2026_27_textbook": 28,
+   "mapping_needs_review": 0
   },
   {
    "year": "2016",
@@ -27,11 +26,11 @@
    "questions": 40,
    "records_incl_OR": 47,
    "marks_total_main": 80,
-   "verified": 4,
-   "partially_verified": 28,
-   "needs_manual_review": 15,
-   "not_in_2026_27_textbook": 18,
-   "mapping_needs_review": 4
+   "verified": 29,
+   "partially_verified": 13,
+   "needs_manual_review": 5,
+   "not_in_2026_27_textbook": 26,
+   "mapping_needs_review": 0
   },
   {
    "year": "2017",
@@ -39,10 +38,10 @@
    "questions": 40,
    "records_incl_OR": 47,
    "marks_total_main": 80,
-   "verified": 3,
-   "partially_verified": 39,
-   "needs_manual_review": 5,
-   "not_in_2026_27_textbook": 24,
+   "verified": 24,
+   "partially_verified": 23,
+   "needs_manual_review": 0,
+   "not_in_2026_27_textbook": 29,
    "mapping_needs_review": 0
   },
   {
@@ -51,11 +50,11 @@
    "questions": 40,
    "records_incl_OR": 47,
    "marks_total_main": 80,
-   "verified": 4,
-   "partially_verified": 38,
-   "needs_manual_review": 5,
-   "not_in_2026_27_textbook": 22,
-   "mapping_needs_review": 3
+   "verified": 25,
+   "partially_verified": 19,
+   "needs_manual_review": 3,
+   "not_in_2026_27_textbook": 29,
+   "mapping_needs_review": 0
   },
   {
    "year": "2019",
@@ -63,10 +62,10 @@
    "questions": 40,
    "records_incl_OR": 47,
    "marks_total_main": 80,
-   "verified": 6,
-   "partially_verified": 29,
-   "needs_manual_review": 12,
-   "not_in_2026_27_textbook": 6,
+   "verified": 41,
+   "partially_verified": 5,
+   "needs_manual_review": 1,
+   "not_in_2026_27_textbook": 14,
    "mapping_needs_review": 0
   },
   {
@@ -75,10 +74,10 @@
    "questions": 38,
    "records_incl_OR": 45,
    "marks_total_main": 80,
-   "verified": 5,
-   "partially_verified": 31,
-   "needs_manual_review": 9,
-   "not_in_2026_27_textbook": 5,
+   "verified": 40,
+   "partially_verified": 4,
+   "needs_manual_review": 1,
+   "not_in_2026_27_textbook": 9,
    "mapping_needs_review": 0
   },
   {
@@ -87,10 +86,10 @@
    "questions": 40,
    "records_incl_OR": 40,
    "marks_total_main": 40,
-   "verified": 5,
+   "verified": 37,
    "partially_verified": 0,
-   "needs_manual_review": 35,
-   "not_in_2026_27_textbook": 4,
+   "needs_manual_review": 3,
+   "not_in_2026_27_textbook": 5,
    "mapping_needs_review": 0
   },
   {
@@ -99,11 +98,11 @@
    "questions": 38,
    "records_incl_OR": 45,
    "marks_total_main": 80,
-   "verified": 6,
-   "partially_verified": 33,
-   "needs_manual_review": 6,
-   "not_in_2026_27_textbook": 5,
-   "mapping_needs_review": 1
+   "verified": 40,
+   "partially_verified": 4,
+   "needs_manual_review": 1,
+   "not_in_2026_27_textbook": 9,
+   "mapping_needs_review": 0
   },
   {
    "year": "2023",
@@ -111,11 +110,11 @@
    "questions": 38,
    "records_incl_OR": 45,
    "marks_total_main": 80,
-   "verified": 4,
-   "partially_verified": 29,
-   "needs_manual_review": 12,
-   "not_in_2026_27_textbook": 7,
-   "mapping_needs_review": 1
+   "verified": 39,
+   "partially_verified": 6,
+   "needs_manual_review": 0,
+   "not_in_2026_27_textbook": 12,
+   "mapping_needs_review": 0
   },
   {
    "year": "2024",
@@ -123,10 +122,10 @@
    "questions": 38,
    "records_incl_OR": 45,
    "marks_total_main": 80,
-   "verified": 8,
-   "partially_verified": 21,
-   "needs_manual_review": 16,
-   "not_in_2026_27_textbook": 4,
+   "verified": 42,
+   "partially_verified": 3,
+   "needs_manual_review": 0,
+   "not_in_2026_27_textbook": 9,
    "mapping_needs_review": 0
   },
   {
@@ -135,11 +134,11 @@
    "questions": 38,
    "records_incl_OR": 45,
    "marks_total_main": 80,
-   "verified": 7,
-   "partially_verified": 24,
-   "needs_manual_review": 14,
+   "verified": 45,
+   "partially_verified": 0,
+   "needs_manual_review": 0,
    "not_in_2026_27_textbook": 0,
-   "mapping_needs_review": 1
+   "mapping_needs_review": 0
   },
   {
    "year": "2026",

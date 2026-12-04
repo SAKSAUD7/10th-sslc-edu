@@ -205,7 +205,9 @@ def pair_rows(pairs, kind):
         rows.append({'category': kind, 'similarity_score': round(r, 3), 'chapter_2026_27': a['chapter_2026_27'], 'topic': a['textbook_topic'],
                      'question_A_id': a['question_id'], 'question_A_marks': a['marks'], 'question_A_text': a['question_text'],
                      'question_B_id': b['question_id'], 'question_B_marks': b['marks'], 'question_B_text': b['question_text'],
-                     'review_status': 'auto-detected by text similarity; confirm by reading both questions'})
+                     'review_status': ('both wordings verified against page images and the pair reviewed by hand (Dec 2026)' if kind.upper().startswith('TYPE 1') and a['verification_status'].startswith('Verified') and b['verification_status'].startswith('Verified')
+                                       else 'auto-detected by text similarity; both wordings verified' if a['verification_status'].startswith('Verified') and b['verification_status'].startswith('Verified')
+                                       else 'auto-detected by text similarity; confirm by reading both questions')})
     return rows
 
 

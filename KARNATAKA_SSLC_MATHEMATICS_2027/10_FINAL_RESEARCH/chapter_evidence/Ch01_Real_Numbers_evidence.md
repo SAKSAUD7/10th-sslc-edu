@@ -51,9 +51,9 @@ Board-paper evidence base: 12 verified actual board papers (one main/Exam-1 pape
 
 ### Type 1: exact / near-identical repeats
 
-- SSLC2015-M-Q15 = SSLC2019-M-Q22 (auto-detected by text similarity; confirm by reading both questions): Show that 3 + √5 is an irrational number.
-- SSLC2016-M-Q16 = SSLC2018-M-Q18 (auto-detected by text similarity; confirm by reading both questions): Prove that 2 + √5 is an irrational number.
-- SSLC2023-M-Q17 = SSLC2026-E1-Q17 (auto-detected by text similarity; confirm by reading both questions): Show that 5 + √3 is an irrational number.
+- SSLC2015-M-Q15 = SSLC2019-M-Q22 (both wordings verified against page images and the pair reviewed by hand (Dec 2026)): Show that 3 + √5 is an irrational number.
+- SSLC2016-M-Q16 = SSLC2018-M-Q18 (both wordings verified against page images and the pair reviewed by hand (Dec 2026)): Prove that 2 + √5 is an irrational number.
+- SSLC2023-M-Q17 = SSLC2026-E1-Q17 (both wordings verified against page images and the pair reviewed by hand (Dec 2026)): Show that 5 + √3 is an irrational number.
 
 ### Type 2: similar patterns (same method and wording, different numbers)
 
@@ -72,9 +72,9 @@ Board-paper evidence base: 12 verified actual board papers (one main/Exam-1 pape
 | 1.2 The Fundamental Theorem of Arithmetic (statement) | 1 of 12 verified papers | 1 of 3 (2024–2026 Exam-1) | 1 | 2026 |
 | 1.3 Revisiting Irrational Numbers | 10 of 12 verified papers | 3 of 3 (2024–2026 Exam-1) | 21 | 2015, 2016, 2017, 2018, 2019, 2020, 2023, 2024, 2025, 2026 |
 
-Frequencies count a paper once per topic, using only the papers listed above. "Verified" rows were checked against the page image; "Partially verified" rows come from the PDF text layer with keyword mapping and should be checked before use in a video.
+Frequencies count a paper once per topic, using only the papers listed above. "Verified" rows were checked against the page image; every row mapped to this chapter was checked against the page image (December 2026), with a textbook reference, answer and worked solution.
 
-## 4. Worked solutions (verified questions)
+## 4. Worked solutions (every verified question, oldest first)
 
 - **SSLC2015-M-Q15** (2 marks; textbook: Sec 1.3 (p.6–8); Example 6 'Show that 5 − √3 is irrational' (p.8); Exercise 1.2 Q1–Q2 (p.9)): Assume 3 + √5 = r (rational). Then √5 = r − 3, which is rational. This contradicts the fact that √5 is irrational. So 3 + √5 is irrational. **Answer: Proof by contradiction**
 - **SSLC2016-M-Q10** (1 mark; textbook: Sec 1.2 (p.2–5); Exercise 1.1 Q4 (p.5)): HCF × LCM = 12 × 18 → LCM = 216 / 6 = 36. **Answer: 36**

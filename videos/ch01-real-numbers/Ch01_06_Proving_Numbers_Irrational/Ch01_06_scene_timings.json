@@ -1,0 +1,372 @@
+{
+ "s1": {
+  "dur": 33.27,
+  "marks": [
+   [
+    "If there is one question from this chapter you must master, it's this one.",
+    0.0,
+    4.05
+   ],
+   [
+    "Prove that a number like five plus root three is irrational.",
+    4.35,
+    3.35
+   ],
+   [
+    "It appeared in the SSLC papers of twenty fifteen, twenty sixteen, twenty seventeen, twenty eighteen, twenty nineteen, twenty twenty-three, twenty twenty-four, twenty twenty-five and twenty twenty-six. And twenty twenty asked for root five.",
+    8.0,
+    15.74
+   ],
+   [
+    "That's ten of the last twelve papers. Two easy marks, almost every year.",
+    24.05,
+    4.39
+   ],
+   [
+    "Proving numbers irrational. The most repeated question in Chapter 1.",
+    28.74,
+    4.22
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 32.8,
+  "marks": [
+   [
+    "Here's the key idea.",
+    0.0,
+    1.32
+   ],
+   [
+    "Rational numbers are a closed club. Add, subtract, multiply or divide two rationals, except dividing by zero, and you always get a rational.",
+    1.62,
+    10.01
+   ],
+   [
+    "Now suppose five plus root three were rational. Subtract five, which is also rational.",
+    11.93,
+    5.8
+   ],
+   [
+    "What's left is root three, and it would have to be rational too.",
+    18.03,
+    3.39
+   ],
+   [
+    "But we already proved root three is irrational. Impossible! So five plus root three must be irrational.",
+    21.72,
+    6.57
+   ],
+   [
+    "That's the whole trick. Isolate the root, and show it would become rational.",
+    28.59,
+    3.9
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 46.58,
+  "marks": [
+   [
+    "Let's see it in the textbook's Example 6, which also came word for word in the SSLC twenty seventeen paper. Show that five minus root three is irrational.",
+    0.0,
+    10.47
+   ],
+   [
+    "Let us assume, to the contrary, that five minus root three is rational.",
+    10.77,
+    4.35
+   ],
+   [
+    "So we can find coprime integers a and b, with b not zero, such that five minus root three equals a by b.",
+    15.43,
+    7.34
+   ],
+   [
+    "Rearranging, root three equals five minus a by b, which is five b minus a, over b.",
+    23.07,
+    6.02
+   ],
+   [
+    "Since a and b are integers, five b minus a over b is rational. So root three would be rational.",
+    29.38,
+    6.38
+   ],
+   [
+    "But this contradicts the fact that root three is irrational.",
+    36.06,
+    3.07
+   ],
+   [
+    "This contradiction has arisen because of our incorrect assumption. So, five minus root three is irrational.",
+    39.43,
+    6.85
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 45.96,
+  "marks": [
+   [
+    "Now the latest board question. SSLC twenty twenty-six, question seventeen, two marks. The same question also came in twenty twenty-three.",
+    0.0,
+    9.81
+   ],
+   [
+    "Prove that five plus root three is an irrational number.",
+    10.11,
+    3.29
+   ],
+   [
+    "Assume, to the contrary, that five plus root three is rational. Then five plus root three equals a by b, where a and b are coprime integers and b is not zero.",
+    13.7,
+    11.16
+   ],
+   [
+    "So root three equals a by b minus five, which is a minus five b, over b.",
+    25.16,
+    5.14
+   ],
+   [
+    "Since a and b are integers, a minus five b over b is rational. So root three is rational.",
+    30.6,
+    6.1
+   ],
+   [
+    "But root three is irrational. This is a contradiction.",
+    37.0,
+    3.26
+   ],
+   [
+    "Hence, five plus root three is an irrational number. That's a full two-mark answer.",
+    40.56,
+    5.1
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 30.47,
+  "marks": [
+   [
+    "What about a product? The textbook's Example 7. Show that three root two is irrational.",
+    0.0,
+    5.38
+   ],
+   [
+    "Assume, to the contrary, that three root two is rational. So three root two equals a by b, with a and b coprime and b not zero.",
+    5.68,
+    8.53
+   ],
+   [
+    "Divide both sides by three. Root two equals a over three b.",
+    14.51,
+    4.2
+   ],
+   [
+    "Since three, a and b are integers, a over three b is rational. So root two would be rational.",
+    19.01,
+    5.95
+   ],
+   [
+    "But root two is irrational. Contradiction! So three root two is irrational.",
+    25.26,
+    4.91
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 34.33,
+  "marks": [
+   [
+    "Exercise one point two, question two, combines both ideas. Prove that three plus two root five is irrational.",
+    0.0,
+    7.64
+   ],
+   [
+    "Assume three plus two root five equals a by b, with a and b coprime and b not zero.",
+    7.94,
+    5.65
+   ],
+   [
+    "Subtract three. Two root five equals a by b minus three, which is a minus three b, over b.",
+    13.89,
+    6.4
+   ],
+   [
+    "Divide by two. Root five equals a minus three b, over two b.",
+    20.59,
+    4.48
+   ],
+   [
+    "That's rational, so root five would be rational. But root five is irrational. Contradiction. So three plus two root five is irrational.",
+    25.37,
+    8.66
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 29.77,
+  "marks": [
+   [
+    "Exercise one point two, question three, part one. Prove that one over root two is irrational.",
+    0.0,
+    5.95
+   ],
+   [
+    "Assume one over root two equals a by b, with a and b coprime, and b not zero. Since one over root two is not zero, a is not zero either.",
+    6.25,
+    9.58
+   ],
+   [
+    "Flip both sides. Root two equals b over a.",
+    16.13,
+    3.11
+   ],
+   [
+    "Since a and b are integers and a is not zero, b over a is rational. So root two would be rational.",
+    19.55,
+    6.42
+   ],
+   [
+    "Contradiction. So one over root two is irrational.",
+    26.27,
+    3.2
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 33.65,
+  "marks": [
+   [
+    "And a minus sign question from the official twenty twenty-six, twenty-seven model question paper four. Prove that two minus root five is an irrational number.",
+    0.0,
+    10.03
+   ],
+   [
+    "Assume two minus root five equals a by b, with a and b coprime and b not zero.",
+    10.33,
+    5.35
+   ],
+   [
+    "Then root five equals two minus a by b, which is two b minus a, over b.",
+    15.98,
+    5.03
+   ],
+   [
+    "That's rational, so root five would be rational. Contradiction. So two minus root five is irrational.",
+    21.32,
+    6.53
+   ],
+   [
+    "Careful with the signs. Move root five to one side, and everything else to the other.",
+    28.14,
+    5.21
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 39.11,
+  "marks": [
+   [
+    "Here's the answer template that works for every version of this question.",
+    0.0,
+    3.93
+   ],
+   [
+    "Line one. Assume, to the contrary, that the number is rational.",
+    4.23,
+    4.12
+   ],
+   [
+    "Line two. Write it equal to a by b, with a and b coprime, and b not zero.",
+    8.64,
+    5.14
+   ],
+   [
+    "Line three. Rearrange to get the square root alone on one side.",
+    14.08,
+    3.84
+   ],
+   [
+    "Line four. Say the other side is rational, because a and b are integers. So the root would be rational.",
+    18.22,
+    6.14
+   ],
+   [
+    "Line five. This contradicts the fact that the root is irrational. Hence the number is irrational.",
+    24.67,
+    5.95
+   ],
+   [
+    "Common mistakes: forgetting b is not zero, getting the sign wrong when rearranging, and not writing the final conclusion.",
+    30.92,
+    7.89
+   ]
+  ]
+ },
+ "s10": {
+  "dur": 33.37,
+  "marks": [
+   [
+    "Your turn. Pause and write full proofs for these real board questions.",
+    0.0,
+    4.12
+   ],
+   [
+    "From twenty twenty-four: prove that three plus root two is irrational.",
+    4.42,
+    4.03
+   ],
+   [
+    "From twenty twenty-five: prove that six plus root two is irrational.",
+    8.75,
+    4.07
+   ],
+   [
+    "From twenty fifteen and twenty nineteen: prove that three plus root five is irrational. And from twenty sixteen and twenty eighteen: two plus root five.",
+    13.12,
+    9.39
+   ],
+   [
+    "From the model papers: seven plus root five, and four plus root three.",
+    22.81,
+    4.29
+   ],
+   [
+    "And from the textbook: seven root five. Hint for all of them: use the five-line template.",
+    27.4,
+    5.67
+   ]
+  ]
+ },
+ "s11": {
+  "dur": 29.55,
+  "marks": [
+   [
+    "And that completes Chapter 1, Real Numbers.",
+    0.0,
+    2.62
+   ],
+   [
+    "You learned the Fundamental Theorem of Arithmetic, H C F and L C M by prime factorisation, the H C F times L C M rule, word problems, and how to prove numbers irrational.",
+    2.92,
+    12.76
+   ],
+   [
+    "In the board exam, this chapter carries five marks. One one-mark question, and two two-mark questions.",
+    15.98,
+    6.46
+   ],
+   [
+    "Next up, Chapter 2, Polynomials.",
+    22.75,
+    2.26
+   ],
+   [
+    "This was ACE. Keep practising, and see you in the next chapter.",
+    25.31,
+    3.95
+   ]
+  ]
+ }
+}

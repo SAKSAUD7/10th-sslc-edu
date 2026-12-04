@@ -7,7 +7,7 @@ Blueprint weight: 5 marks (one 1-mark + two 2-mark questions).
 | 01 | Fundamental Theorem of Arithmetic (7:55) | done |
 | 02 | HCF and LCM by Prime Factorisation (7:08) | done |
 | 03 | HCF × LCM = Product of the Numbers (7:35) | done |
-| 04 | HCF and LCM Word Problems | planned |
+| 04 | HCF and LCM Word Problems (7:29) | done |
 | 05 | Why √2 Is Irrational | planned |
 | 06 | Proving Numbers Irrational (p ± √q) | planned |
 

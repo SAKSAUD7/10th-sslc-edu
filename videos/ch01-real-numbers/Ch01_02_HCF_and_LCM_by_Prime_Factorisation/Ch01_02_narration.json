@@ -1,0 +1,87 @@
+[
+{"id":"s1","segments":[
+"A carpenter has two wooden planks, twelve feet and eighteen feet long.",
+"She wants to cut both into pieces of the same length, as long as possible, with nothing left over.",
+"Six feet works perfectly. Two pieces from the first plank, three from the second. Six is the H C F.",
+"Now imagine two runners. One completes a lap every twelve minutes, the other every eighteen.",
+"They meet again at the start after thirty-six minutes. Thirty-six is the L C M.",
+"In this video, you'll learn the fastest, exam-ready way to find both. Using prime factorisation."]},
+{"id":"s2","segments":[
+"First, what do these words mean?",
+"The factors of twelve are one, two, three, four, six and twelve.",
+"The factors of eighteen are one, two, three, six, nine and eighteen.",
+"The common factors are one, two, three and six. The highest of them is six.",
+"That's why it is called the Highest Common Factor, or H C F.",
+"Now multiples. Twelve, twenty-four, thirty-six, forty-eight, and so on.",
+"Eighteen, thirty-six, fifty-four, and so on.",
+"The smallest common multiple is thirty-six. The Least Common Multiple, or L C M.",
+"Listing works for small numbers. But for big numbers, it's slow. So let's use primes."]},
+{"id":"s3","segments":[
+"Write both numbers as products of powers of primes.",
+"Twelve is two squared times three. Eighteen is two times three squared.",
+"Now put the powers in a table. One column for each prime.",
+"For the H C F, take the smallest power of each common prime.",
+"For two, the smallest power is two to the one. For three, it is three to the one.",
+"So the H C F is two times three, which is six.",
+"For the L C M, take the greatest power of each prime involved.",
+"For two, that's two squared. For three, three squared.",
+"So the L C M is four times nine, which is thirty-six. Exactly what we found by listing.",
+"Remember this rule. H C F: smallest powers of common primes. L C M: greatest powers of all primes."]},
+{"id":"s4","segments":[
+"Let's check the rule on the textbook's Example 2. Find the L C M and H C F of six and twenty.",
+"Six is two times three. Twenty is two squared times five.",
+"The only common prime is two. Its smallest power is two to the one. So the H C F is two.",
+"For the L C M, take two squared, three, and five. That's sixty."]},
+{"id":"s5","segments":[
+"The same method works for three numbers. Textbook Example 4. Find the H C F and L C M of six, seventy-two and one hundred and twenty.",
+"Six is two times three. Seventy-two is two cubed times three squared. One hundred and twenty is two cubed times three times five.",
+"For the H C F, the common primes are two and three. Their smallest powers are two to the one and three to the one. So the H C F is six.",
+"Five is not common, because six and seventy-two don't have it. So it stays out of the H C F.",
+"For the L C M, take the greatest powers: two cubed, three squared, and five. Eight times nine times five is three hundred and sixty.",
+"One warning from the textbook. For three numbers, the product of the numbers is not equal to H C F times L C M. That rule only works for two numbers."]},
+{"id":"s6","segments":[
+"Now let's solve real board exam questions on H C F and L C M."]},
+{"id":"s7","segments":[
+"From the SSLC twenty eighteen paper, for one mark. Find the H C F of fourteen and twenty-one.",
+"Fourteen is two times seven. Twenty-one is three times seven.",
+"The only common prime is seven. So the H C F is seven."]},
+{"id":"s8","segments":[
+"From the SSLC twenty twenty-five paper. A multiple choice question. The L C M of two and three is",
+"Two and three are both prime, so they share no common factor except one.",
+"The L C M takes both primes: two times three, six. The answer is D, six.",
+"Quick tip: for two different primes, the H C F is always one, and the L C M is their product."]},
+{"id":"s9","segments":[
+"Now a two-mark question, from the SSLC twenty twenty-six paper.",
+"Find the H C F of one hundred and thirty-five and seventy-five by prime factorisation method, and then find the L C M of H C F of one hundred and thirty-five and seventy-five, and twenty.",
+"Step one. One hundred and thirty-five is three cubed times five.",
+"Seventy-five is three times five squared.",
+"Common primes are three and five. Smallest powers: three to the one, and five to the one. So the H C F is fifteen.",
+"Step two. Now find the L C M of fifteen and twenty.",
+"Fifteen is three times five. Twenty is two squared times five.",
+"Greatest powers: two squared, three, and five. So the L C M is sixty.",
+"Read the question carefully. It asks for two answers: the H C F is fifteen, and the L C M is sixty."]},
+{"id":"s10","segments":[
+"This one is from the official twenty twenty-six, twenty-seven model question paper. Find the L C M and H C F of seventy-two and one hundred and twenty by prime factorization method.",
+"Seventy-two is two cubed times three squared. One hundred and twenty is two cubed times three times five.",
+"H C F: two cubed times three, which is twenty-four.",
+"L C M: two cubed times three squared times five, which is three hundred and sixty."]},
+{"id":"s11","segments":[
+"One more from the textbook. Exercise one point one, question three, part two. Find the L C M and H C F of seventeen, twenty-three and twenty-nine.",
+"All three are prime numbers. There is no common prime at all.",
+"So the H C F is one.",
+"And the L C M is simply their product. Seventeen times twenty-three times twenty-nine is eleven thousand, three hundred and thirty-nine."]},
+{"id":"s12","segments":[
+"Your turn. Pause the video and try these.",
+"Find the L C M and H C F of twelve, fifteen and twenty-one. Hint: three is the only prime common to all three.",
+"Find the L C M and H C F of eight, nine and twenty-five. Hint: do they share any prime at all?",
+"Find the H C F and L C M of sixty-eight and seventy-two by prime factorisation. Hint: sixty-eight is two squared times seventeen.",
+"What is the H C F of the smallest composite number and the smallest prime number? Hint: name the two numbers first.",
+"And what is the H C F of any two consecutive natural numbers? Hint: try a few pairs."]},
+{"id":"s13","segments":[
+"Let's recap.",
+"Write each number as a product of powers of primes.",
+"For the H C F, take the smallest power of each common prime.",
+"For the L C M, take the greatest power of every prime involved.",
+"In the next video, we'll discover a shortcut that links H C F and L C M, and use it to solve some of the most repeated one-mark questions.",
+"This was ACE. See you in the next one."]}
+]

@@ -6,7 +6,7 @@ Blueprint weight: 8 marks (two 1-mark, one 2-mark and one 4-mark question). Appe
 |---|---|---|
 | 01 | Three Cases and the Ratio Test (6:50) | done |
 | 02 | Find the Unknown from the Ratios (5:35) | done |
-| 03 | Graphical Method (the 4-mark question) | planned |
+| 03 | The Graphical Method (5:54) | done |
 | 04 | Elimination and Substitution (the 2-mark question) | planned |
 | 05 | Word Problems | planned |
 

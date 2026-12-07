@@ -1,0 +1,237 @@
+{
+ "s1": {
+  "dur": 25.92,
+  "marks": [
+   [
+    "Two delivery riders start from the same depot and ride along straight roads. Will their paths cross, never meet, or run on exactly the same road?",
+    0.0,
+    9.34
+   ],
+   [
+    "Last time we used the ratios to decide. Today the board hides one number, like k or p, and tells you the case. Your job is to find the missing number.",
+    9.64,
+    9.94
+   ],
+   [
+    "Chapter three, Pair of Linear Equations. Video two: finding the unknown from the ratios.",
+    19.89,
+    5.74
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 25.22,
+  "marks": [
+   [
+    "Here's the plan. First, read the case from the question. Coincident, parallel, or a unique solution.",
+    0.0,
+    6.4
+   ],
+   [
+    "Second, write the matching rule. Coincident: all three ratios equal. Parallel: the first two equal, and the third different. Unique: the first two not equal.",
+    6.7,
+    10.18
+   ],
+   [
+    "Third, put in the numbers and solve the small equation you get.",
+    17.18,
+    3.56
+   ],
+   [
+    "And for parallel lines, always check the third ratio at the end.",
+    21.04,
+    3.88
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 36.4,
+  "marks": [
+   [
+    "SSLC twenty twenty-three. If the pair of lines x plus two y minus four equals zero, and a x plus b y minus twelve equals zero, are coincident lines, then find the values of a and b.",
+    0.0,
+    13.53
+   ],
+   [
+    "Coincident means all three ratios are equal. The c ratio has no unknown: minus four by minus twelve, which is one third.",
+    13.83,
+    8.49
+   ],
+   [
+    "So one by a equals one third, giving a equals three. And two by b equals one third, giving b equals six.",
+    22.62,
+    6.98
+   ],
+   [
+    "So a is three and b is six. Notice, the second line is just the first one multiplied by three.",
+    29.89,
+    6.21
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 29.17,
+  "marks": [
+   [
+    "SSLC twenty twenty-one asked the same idea as a multiple choice. If two x plus three y plus seven equals zero, and a x plus b y plus fourteen equals zero, are coincident, then a and b are",
+    0.0,
+    14.06
+   ],
+   [
+    "The c ratio is seven by fourteen, one half. So two by a is one half, and a is four. Three by b is one half, and b is six.",
+    14.36,
+    8.7
+   ],
+   [
+    "Four and six. Option C. Again, the second equation is the first one doubled.",
+    23.36,
+    5.5
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 46.96,
+  "marks": [
+   [
+    "SSLC twenty twenty-six. If the lines represented by four x plus p y plus eight equals zero, and four x plus four y plus two equals zero, are parallel, then find the value of p.",
+    0.0,
+    13.48
+   ],
+   [
+    "Parallel means a one by a two equals b one by b two. Four by four is one. So p by four is one, and p equals four.",
+    13.78,
+    8.41
+   ],
+   [
+    "Now check the third ratio. Eight by two is four, which is not one. So the lines really are parallel, not coincident. p equals four.",
+    22.49,
+    9.09
+   ],
+   [
+    "The model paper four asks the same with twelve x plus p y plus eight, and four x plus two y plus two. Twelve by four is three, so p by two is three, and p is six. Eight by two is four, not three. Parallel.",
+    31.88,
+    14.78
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 55.09,
+  "marks": [
+   [
+    "Now a two-mark question. SSLC twenty twenty. Find the value of k, if the pair of linear equations two x minus three y equals eight, and two into k minus four, x, minus k y equals k plus three, are inconsistent.",
+    0.0,
+    16.47
+   ],
+   [
+    "Inconsistent means no solution, which means parallel lines. So a one by a two equals b one by b two, and that is not equal to c one by c two.",
+    16.77,
+    10.37
+   ],
+   [
+    "Two by two into k minus four, equals minus three by minus k. Cross-multiply: two k equals six into k minus four. Two k equals six k minus twenty-four. So four k is twenty-four, and k equals six.",
+    27.44,
+    15.68
+   ],
+   [
+    "Check the third ratio. With k equal to six, c one by c two is eight by nine. And a one by a two is two by four, one half. Different. So k equals six.",
+    43.42,
+    11.37
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 39.83,
+  "marks": [
+   [
+    "One more textbook favourite, from exercise three point one, question six. Given two x plus three y minus eight equals zero, write another equation so that the pair is intersecting, parallel, or coincident.",
+    0.0,
+    13.87
+   ],
+   [
+    "For intersecting lines, change the ratio of x and y. For example, three x plus two y minus seven equals zero.",
+    14.17,
+    8.06
+   ],
+   [
+    "For parallel lines, keep x and y in the same ratio, but change the constant. Four x plus six y minus nine equals zero.",
+    22.53,
+    9.0
+   ],
+   [
+    "For coincident lines, multiply the whole equation by a number. Four x plus six y minus sixteen equals zero.",
+    31.83,
+    7.7
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 45.34,
+  "marks": [
+   [
+    "Your turn. Pause and find the unknown.",
+    0.0,
+    2.35
+   ],
+   [
+    "One. Three x plus two y minus five equals zero, and six x plus k y minus ten equals zero, are coincident. Find k.",
+    2.65,
+    9.0
+   ],
+   [
+    "Two. Two x plus k y plus three equals zero, and four x plus six y plus five equals zero, are parallel. Find k.",
+    11.95,
+    8.73
+   ],
+   [
+    "Three. x plus two y plus three equals zero, and a x plus four y plus six equals zero, are coincident. Find a.",
+    20.97,
+    8.28
+   ],
+   [
+    "Four. Write an equation that makes a parallel pair with two x plus three y minus eight equals zero.",
+    29.55,
+    6.66
+   ],
+   [
+    "Five. For what values of k does k x plus two y equals five, and three x plus y equals one, have a unique solution?",
+    36.51,
+    8.53
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 23.45,
+  "marks": [
+   [
+    "Let's recap.",
+    0.0,
+    1.0
+   ],
+   [
+    "Read the case, write the matching rule, and solve for the unknown.",
+    1.3,
+    3.69
+   ],
+   [
+    "Coincident: all three ratios equal. Use the complete ratio to find each unknown.",
+    5.29,
+    5.61
+   ],
+   [
+    "Parallel or inconsistent: first two equal, third different. Always check the third.",
+    11.2,
+    5.42
+   ],
+   [
+    "Next, the four-mark question: solving a pair of equations by the graphical method.",
+    16.92,
+    4.97
+   ],
+   [
+    "See you there.",
+    22.19,
+    0.96
+   ]
+  ]
+ }
+}

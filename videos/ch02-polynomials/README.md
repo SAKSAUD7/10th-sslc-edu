@@ -5,7 +5,7 @@ Blueprint weight: 5 marks (two 1-mark + one 3-mark question).
 | # | Video | Status |
 |---|---|---|
 | 01 | Polynomials: Degree and Zeroes (6:37) | done |
-| 02 | Zeroes on a Graph | planned |
+| 02 | Zeroes on a Graph (7:06) | done |
 | 03 | Zeroes and Coefficients (find zeroes and verify) | planned |
 | 04 | Forming a Quadratic from Sum and Product of Zeroes | planned |
 

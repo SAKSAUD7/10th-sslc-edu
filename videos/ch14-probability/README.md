@@ -6,7 +6,7 @@ Karnataka SSLC Class 10 Maths (81E, 2026–27 book). Each folder holds the mp4, 
 |---|---|---|
 | 01 | What Is Probability? | done |
 | 02 | Complementary Events | done |
-| 03 | Balls, Cards and Number Cards | in progress |
+| 03 | Balls, Cards and Number Cards | done |
 | 04 | Two Coins and Two Dice | in progress |
 | 05 | Board Questions Solved | in progress |
 

@@ -1,0 +1,367 @@
+{
+ "s1": {
+  "dur": 21.7,
+  "marks": [
+   [
+    "Here's a puzzle. Two secret numbers are hiding inside x squared minus seven x plus ten.",
+    0.0,
+    5.76
+   ],
+   [
+    "Without solving anything, can you tell me what they add up to? And what they multiply to?",
+    6.06,
+    4.95
+   ],
+   [
+    "It turns out the polynomial gives them away. The answer is written right there in its coefficients.",
+    11.31,
+    5.44
+   ],
+   [
+    "Chapter two, Polynomials. Video three: zeroes and coefficients.",
+    17.05,
+    4.35
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 34.48,
+  "marks": [
+   [
+    "First, we need the zeroes. You learnt the tool in class nine: splitting the middle term.",
+    0.0,
+    5.03
+   ],
+   [
+    "Take two x squared minus eight x plus six. Multiply the first and last coefficients: two times six is twelve.",
+    5.33,
+    7.74
+   ],
+   [
+    "Now find two numbers that multiply to twelve and add to minus eight. Minus six and minus two.",
+    13.38,
+    6.31
+   ],
+   [
+    "Split minus eight x into minus six x minus two x, and group. Two x into x minus three, minus two into x minus three.",
+    19.99,
+    8.7
+   ],
+   [
+    "That's two into x minus one, into x minus three. So the zeroes are one and three.",
+    29.0,
+    5.18
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 32.07,
+  "marks": [
+   [
+    "Now look closely. The zeroes are one and three.",
+    0.0,
+    2.82
+   ],
+   [
+    "Their sum is four. And minus b by a is minus of minus eight, by two. Also four!",
+    3.12,
+    5.5
+   ],
+   [
+    "Their product is three. And c by a is six by two. Also three!",
+    8.92,
+    4.07
+   ],
+   [
+    "Try another: three x squared plus five x minus two factorises as three x minus one, into x plus two. Zeroes one third and minus two.",
+    13.29,
+    10.18
+   ],
+   [
+    "Sum: minus five by three, which is minus b by a. Product: minus two by three, which is c by a. It works again.",
+    23.77,
+    8.0
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 40.39,
+  "marks": [
+   [
+    "Why does this always happen? Let alpha and beta be the zeroes of a x squared plus b x plus c.",
+    0.0,
+    6.06
+   ],
+   [
+    "Then x minus alpha and x minus beta are factors. So the polynomial equals k times x minus alpha, into x minus beta.",
+    6.36,
+    9.32
+   ],
+   [
+    "Multiply out: k x squared, minus k into alpha plus beta, x, plus k alpha beta.",
+    15.98,
+    6.25
+   ],
+   [
+    "Compare coefficients. a equals k. b equals minus k into alpha plus beta. c equals k alpha beta.",
+    22.53,
+    7.55
+   ],
+   [
+    "So alpha plus beta equals minus b by a. And alpha beta equals c by a.",
+    30.38,
+    5.53
+   ],
+   [
+    "Remember the signs. The sum has a minus. The product does not.",
+    36.21,
+    3.88
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 24.18,
+  "marks": [
+   [
+    "These two formulas are asked directly as one-mark questions.",
+    0.0,
+    3.93
+   ],
+   [
+    "SSLC twenty twenty-four. If alpha and beta are the zeroes of a x squared plus b x plus c, then alpha beta is",
+    4.23,
+    8.15
+   ],
+   [
+    "The product of the zeroes is c by a. Option D.",
+    12.67,
+    3.37
+   ],
+   [
+    "The twenty twenty-six, twenty-seven model paper three asks for alpha plus beta instead. That's minus b by a.",
+    16.35,
+    7.53
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 43.53,
+  "marks": [
+   [
+    "Now the big three-mark question. It has appeared again and again.",
+    0.0,
+    3.84
+   ],
+   [
+    "SSLC twenty twenty-five, and the twenty twenty-three paper too. Find the zeroes of x squared plus seven x plus ten, and verify the relationship between the zeroes and the coefficients. This is also textbook Example two.",
+    4.14,
+    15.08
+   ],
+   [
+    "Step one. Write a, b and c. a is one, b is seven, c is ten.",
+    19.52,
+    4.27
+   ],
+   [
+    "Step two. Find two numbers that multiply to ten and add to seven. Five and two.",
+    24.09,
+    5.53
+   ],
+   [
+    "Split and group: x into x plus five, plus two into x plus five. That's x plus two, into x plus five.",
+    29.91,
+    7.77
+   ],
+   [
+    "Step three. Set each factor to zero. The zeroes are minus two and minus five.",
+    37.98,
+    5.25
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 28.17,
+  "marks": [
+   [
+    "Step four. Verify the sum.",
+    0.0,
+    1.92
+   ],
+   [
+    "Alpha plus beta is minus two plus minus five, which is minus seven. And minus b by a is minus seven by one. Equal.",
+    2.22,
+    8.45
+   ],
+   [
+    "Step five. Verify the product. Minus two times minus five is ten. And c by a is ten by one. Equal. Verified!",
+    10.97,
+    8.28
+   ],
+   [
+    "The answer key gives half a mark for each step: splitting, the zeroes, the sum, its check, the product, and its check. So write every step.",
+    19.55,
+    8.32
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 50.08,
+  "marks": [
+   [
+    "SSLC twenty twenty-six. Find the zeroes of p of x equals x squared minus two x minus eight, and verify the relationship between the zeroes and the coefficients.",
+    0.0,
+    11.65
+   ],
+   [
+    "a is one, b is minus two, c is minus eight. We need two numbers that multiply to minus eight and add to minus two. Minus four and two.",
+    11.95,
+    9.05
+   ],
+   [
+    "x squared minus four x plus two x minus eight. That's x into x minus four, plus two into x minus four, so x minus four, into x plus two.",
+    21.29,
+    10.52
+   ],
+   [
+    "The zeroes are four and minus two.",
+    32.11,
+    2.03
+   ],
+   [
+    "Sum: four plus minus two is two. Minus b by a is minus of minus two, which is two. Product: minus eight, and c by a is minus eight. Verified.",
+    34.44,
+    10.24
+   ],
+   [
+    "This is exactly textbook exercise two point two, question one, part one.",
+    44.98,
+    4.8
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 32.97,
+  "marks": [
+   [
+    "The model papers use the same pattern. Model paper one: x squared minus five x minus fourteen.",
+    0.0,
+    6.49
+   ],
+   [
+    "Two numbers that multiply to minus fourteen and add to minus five: minus seven and two. The zeroes are seven and minus two.",
+    6.79,
+    8.51
+   ],
+   [
+    "Sum five equals minus b by a. Product minus fourteen equals c by a.",
+    15.6,
+    5.21
+   ],
+   [
+    "And SSLC twenty eighteen asked just for the zeroes of x squared minus fifteen x plus fifty. Minus ten and minus five split it. The zeroes are ten and five.",
+    21.1,
+    11.56
+   ]
+  ]
+ },
+ "s10": {
+  "dur": 40.03,
+  "marks": [
+   [
+    "Two special shapes you must also handle.",
+    0.0,
+    2.45
+   ],
+   [
+    "When there is no x term, like x squared minus three, use a squared minus b squared. The zeroes are root three and minus root three. That's textbook Example three.",
+    2.75,
+    10.6
+   ],
+   [
+    "Here b is zero. So the sum is zero, which is minus zero by one. The product is minus three, which is c by a.",
+    13.66,
+    7.89
+   ],
+   [
+    "When there is no constant term, like four u squared plus eight u, take out the common factor: four u into u plus two. The zeroes are zero and minus two.",
+    21.85,
+    10.3
+   ],
+   [
+    "Sum minus two equals minus eight by four. Product zero equals zero by four. The formulas never fail.",
+    32.45,
+    7.27
+   ]
+  ]
+ },
+ "s11": {
+  "dur": 21.51,
+  "marks": [
+   [
+    "Your turn. These are from textbook exercise two point two. Pause and try them.",
+    0.0,
+    4.84
+   ],
+   [
+    "One. x squared plus six x plus eight.",
+    5.14,
+    2.5
+   ],
+   [
+    "Two. Four s squared minus four s plus one.",
+    7.94,
+    2.77
+   ],
+   [
+    "Three. Six x squared minus three minus seven x. Rearrange it first.",
+    11.01,
+    4.65
+   ],
+   [
+    "Four. Three x squared minus x minus four.",
+    15.96,
+    2.82
+   ],
+   [
+    "Five. t squared minus fifteen.",
+    19.08,
+    2.13
+   ]
+  ]
+ },
+ "s12": {
+  "dur": 28.17,
+  "marks": [
+   [
+    "Let's recap.",
+    0.0,
+    1.0
+   ],
+   [
+    "Find the zeroes by splitting the middle term: two numbers whose product is a c and whose sum is b.",
+    1.3,
+    6.08
+   ],
+   [
+    "Sum of zeroes, alpha plus beta, is minus b by a. Product, alpha beta, is c by a.",
+    7.68,
+    6.23
+   ],
+   [
+    "To verify, calculate both sides and show they are equal. Every step earns marks.",
+    14.21,
+    5.42
+   ],
+   [
+    "Next, we'll run this backwards, and build a quadratic polynomial when you know the sum and product of its zeroes.",
+    19.93,
+    6.68
+   ],
+   [
+    "See you there.",
+    26.91,
+    0.96
+   ]
+  ]
+ }
+}

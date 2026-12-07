@@ -1,0 +1,327 @@
+{
+ "s1": {
+  "dur": 24.28,
+  "marks": [
+   [
+    "Last time, we went from a polynomial to its zeroes. Today, we go backwards.",
+    0.0,
+    4.93
+   ],
+   [
+    "I'm thinking of two numbers. They add up to five, and they multiply to six. Can you build a quadratic polynomial whose zeroes are those two numbers?",
+    5.23,
+    9.51
+   ],
+   [
+    "You don't even need to know the numbers. The sum and the product are enough.",
+    15.04,
+    3.84
+   ],
+   [
+    "Chapter two, Polynomials. Video four: forming a quadratic polynomial.",
+    19.18,
+    4.8
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 34.14,
+  "marks": [
+   [
+    "Suppose the zeroes are alpha and beta. Then x minus alpha and x minus beta are factors.",
+    0.0,
+    6.36
+   ],
+   [
+    "Multiply them. x squared, minus alpha x, minus beta x, plus alpha beta.",
+    6.66,
+    5.5
+   ],
+   [
+    "Group the middle terms: x squared minus alpha plus beta, x, plus alpha beta.",
+    12.46,
+    5.31
+   ],
+   [
+    "So here is the recipe. x squared, minus the sum times x, plus the product.",
+    18.07,
+    4.99
+   ],
+   [
+    "Any non-zero multiple k of this also has the same zeroes. So k is free to choose. Usually we take k equal to one, or a number that clears fractions.",
+    23.37,
+    10.47
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 16.26,
+  "marks": [
+   [
+    "Let's go back to the puzzle. Sum five, product six.",
+    0.0,
+    3.16
+   ],
+   [
+    "x squared minus five x plus six. That's it!",
+    3.46,
+    3.24
+   ],
+   [
+    "And it factorises as x minus two, into x minus three. So the secret numbers were two and three. They add to five and multiply to six.",
+    7.0,
+    8.96
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 27.03,
+  "marks": [
+   [
+    "Textbook Example four. Find a quadratic polynomial, the sum and product of whose zeroes are minus three and two.",
+    0.0,
+    7.42
+   ],
+   [
+    "x squared minus the sum times x. The sum is minus three, so minus minus three becomes plus three x.",
+    7.72,
+    6.87
+   ],
+   [
+    "Plus the product, two. The polynomial is x squared plus three x plus two.",
+    14.89,
+    4.78
+   ],
+   [
+    "Watch that sign. A negative sum gives a plus in the middle. This is the most common mistake in this question.",
+    19.97,
+    6.76
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 41.88,
+  "marks": [
+   [
+    "Now the three-mark version, from model paper four. Write the quadratic polynomial whose sum of the zeroes is two, and product of the zeroes is minus fifteen. Also find the zeroes of this polynomial.",
+    0.0,
+    13.08
+   ],
+   [
+    "Step one. Use the recipe. x squared minus two x, plus minus fifteen. So x squared minus two x minus fifteen.",
+    13.38,
+    8.34
+   ],
+   [
+    "Step two. Find the zeroes. Two numbers that multiply to minus fifteen and add to minus two: minus five and three.",
+    22.02,
+    7.57
+   ],
+   [
+    "x minus five, into x plus three. The zeroes are five and minus three.",
+    29.89,
+    4.95
+   ],
+   [
+    "Quick check: five plus minus three is two, and five times minus three is minus fifteen. Both match.",
+    35.14,
+    6.44
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 29.1,
+  "marks": [
+   [
+    "Model paper one, the OR question, is the same pattern. Sum two, product minus eight.",
+    0.0,
+    5.42
+   ],
+   [
+    "The polynomial is x squared minus two x minus eight. And look! That's the very polynomial from SSLC twenty twenty-six. Its zeroes are four and minus two.",
+    5.72,
+    11.05
+   ],
+   [
+    "Model paper three: sum three, product minus ten. x squared minus three x minus ten, which is x minus five, into x plus two. The zeroes are five and minus two.",
+    17.07,
+    11.73
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 30.28,
+  "marks": [
+   [
+    "What if the sum is a fraction? Textbook exercise two point two, question two, part one. Sum one by four, product minus one.",
+    0.0,
+    8.49
+   ],
+   [
+    "The recipe gives x squared minus one fourth x minus one.",
+    8.79,
+    3.52
+   ],
+   [
+    "Multiply by k equals four to clear the fraction. Four x squared minus x minus four. Same zeroes, neater polynomial.",
+    12.61,
+    8.62
+   ],
+   [
+    "Part two has a root: sum root two, product one third. Multiply by three: three x squared minus three root two x plus one.",
+    21.53,
+    8.45
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 26.91,
+  "marks": [
+   [
+    "SSLC twenty nineteen asked it with letters. The sum and product of the zeroes of a x squared plus b x plus c are minus three and two. Show that b plus c equals five a.",
+    0.0,
+    12.33
+   ],
+   [
+    "Use the formulas. Sum: minus b by a equals minus three. So b equals three a.",
+    12.63,
+    5.8
+   ],
+   [
+    "Product: c by a equals two. So c equals two a.",
+    18.73,
+    3.29
+   ],
+   [
+    "Add them. b plus c is three a plus two a, which is five a. Shown.",
+    22.32,
+    4.29
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 23.49,
+  "marks": [
+   [
+    "SSLC twenty twenty. If one zero of x squared minus six x plus k is twice the other, find k.",
+    0.0,
+    7.19
+   ],
+   [
+    "Let the zeroes be alpha and two alpha.",
+    7.49,
+    2.33
+   ],
+   [
+    "Their sum is three alpha. And minus b by a is six. So three alpha is six, and alpha is two. The zeroes are two and four.",
+    10.11,
+    7.94
+   ],
+   [
+    "k is c by a, the product. Two times four is eight. So k equals eight.",
+    18.35,
+    4.84
+   ]
+  ]
+ },
+ "s10": {
+  "dur": 27.18,
+  "marks": [
+   [
+    "Model paper two gives the difference instead of the product. Sum of the zeroes is one, and the difference is seven. Find the quadratic polynomial.",
+    0.0,
+    9.15
+   ],
+   [
+    "Write two equations. Alpha plus beta is one. Alpha minus beta is seven.",
+    9.45,
+    5.14
+   ],
+   [
+    "Add them: two alpha is eight, so alpha is four. Then beta is minus three.",
+    14.89,
+    4.57
+   ],
+   [
+    "Product: four times minus three is minus twelve. So the polynomial is x squared minus x minus twelve.",
+    19.76,
+    7.13
+   ]
+  ]
+ },
+ "s11": {
+  "dur": 22.49,
+  "marks": [
+   [
+    "Your turn. Find a quadratic polynomial with the given sum and product of zeroes.",
+    0.0,
+    5.38
+   ],
+   [
+    "One. Sum zero, product root five.",
+    5.68,
+    2.43
+   ],
+   [
+    "Two. Sum one, product one.",
+    8.41,
+    1.86
+   ],
+   [
+    "Three. Sum minus one fourth, product one fourth.",
+    10.56,
+    3.14
+   ],
+   [
+    "Four. Sum four, product one.",
+    14.0,
+    1.96
+   ],
+   [
+    "Five. One zero is three times the other in x squared minus eight x plus k. Find k.",
+    16.26,
+    5.93
+   ]
+  ]
+ },
+ "s12": {
+  "dur": 31.95,
+  "marks": [
+   [
+    "That completes chapter two. Let's recap the whole chapter.",
+    0.0,
+    3.33
+   ],
+   [
+    "Degree is the highest power. Linear is one, quadratic two, cubic three.",
+    3.63,
+    4.78
+   ],
+   [
+    "Zeroes are where the graph meets the x-axis. A polynomial of degree n has at most n zeroes.",
+    8.71,
+    6.29
+   ],
+   [
+    "For a quadratic, the sum of zeroes is minus b by a, and the product is c by a.",
+    15.3,
+    5.44
+   ],
+   [
+    "And to build a quadratic: x squared, minus the sum times x, plus the product.",
+    21.04,
+    4.95
+   ],
+   [
+    "Next up, chapter three: pair of linear equations in two variables.",
+    26.29,
+    4.1
+   ],
+   [
+    "See you there.",
+    30.69,
+    0.96
+   ]
+  ]
+ }
+}

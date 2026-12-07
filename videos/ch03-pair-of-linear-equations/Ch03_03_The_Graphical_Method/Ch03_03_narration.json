@@ -1,0 +1,62 @@
+[
+{"id":"s1","segments":[
+"Two straight roads run across a city map. Where do they meet? Just look for the junction.",
+"Solving a pair of linear equations by graph is exactly that. Draw each equation as a road, and the junction is the solution.",
+"This is the four-mark question, and it has come in seven of the last eight board papers.",
+"Chapter three, Pair of Linear Equations. Video three: the graphical method."]},
+{"id":"s2","segments":[
+"The method has four steps.",
+"Step one. Make a table for the first equation, with at least two points. The easiest points are where x is zero, and where y is zero.",
+"Step two. Make a table for the second equation the same way.",
+"Step three. Plot the points on graph paper, and draw the two straight lines through them.",
+"Step four. Read the point where the lines meet. Its x and y are the solution.",
+"The answer key gives one mark for each table, one mark for drawing the two lines, and one mark for the solution."]},
+{"id":"s3","segments":[
+"SSLC twenty twenty-six. Find the solution of the given pair of linear equations by graphical method: x plus two y equals six, and x plus y equals five. The same pair came in twenty twenty-two.",
+"First equation, x plus two y equals six. Put x equals zero: two y is six, so y is three. Put y equals zero: x is six. Points zero, three and six, zero.",
+"Second equation, x plus y equals five. x equals zero gives y equals five. y equals zero gives x equals five. Points zero, five and five, zero."]},
+{"id":"s4","segments":[
+"Now plot. Mark zero, three and six, zero, and draw the first line through them.",
+"Mark zero, five and five, zero, and draw the second line.",
+"The lines cross at the point four, one.",
+"So x equals four, and y equals one.",
+"Always check in both equations. Four plus two is six. Four plus one is five. Correct!"]},
+{"id":"s5","segments":[
+"SSLC twenty twenty-four. Two x plus y equals eight, and x plus y equals five.",
+"For two x plus y equals eight: zero, eight and four, zero. For x plus y equals five: zero, five and five, zero.",
+"The lines meet at three, two. So x equals three, y equals two. Check: six plus two is eight, three plus two is five."]},
+{"id":"s6","segments":[
+"SSLC twenty twenty-three, and also model paper one. Two x plus y equals eight, and x minus y equals one.",
+"The second line needs care. x equals zero gives minus y equals one, so y is minus one. y equals zero gives x equals one. Points zero, minus one and one, zero. So you need the negative part of the y-axis.",
+"Draw both lines. They meet at three, two. Check: six plus two is eight, three minus two is one."]},
+{"id":"s7","segments":[
+"SSLC twenty twenty-five. x plus two y equals eight, and x plus y equals five.",
+"Points zero, four and eight, zero for the first. Zero, five and five, zero for the second. They meet at two, three.",
+"Every other year uses the same method. Twenty nineteen: two x plus y equals six, and two x minus y equals two, meet at two, two. Twenty twenty: x plus y equals seven, and three x minus y equals one, meet at two, five.",
+"And the model papers: two, three, and four all ask one more. Their answers are one, two, then six, two, then two, three."]},
+{"id":"s8","segments":[
+"Sometimes the graph is given, and you just read it. SSLC twenty nineteen, a one-mark question. The given graph represents a pair of linear equations. Write how many solutions these pair of equations have.",
+"The two lines cross at one point, Q four, two. So there is exactly one solution.",
+"SSLC twenty twenty-one. Which pair of equations is shown in the graph? One line passes through zero, minus two, one, zero and two, two. The other through zero, minus four, one, zero and two, four.",
+"Test each option with these points. The first line fits two x minus y equals two. The second fits four x minus y equals four. Option C."]},
+{"id":"s9","segments":[
+"Four tips that save marks.",
+"One. If an intercept is a fraction, choose other easy x values. For x plus three y equals eleven, use x equals two, giving y equals three, and x equals five, giving y equals two.",
+"Two. Choose a scale that fits all your points, and extend both lines well past the meeting point.",
+"Three. Label each line with its equation, and mark the meeting point clearly.",
+"Four. Always write the final answer as x equals, y equals, and verify it in both equations."]},
+{"id":"s10","segments":[
+"Your turn. Solve these graphically. Pause the video.",
+"One. Two x plus y minus six equals zero, and four x minus two y minus four equals zero.",
+"Two. Two x plus y equals four, and x plus y equals three.",
+"Three. x plus two y equals ten, and x plus y equals eight.",
+"Four. x plus three y equals eleven, and x plus y equals five.",
+"Five. Draw x minus y plus one equals zero, and three x plus two y minus twelve equals zero. Find the vertices of the triangle these lines form with the x-axis."]},
+{"id":"s11","segments":[
+"Let's recap.",
+"Two tables, two points each. Use x equals zero and y equals zero where you can.",
+"Plot, draw both lines, and read the meeting point.",
+"Write x equals, y equals, and verify in both equations.",
+"Next, the two-mark question: solving by elimination and substitution, with no graph paper at all.",
+"See you there."]}
+]

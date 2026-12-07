@@ -384,6 +384,8 @@ def mcq_card(tag, question_lines, options, color=AMBER, y=1.3):
         opts.add(VGroup(b, lt, ot))
     opts.arrange(RIGHT, buff=0.3)
     g = VGroup(t, ql, opts).arrange(DOWN, buff=0.35, aligned_edge=LEFT)
+    if g.width > 12.8:
+        g.scale_to_fit_width(12.8)
     g.move_to([0, y, 0])
     return g
 
@@ -400,6 +402,8 @@ def q_card(tag, lines, color=AMBER, y=2.1, size=28, width=None):
         ql.scale_to_fit_width(12.6)
     g = VGroup(t, ql).arrange(DOWN, buff=0.22, aligned_edge=LEFT)
     g.move_to([0, y, 0]).align_to([-6.4, 0, 0], LEFT)
+    if g.get_top()[1] > 3.1:
+        g.shift(DOWN * (g.get_top()[1] - 3.1))
     return g
 
 
@@ -476,6 +480,10 @@ def ace_intro(scene, label, t1, t2, welcome, agenda, agenda_lines):
         nt = tx(str(i + 1), 22, BG, BOLD).move_to(dot)
         rows.add(VGroup(VGroup(dot, nt), tx(s, 29, INK, MEDIUM)).arrange(RIGHT, buff=0.35))
     rows.arrange(DOWN, buff=0.24, aligned_edge=LEFT).move_to([0, -0.3, 0])
+    if rows.height > 4.5:
+        rows.scale_to_fit_height(4.5)
+    if rows.get_top()[1] > 2.05:
+        rows.next_to(hd, DOWN, buff=0.4)
     scene.play(FadeIn(hd, shift=DOWN * 0.2), run_time=0.5)
     k = 0
     for line, n in agenda_lines:

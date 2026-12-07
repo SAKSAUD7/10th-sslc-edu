@@ -1,0 +1,490 @@
+{
+ "2015-Q08": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "In the following figure AB ⊥ BC and ∠ACB = 30°, given BC = √300 m. The length of AB is (A) 10 m (B) 100 m (C) 10√3 m (D) 100√3 m",
+  "topic": "8.3 Ratios of Specific Angles",
+  "textbook_ref": "Sec 8.3 (p.9–15); Exercise 8.2 (p.15)",
+  "answer": "(A) 10 m",
+  "solution": "tan 30° = AB/BC → AB = √300 × (1/√3) = √100 = 10 m."
+ },
+ "2015-Q24": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "If 24 tan θ = 7, then find (i) sin θ, (ii) cos θ.",
+  "topic": "8.2 Trigonometric Ratios",
+  "textbook_ref": "Sec 8.2 (p.2–9); Examples 1–5 (p.6–8); Exercise 8.1 (p.9); Exercise 8.1 Q4 (same type)",
+  "answer": "sin θ = 7/25, cos θ = 24/25",
+  "solution": "tan θ = 7/24, so opposite 7, adjacent 24, hypotenuse √(49 + 576) = 25."
+ },
+ "2015-Q35": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Prove that (sin θ + cosec θ)² + (cos θ + sec θ)² = 7 + tan²θ + cot²θ.",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Exercise 8.3 Q4(viii) (p.19), the same identity",
+  "answer": "Proof",
+  "solution": "Proof: LHS = sin²A + cosec²A + 2 sin A cosec A + cos²A + sec²A + 2 cos A sec A = (sin²A + cos²A) + 2 + 2 + (1 + cot²A) + (1 + tan²A) = 7 + tan²A + cot²A = RHS."
+ },
+ "2015-Q35-OR": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Prove that √[(1 + cos θ)/(1 − cos θ)] = cosec θ + cot θ.",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Sec 8.4 (p.16–19); Examples 9–12 (p.17–18); Exercise 8.3 (p.19)",
+  "answer": "Proof",
+  "solution": "Multiply numerator and denominator inside the root by (1 + cos A): √[(1 + cos A)²/(1 − cos²A)] = (1 + cos A)/sin A = cosec A + cot A."
+ },
+ "2016-Q07": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "If sin θ = 3/5, then the value of cosec θ is (A) 4/5 (B) 5/3 (C) 4/3 (D) 5/4",
+  "topic": "8.2 Trigonometric Ratios",
+  "textbook_ref": "Sec 8.2 (p.2–9); Examples 1–5 (p.6–8); Exercise 8.1 (p.9)",
+  "answer": "(B) 5/3",
+  "solution": "cosec θ = 1/sin θ."
+ },
+ "2016-Q22": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Given √3 tan θ = 1 and θ is an acute angle. Find the value of sin 3θ.",
+  "topic": "8.3 Ratios of Specific Angles",
+  "textbook_ref": "Sec 8.3 (p.9–15); Exercise 8.2 (p.15)",
+  "answer": "1",
+  "solution": "tan θ = 1/√3 → θ = 30°, so sin 3θ = sin 90° = 1."
+ },
+ "2016-Q34": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Prove that sin(90° − θ)/(1 + sin θ) + cos θ/(1 − cos(90° − θ)) = 2 sec θ.",
+  "topic": "Trigonometric ratios of complementary angles (not in 2026-27 Ch 8)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": "sin(90° − θ) = cos θ, cos(90° − θ) = sin θ; then cos θ[(1 − sin θ) + (1 + sin θ)]/cos²θ = 2 sec θ."
+ },
+ "2016-Q34-OR": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "If A = 60°, B = 30° then verify that cos(A + B) = cos A · cos B − sin A · sin B.",
+  "topic": "8.3 Ratios of Specific Angles",
+  "textbook_ref": "Sec 8.3 (p.9–15); Exercise 8.2 (p.15); Example 8 (p.14)",
+  "answer": "Verified",
+  "solution": "LHS = cos 90° = 0. RHS = (1/2)(√3/2) − (√3/2)(1/2) = 0."
+ },
+ "2017-Q05": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "If tan θ = 1/√3 and cos θ = √3/2 then the value of sin θ is (A) √3 (B) 1/2 (C) 2/√3 (D) 3/2",
+  "topic": "8.2 Trigonometric Ratios",
+  "textbook_ref": "Sec 8.2 (p.2–9); Examples 1–5 (p.6–8); Exercise 8.1 (p.9)",
+  "answer": "(B) 1/2",
+  "solution": "sin θ = tan θ × cos θ = (1/√3)(√3/2) = 1/2."
+ },
+ "2017-Q25": {
+  "chapter": "Ch 6: Triangles",
+  "text": "In ΔXYZ, P is any point on XY and PQ ⊥ XZ. If XP = 4 cm, XY = 16 cm and XZ = 24 cm, find XQ. [Figure: right angle at Y]",
+  "topic": "6.4 Criteria for Similarity of Triangles",
+  "textbook_ref": "Sec 6.4 (p.84–92); Exercise 6.3 Q9 (p.94) is the same idea",
+  "answer": "XQ = 8/3 cm",
+  "solution": "ΔXQP ~ ΔXYZ (∠X common, ∠XQP = ∠XYZ = 90°). XQ/XY = XP/XZ → XQ = 16 × 4/24 = 8/3 cm."
+ },
+ "2017-Q26": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Show that (1 − tan²A)/(1 + tan²A) = 2cos²A − 1.",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Sec 8.4 (p.16–19); Examples 9–12 (p.17–18); Exercise 8.3 (p.19)",
+  "answer": "Proof",
+  "solution": "LHS = (cos²A − sin²A)/(cos²A + sin²A) = cos²A − (1 − cos²A) = 2cos²A − 1."
+ },
+ "2017-Q35": {
+  "chapter": "Ch 9: Some Applications of Trigonometry",
+  "text": "The angle of elevation of the top of a flag post (AB) from a point (C) on a horizontal ground is found to be 30°. On walking 6 m towards the post at X, the angle of elevation is found to be 60° as shown in the figure. Find the height of the flag post.",
+  "topic": "9.1 Heights and Distances",
+  "textbook_ref": "Sec 9.1 (p.21–29); Exercise 9.1 (p.29); Example 4 (p.25) is the same type",
+  "answer": "3√3 m ≈ 5.2 m",
+  "solution": "Let AB = h. BX = h/√3, BC = h√3. BC − BX = 6 → h(3 − 1)/√3 = 6 → h = 3√3 m."
+ },
+ "2017-Q35-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Prove that sin(90° − θ)/[cosec(90° − θ) − cot(90° − θ)] = 1 + sin θ.",
+  "topic": "Trigonometric ratios of complementary angles (not in 2026-27 Ch 8)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": "= cos θ/(sec θ − tan θ) = cos²θ/(1 − sin θ) = (1 − sin²θ)/(1 − sin θ) = 1 + sin θ."
+ },
+ "2018-Q13": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "If sin θ = 5/13 then write the value of cosec θ.",
+  "topic": "8.2 Trigonometric Ratios",
+  "textbook_ref": "Sec 8.2 (p.2–9); Examples 1–5 (p.6–8); Exercise 8.1 (p.9)",
+  "answer": "13/5",
+  "solution": "cosec θ = 1/sin θ."
+ },
+ "2018-Q27": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Show that, cot θ · cos θ + sin θ = cosec θ.",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Sec 8.4 (p.16–19); Examples 9–12 (p.17–18); Exercise 8.3 (p.19)",
+  "answer": "Proof",
+  "solution": "cos²θ/sin θ + sin θ = (cos²θ + sin²θ)/sin θ = 1/sin θ = cosec θ."
+ },
+ "2018-Q35": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "If 7 sin²θ + 3 cos²θ = 4 and 'θ' is acute then show that cot θ = √3.",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Sec 8.4 (p.16–19); Examples 9–12 (p.17–18); Exercise 8.3 (p.19)",
+  "answer": "Shown",
+  "solution": "7 sin²θ + 3(1 − sin²θ) = 4 → 4 sin²θ = 1 → sin θ = 1/2 → θ = 30° → cot θ = √3."
+ },
+ "2018-Q35-OR": {
+  "chapter": "Ch 9: Some Applications of Trigonometry",
+  "text": "The angle of elevation of an aircraft from a point on horizontal ground is found to be 30°. The angle of elevation of same aircraft after 24 seconds which is moving horizontally to the ground is found to be 60°. If the height of the aircraft from the ground is 3600√3 metre, find the velocity of the aircraft.",
+  "topic": "9.1 Heights and Distances",
+  "textbook_ref": "Sec 9.1 (p.21–29); Exercise 9.1 (p.29)",
+  "answer": "300 m/s (1080 km/h)",
+  "solution": "Horizontal distances: 3600√3 × √3 = 10800 m and 3600√3/√3 = 3600 m. Distance flown = 7200 m in 24 s, so speed = 300 m/s."
+ },
+ "2019-Q07": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "The value of cos 48° − sin 42° is (A) 0 (B) 1/4 (C) 1/2 (D) 1",
+  "topic": "Trigonometric ratios of complementary angles (not in 2026-27 Ch 8)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "(A) 0",
+  "solution": "sin 42° = cos 48°."
+ },
+ "2019-Q27": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "If sin θ = 12/13, find the values of cos θ and tan θ.",
+  "topic": "8.2 Trigonometric Ratios",
+  "textbook_ref": "Sec 8.2 (p.2–9); Examples 1–5 (p.6–8); Exercise 8.1 (p.9); Exercise 8.1 Q3 (same type)",
+  "answer": "cos θ = 5/13, tan θ = 12/5",
+  "solution": "Opposite 12, hypotenuse 13, adjacent √(169 − 144) = 5."
+ },
+ "2019-Q27-OR": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "If √3 tan θ = 1 and θ is acute, find the value of sin 3θ + cos 2θ.",
+  "topic": "8.3 Ratios of Specific Angles",
+  "textbook_ref": "Sec 8.3 (p.9–15); Exercise 8.2 (p.15)",
+  "answer": "3/2",
+  "solution": "θ = 30°: sin 90° + cos 60° = 1 + 1/2 = 3/2."
+ },
+ "2019-Q28": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Prove that (1 + cos θ)/(1 − cos θ) = (cosec θ + cot θ)².",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Sec 8.4 (p.16–19); Examples 9–12 (p.17–18); Exercise 8.3 (p.19)",
+  "answer": "Proof",
+  "solution": "(1 + cos θ)/(1 − cos θ) × (1 + cos θ)/(1 + cos θ) = (1 + cos θ)²/sin²θ = (cosec θ + cot θ)²."
+ },
+ "2019-Q38": {
+  "chapter": "Ch 9: Some Applications of Trigonometry",
+  "text": "The angles of elevation of the top of a tower from two points at a distance of 4 m and 9 m from the base of the tower and in the same straight line with it are complementary. Find the height of the tower.",
+  "topic": "9.1 Heights and Distances",
+  "textbook_ref": "Sec 9.1 (p.21–29); Exercise 9.1 (p.29) (uses tan(90° − θ) = cot θ, which the 2026-27 book does not teach)",
+  "answer": "6 m",
+  "solution": "tan θ = h/4 and tan(90° − θ) = cot θ = h/9. Multiply: 1 = h²/36 → h = 6 m."
+ },
+ "2020-Q04": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "If 13 sin θ = 12, then the value of cosec θ is (A) 12/5 (B) 13/5 (C) 12/13 (D) 13/12",
+  "topic": "8.2 Trigonometric Ratios",
+  "textbook_ref": "Sec 8.2 (p.2–9); Examples 1–5 (p.6–8); Exercise 8.1 (p.9)",
+  "answer": "(D) 13/12",
+  "solution": "sin θ = 12/13, cosec θ = 13/12."
+ },
+ "2020-Q06": {
+  "chapter": "Ch 10: Circles",
+  "text": "A straight line passing through a point on a circle is (A) a tangent (B) a secant (C) a radius (D) a transversal",
+  "topic": "10.2 Tangent to a Circle",
+  "textbook_ref": "Sec 10.1–10.2 (p.32–34)",
+  "answer": "See note",
+  "solution": "A line meeting the circle at exactly one point is a tangent; the printed wording is loose. The key should be checked before use."
+ },
+ "2020-Q11": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Find the value of tan 45° + cot 45°.",
+  "topic": "8.3 Ratios of Specific Angles",
+  "textbook_ref": "Sec 8.3 (p.9–15); Exercise 8.2 (p.15)",
+  "answer": "2",
+  "solution": "1 + 1 = 2."
+ },
+ "2020-Q27": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "If x = p tan θ + q sec θ and y = p sec θ + q tan θ then prove that x² − y² = q² − p².",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Sec 8.4 (p.16–19); Examples 9–12 (p.17–18); Exercise 8.3 (p.19)",
+  "answer": "Proof",
+  "solution": "x² − y² = p²(tan²θ − sec²θ) + q²(sec²θ − tan²θ) + 2pq(tan θ sec θ − sec θ tan θ) = −p² + q²."
+ },
+ "2020-Q27-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Prove that cot²(90° − θ)/(tan²θ − 1) + cosec²θ/(sec²θ − cosec²θ) = 1/(sin²θ − cos²θ).",
+  "topic": "Trigonometric ratios of complementary angles (not in 2026-27 Ch 8)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": ""
+ },
+ "2020-Q36": {
+  "chapter": "Ch 9: Some Applications of Trigonometry",
+  "text": "A tower and a pole stand vertically on the same level ground. It is observed that the angles of depression of top and foot of the pole from the top of the tower of height 60 m is 30° and 60° respectively. Find the height of the pole.",
+  "topic": "9.1 Heights and Distances",
+  "textbook_ref": "Sec 9.1 (p.21–29); Exercise 9.1 (p.29); Example 6 (p.27) is the same type",
+  "answer": "40 m",
+  "solution": "BD = 60/tan 60° = 20√3. Drop from the tower top to the pole height: 20√3 × tan 30° = 20. Pole = 60 − 20 = 40 m."
+ },
+ "2021-Q16": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "In the figure, the value of sin θ is (A) 1/2 (B) √3/2 (C) √3 (D) 2/√3 [Figure: right angle at B, AB = 1, BC = √3, AC = 2, θ at C]",
+  "topic": "8.2 Trigonometric Ratios",
+  "textbook_ref": "Sec 8.2 (p.2–9); Examples 1–5 (p.6–8); Exercise 8.1 (p.9)",
+  "answer": "(A) 1/2",
+  "solution": "sin θ = AB/AC = 1/2."
+ },
+ "2021-Q17": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "The value of (sin 30° + cos 60° − tan 45°) is (A) 1 (B) −1 (C) 2 (D) 0",
+  "topic": "8.3 Ratios of Specific Angles",
+  "textbook_ref": "Sec 8.3 (p.9–15); Exercise 8.2 (p.15)",
+  "answer": "(D) 0",
+  "solution": "1/2 + 1/2 − 1 = 0."
+ },
+ "2021-Q18": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "3 + sec²θ is equal to (A) 4 + tan²θ (B) 4 + cot²θ (C) 2 + cot²θ (D) 3 + cot²θ",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Sec 8.4 (p.16–19); Examples 9–12 (p.17–18); Exercise 8.3 (p.19)",
+  "answer": "(A) 4 + tan²θ",
+  "solution": "sec²θ = 1 + tan²θ."
+ },
+ "2021-Q19": {
+  "chapter": "Ch 9: Some Applications of Trigonometry",
+  "text": "The angle of elevation of the top of a tower from a point on the ground, which is 30 metres away from the foot of the tower, is 30°. Then the height of the tower is (A) 10 m (B) 30 m (C) 10√3 m (D) 30√3 m",
+  "topic": "9.1 Heights and Distances",
+  "textbook_ref": "Exercise 9.1 Q4 (p.29), the same question",
+  "answer": "(C) 10√3 m",
+  "solution": "h = 30 tan 30° = 30/√3 = 10√3 m."
+ },
+ "2021-Q20": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "The value of (sin θ × cosec θ) is (A) 2 (B) 1 (C) −1/2 (D) √3/2",
+  "topic": "8.2 Trigonometric Ratios",
+  "textbook_ref": "Sec 8.2 (p.2–9); Examples 1–5 (p.6–8); Exercise 8.1 (p.9)",
+  "answer": "(B) 1",
+  "solution": "cosec θ = 1/sin θ."
+ },
+ "2022-Q04": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "The value of cos(90° − 30°) is (A) −1 (B) 1/2 (C) 0 (D) 1",
+  "topic": "8.3 Ratios of Specific Angles",
+  "textbook_ref": "Sec 8.3 (p.9–15); Exercise 8.2 (p.15)",
+  "answer": "(B) 1/2",
+  "solution": "cos 60° = 1/2."
+ },
+ "2022-Q12": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Write the value of sin 18°/cos 72°.",
+  "topic": "Trigonometric ratios of complementary angles (not in 2026-27 Ch 8)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "1",
+  "solution": "sin 18° = cos 72°."
+ },
+ "2022-Q24": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "In the given figure find the values of i) sin θ ii) tan α. [Figure: right angle at B, AB = 12, BC = 5, AC = 13, θ at C, α at A]",
+  "topic": "8.2 Trigonometric Ratios",
+  "textbook_ref": "Sec 8.2 (p.2–9); Examples 1–5 (p.6–8); Exercise 8.1 (p.9)",
+  "answer": "sin θ = 12/13, tan α = 5/12",
+  "solution": "sin θ = AB/AC = 12/13; tan α = BC/AB = 5/12."
+ },
+ "2022-Q27": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Prove that (sin A + cosec A)² + (cos A + sec A)² = 7 + tan²A + cot²A.",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Exercise 8.3 Q4(viii) (p.19), the same identity",
+  "answer": "Proof",
+  "solution": "Proof: LHS = sin²A + cosec²A + 2 sin A cosec A + cos²A + sec²A + 2 cos A sec A = (sin²A + cos²A) + 2 + 2 + (1 + cot²A) + (1 + tan²A) = 7 + tan²A + cot²A = RHS. (Same as 2015 Q35.)"
+ },
+ "2022-Q27-OR": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Prove that sec θ (1 − sin θ)(sec θ + tan θ) = 1.",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Example 10 (p.17), the same identity",
+  "answer": "Proof",
+  "solution": "LHS = (1/cos θ)(1 − sin θ)(1 + sin θ)/cos θ = (1 − sin²θ)/cos²θ = 1."
+ },
+ "2022-Q35": {
+  "chapter": "Ch 9: Some Applications of Trigonometry",
+  "text": "The angle of elevation of the top of a building from the foot of a tower is 30° and the angle of elevation of the top of the tower from the foot of the building is 60°. Both the tower and building are on the same level ground. If the height of the tower is 50 m, then find the height of the building.",
+  "topic": "9.1 Heights and Distances",
+  "textbook_ref": "Exercise 9.1 Q9 (p.30), the same question",
+  "answer": "50/3 m ≈ 16.67 m",
+  "solution": "Distance d = 50/tan 60° = 50/√3. Building = d tan 30° = 50/3 m."
+ },
+ "2022-Q35-OR": {
+  "chapter": "Ch 9: Some Applications of Trigonometry",
+  "text": "As observed from the top of a 75 m high light house from the sea-level, the angles of depression of two ships are 30° and 45°. If one ship is exactly behind the other on the same side of the light house, then find the distance between the two ships.",
+  "topic": "9.1 Heights and Distances",
+  "textbook_ref": "Exercise 9.1 Q13 (p.30), the same question",
+  "answer": "75(√3 − 1) m ≈ 54.9 m",
+  "solution": "Distances 75/tan 30° = 75√3 and 75/tan 45° = 75. Gap = 75(√3 − 1) m."
+ },
+ "2023-Q21": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "In the given figure, if ∠ABC = 90°, then find the values of sin θ and cos α. [Figure: AB = 1, BC = √3, AC = 2, θ at C, α at A]",
+  "topic": "8.2 Trigonometric Ratios",
+  "textbook_ref": "Sec 8.2 (p.2–9); Examples 1–5 (p.6–8); Exercise 8.1 (p.9)",
+  "answer": "sin θ = 1/2, cos α = 1/2",
+  "solution": "sin θ = AB/AC = 1/2; cos α = AB/AC = 1/2."
+ },
+ "2023-Q26": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Prove that √[(1 + cos A)/(1 − cos A)] = cosec A + cot A.",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Sec 8.4 (p.16–19); Examples 9–12 (p.17–18); Exercise 8.3 (p.19)",
+  "answer": "Proof",
+  "solution": "Multiply numerator and denominator inside the root by (1 + cos A): √[(1 + cos A)²/(1 − cos²A)] = (1 + cos A)/sin A = cosec A + cot A. (Same as 2015 Q35-OR.)"
+ },
+ "2023-Q26-OR": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Prove that sin A/(1 + cos A) + (1 + cos A)/sin A = 2 cosec A.",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Exercise 8.3 Q4(ii) (p.19) is the same identity with sin and cos swapped",
+  "answer": "Proof",
+  "solution": "LHS = [sin²A + (1 + cos A)²]/[sin A(1 + cos A)] = [2 + 2 cos A]/[sin A(1 + cos A)] = 2/sin A = 2 cosec A."
+ },
+ "2023-Q37": {
+  "chapter": "Ch 9: Some Applications of Trigonometry",
+  "text": "In the given figure, a rope is tightly stretched and tied from the top of a vertical pole to a peg on the same level ground such that the length of the rope is 20 m and the angle made by it with the ground is 30°. A circus artist climbs the rope, reaches the top of the pole and from there he observes that the angle of elevation of the top of another pole on the same ground is found to be 60°. If the distance of the foot of the longer pole from the peg is 30 m, then find the height of this pole. (Take √3 = 1.73)",
+  "topic": "9.1 Heights and Distances",
+  "textbook_ref": "Exercise 9.1 Q1 (p.29) (circus rope) extended; Sec 9.1 (p.21–29); Exercise 9.1 (p.29)",
+  "answer": "30√3 − 20 ≈ 31.9 m",
+  "solution": "Short pole = 20 sin 30° = 10 m; peg to its foot = 20 cos 30° = 10√3. Gap between poles = 30 − 10√3. Extra height = (30 − 10√3) tan 60° = 30√3 − 30. Long pole = 30√3 − 30 + 10 = 30√3 − 20 ≈ 31.9 m."
+ },
+ "2024-Q03": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "If sin θ = 4/5, then the value of √(1 − cos²θ) is (A) 16/25 (B) 4/5 (C) 5/4 (D) 9/25",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Sec 8.4 (p.16–19); Examples 9–12 (p.17–18); Exercise 8.3 (p.19)",
+  "answer": "(B) 4/5",
+  "solution": "√(1 − cos²θ) = sin θ = 4/5."
+ },
+ "2024-Q05": {
+  "chapter": "Ch 10: Circles",
+  "text": "The secant of the circle in the figure, is (A) MN (B) OE (C) CD (D) AB [Figure: AB touches the circle at P; MN passes through the centre O; CD is a chord; OE is a radius]",
+  "topic": "10.1 Introduction (secant and tangent)",
+  "textbook_ref": "Sec 10.1 (p.32)",
+  "answer": "(A) MN",
+  "solution": "MN is a line meeting the circle at two points (AB is a tangent, CD a chord, OE a radius)."
+ },
+ "2024-Q08": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "If tan(90° − θ) = √3, then the value of cot θ is (A) 1/√3 (B) 1 (C) 0 (D) √3",
+  "topic": "Trigonometric ratios of complementary angles (not in 2026-27 Ch 8); still asked in 2024",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "(D) √3",
+  "solution": "tan(90° − θ) = cot θ."
+ },
+ "2024-Q16": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Find the value of θ in the figure. [Figure: right angle at B, AB = 1, BC = √3, AC = 2, θ at C]",
+  "topic": "8.3 Ratios of Specific Angles",
+  "textbook_ref": "Sec 8.3 (p.9–15); Exercise 8.2 (p.15)",
+  "answer": "θ = 30°",
+  "solution": "sin θ = 1/2, so θ = 30°."
+ },
+ "2024-Q21": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Prove that (cos θ − sin θ · cos θ)/(cos θ + sin θ · cos θ) = (cosec θ − 1)/(cosec θ + 1).",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Sec 8.4 (p.16–19); Examples 9–12 (p.17–18); Exercise 8.3 (p.19)",
+  "answer": "Proof",
+  "solution": "LHS = cos θ(1 − sin θ)/[cos θ(1 + sin θ)] = (1 − sin θ)/(1 + sin θ). Divide top and bottom by sin θ: (cosec θ − 1)/(cosec θ + 1)."
+ },
+ "2024-Q21-OR": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Prove that (sin 30° + cos 60°)/(cosec 30° − cot 45°) = sin 90°.",
+  "topic": "8.3 Ratios of Specific Angles",
+  "textbook_ref": "Sec 8.3 (p.9–15); Exercise 8.2 (p.15)",
+  "answer": "Proof",
+  "solution": "(1/2 + 1/2)/(2 − 1) = 1 = sin 90°."
+ },
+ "2024-Q36": {
+  "chapter": "Ch 9: Some Applications of Trigonometry",
+  "text": "In the figure the poles AB and CD of different heights are standing vertically on a level ground. From a point P on the line joining the foots of the poles on the level ground, the angles of elevation to the tops of the poles are found to be complementary. The height of CD and the distance PD are 20√3 m and 20 m respectively. If BP is 10 m, then find the length of the pole AB and the distance AC between the tops of the poles.",
+  "topic": "9.1 Heights and Distances",
+  "textbook_ref": "Sec 9.1 (p.21–29); Exercise 9.1 (p.29) (uses complementary angles)",
+  "answer": "AB = 10/√3 ≈ 5.77 m; AC = 20√39/3 ≈ 41.6 m",
+  "solution": "tan ∠CPD = 20√3/20 = √3 → 60°, so ∠APB = 30° and AB = 10 tan 30° = 10/√3. ∠APC = 90°, AP = 10/cos 30° = 20/√3, PC = 20/cos 60° = 40. AC = √(400/3 + 1600) = √(5200/3) ≈ 41.6 m."
+ },
+ "2025-Q17": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "In the given figure, ∠ABC = 90°. Write the values of the following: i) sin α ii) tan θ [Figure: AB = 3, BC = 4, AC = 5, θ at A, α at C]",
+  "topic": "8.2 Trigonometric Ratios",
+  "textbook_ref": "Sec 8.2 (p.2–9); Examples 1–5 (p.6–8); Exercise 8.1 (p.9)",
+  "answer": "sin α = 3/5, tan θ = 4/3",
+  "solution": "sin α = AB/AC = 3/5; tan θ = BC/AB = 4/3."
+ },
+ "2025-Q27": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Prove that: cos A/(1 + sin A) + (1 + sin A)/cos A = 2 sec A.",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Exercise 8.3 Q4(ii) (p.19), the same identity",
+  "answer": "Proof",
+  "solution": "LHS = [cos²A + (1 + sin A)²]/[cos A(1 + sin A)] = (2 + 2 sin A)/[cos A(1 + sin A)] = 2 sec A."
+ },
+ "2025-Q27-OR": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Find the value of: (5 cos²60° + 4 sec²30° − tan²45°)/(sin²30° + cos²30°)",
+  "topic": "8.3 Ratios of Specific Angles",
+  "textbook_ref": "Exercise 8.2 Q1(v) (p.15), the same expression",
+  "answer": "67/12",
+  "solution": "Numerator = 5/4 + 16/3 − 1 = 67/12; denominator = 1/4 + 3/4 = 1."
+ },
+ "2025-Q38": {
+  "chapter": "Ch 9: Some Applications of Trigonometry",
+  "text": "A pole and a tower are standing vertically on a level ground. The height of the pole is 6 m and the angle of elevation to the top of the pole from the bottom of the tower is 30°. The angle of elevation to the top of the tower from the top of the pole is 60° as shown in the figure. Find the height of the tower (CD). Also find the distance (AC) between the top of the pole and the top of the tower.",
+  "topic": "9.1 Heights and Distances",
+  "textbook_ref": "Sec 9.1 (p.21–29); Exercise 9.1 (p.29)",
+  "answer": "CD = 24 m; AC = 12√3 m ≈ 20.8 m",
+  "solution": "BD = 6/tan 30° = 6√3. CE = 6√3 × tan 60° = 18, so CD = 18 + 6 = 24 m. AC = AE/cos 60° = 12√3 m."
+ },
+ "2026-Q02": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "If cosec θ = 5/3, then the value of sin θ is (A) 5/3 (B) 5/4 (C) 3/4 (D) 3/5",
+  "topic": "8.2 Trigonometric Ratios",
+  "textbook_ref": "Sec 8.2 (p.2–9); Examples 1–5 (p.6–8); Exercise 8.1 (p.9)",
+  "answer": "(D) 3/5",
+  "solution": "sin θ = 1/cosec θ."
+ },
+ "2026-Q20": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "In the figure, ∠ABC = 90°. Write the values of the following: i) sin α ii) tan θ [right triangle AB = 3 units, BC = 4 units, AC = 5 units; θ at A, α at C]",
+  "topic": "8.2 Trigonometric Ratios",
+  "textbook_ref": "Sec 8.2 (p.2–9); Examples 1–5 (p.6–8); Exercise 8.1 (p.9)",
+  "answer": "sin α = 3/5, tan θ = 4/3",
+  "solution": "Same figure as 2025 Q17."
+ },
+ "2026-Q29": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Prove that, (cosec A − sin A)(sec A − cos A) = 1/(tan A + cot A)",
+  "topic": "8.4 Trigonometric Identities",
+  "textbook_ref": "Exercise 8.3 Q4(ix) (p.20), the same identity",
+  "answer": "Proof",
+  "solution": "LHS = (cos²A/sin A)(sin²A/cos A) = sin A cos A. RHS = 1/[(sin²A + cos²A)/(sin A cos A)] = sin A cos A."
+ },
+ "2026-Q29-OR": {
+  "chapter": "Ch 8: Introduction to Trigonometry",
+  "text": "Prove that, sec 60°/cot 45° − 2 sin 90°/cos 0° + tan 45°/cosec 30° = sin 45° (cosec² 45° − sec² 0°) [a stamp covers the angle after \"sin\" on the right-hand side]",
+  "topic": "8.3 Ratios of Specific Angles",
+  "textbook_ref": "Sec 8.3 (p.9–15); Exercise 8.2 (p.15)",
+  "answer": "LHS = 1/2",
+  "solution": "LHS = 2/1 − 2/1 + 1/2 = 1/2. cosec²45° − sec²0° = 2 − 1 = 1, so the identity holds only if the stamped angle is 30° (sin 30° = 1/2). Check the printed paper."
+ },
+ "2026-Q37": {
+  "chapter": "Ch 9: Some Applications of Trigonometry",
+  "text": "In the given figure, a rope is tightly stretched and tied from the top of a vertical pole on a level ground to a peg on the same level ground such that the length of the rope is 20 m. The angle made by the rope with the ground is 30°. A circus artist climbs the rope, reaches the top of the pole and from there he observes that the angle of elevation of the top of another pole on the same ground to be 60°. If the distance of the foot of the longer pole from the peg is 30 m, then find the height of this pole. (Take √3 = 1.73)",
+  "topic": "9.1 Heights and Distances",
+  "textbook_ref": "Same as 2023 Q37; Exercise 9.1 Q1 (p.29)",
+  "answer": "30√3 − 20 ≈ 31.9 m",
+  "solution": "Short pole 10 m; gap 30 − 10√3; extra height (30 − 10√3)√3 = 30√3 − 30; long pole = 30√3 − 20 ≈ 31.9 m."
+ },
+ "2026-Q37-OR": {
+  "chapter": "Ch 9: Some Applications of Trigonometry",
+  "text": "A tower AB and a building DE are standing vertically on a level ground. The angles of elevation of the top of the tower from a point on the same ground and from the top of the building are found to be 30° and 60° respectively as shown in the figure. If the distance of the point from the foot of the tower is 30√3 m and height of the building is 10 m, then find the distance (BE) between the foot of the tower and the building and also the distance between their tops (AD).",
+  "topic": "9.1 Heights and Distances",
+  "textbook_ref": "Sec 9.1 (p.21–29); Exercise 9.1 (p.29)",
+  "answer": "BE = 20/√3 ≈ 11.5 m; AD = 40/√3 ≈ 23.1 m",
+  "solution": "AB = 30√3 tan 30° = 30 m. From the building top the rise is 30 − 10 = 20, so BE = 20/tan 60° = 20/√3 and AD = 20/sin 60° = 40/√3."
+ }
+}

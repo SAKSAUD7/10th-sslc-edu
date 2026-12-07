@@ -1,0 +1,386 @@
+{
+ "pdf": "2016/SSLC_2016_Maths_81E_QP.pdf",
+ "year": "2016",
+ "session": "Main",
+ "pages": 8,
+ "questions": [
+  {
+   "q_no": 1,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "If Tn  n  3 then the value of T3 is (A) 6 (B) 9 (C) 12 (D) 27.",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 2,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "Arithmetic mean of 2 and 8 is (A) 5 (B) 10 (C) 16 (D) 3·2.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 3,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "If the probability of winning a game is 0·3, then what is the probability of losing it ? (A) 0·1 (B) 0·3 (C) 0·7 (D) 1·3.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 4,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "The degree of the polynomial 2x 2 – 4x 3 + 3x + 5 is (A) 0 (B) 1 (C) 2 (D) 3.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 5,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "The distance between the origin and the point ( 4, – 3 ) is (A) 1 unit (B) 5 units (C) 7 units (D) – 12 units.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 6,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "The slope of the straight line whose inclination is 60° is 1 (A) 0 (B) 3 (C) – 3 (D) 3. 279930 RF+RR-426 3",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 7,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "If sin  = , then the value of cosec  is 5 4 5 (A) (B) 5 3 4 5 (C) (D) . 3 4",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 8,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "If the standard deviation of a set of scores is 1·2 and their mean is 10, then the coefficient of variation of the scores is (A) 12 (B) 0·12 (C) 20 (D) 120.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 9,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "If U = { 1, 2, 3, 4, 5 } and A = { 2, 4, 5 } then find A l .",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 10,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "The H.C.F. of 12 and 18 is 6. Find their L.C.M.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 11,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "If f ( x ) = 2x 2 + 3x + 2 then find the value of f ( 2 ).",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 12,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "Two circles of diameters 10 cm and 4 cm, touch each other externally. Find the distance between their centres.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 13,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "State Pythagoras theorem.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 14,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "Write the formula to find the total surface area of a cylinder.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 15,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 3,
+   "text": "Calculate the maximum number of diagonals that can be drawn in an octagon using the suitable formula. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 16,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 3,
+   "text": "Prove that 2 + 5 is an irrational number. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 17,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 3,
+   "text": "There are 500 wrist watches in a box. Out of these 50 wrist watches are found defective. One watch is drawn randomly from the box. Find the probability that wrist watch chosen is a defective watch. 2 81-E 4 CCE RF+RR",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 18,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "Find the product of 3 and . 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 19,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "Rationalise the denominator and simplify : 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 20,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "Find out the quotient and the remainder when P ( x ) = x 3  4x 2  5x  6 is divided by g ( x ) = x + 1. 2 OR Find the polynomial which is to be added to P ( x )  x 4  2x 3  2x 2  x  1 so that the resulting polynomial is exactly divisible by x 2  2x  3 .",
+   "has_or_choice": true,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 21,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "In the following figure, DE || AB. If AD = 7 cm, CD = 5 cm and BC = 18 cm, find CE. 2",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 22,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "Given tan  = 1 and  is an acute angle. Find the value of sin 3. 2",
+   "has_or_choice": false,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 23,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "Find the coordinates of the mid-point of the line segment joining the points ( 2, 3 ) and ( 4, 7 ). 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 24,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "The radius of a cone is 7 cm and its slant height is 10 cm. Calculate the curved surface area of the cone. 2 OR Calculate the volume of a right circular cylinder whose radius is 7 cm and height is 10 cm. 279930 RF+RR-426",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 25,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "Solve the quadratic equation x 2 – 4x + 2 = 0 by formula method. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 26,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "Construct a tangent at any point P on a circle of radius 3 cm. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 27,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "Draw a plan using the information given below : 2 [ Scale : 20 m = 1 cm ] Metre To D 160 120 60 to C 40 to E 80 40 40 to B From A",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 28,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "In a group of people, 12 people know music, 15 people know drawing and 7 people know both music and drawing. If people know either music or drawing then calculate the number of people in the group. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 29,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "A solid hemisphere of wax of radius 12 cm is melted and made into a cylinder of its base radius 6 cm. Calculate the height of the cylinder. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 30,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "Find the sum of first 20 terms of the series 4 + 7 + 10 + ...... . 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 31,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 5,
+   "text": "Prove that ―If two circles touch each other externally then their centres and the point of contact are collinear‖. 3",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 32,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 5,
+   "text": "Calculate the standard deviation for the following data : 3 Class-intervals frequency 1—5 4 6 — 10 3 11 — 15 2 16 — 20 1 N = 10 81-E 6 CCE RF+RR",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 33,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 6,
+   "text": "Find how many 4-digit numbers can be formed using the digits 1, 2, 3, 4, 5, 6 without repetition of the digits. Find out how many of these are less than 5000 ? 3 OR If 16 . n P 3 = 13 . n  1 P 3 then find n.",
+   "has_or_choice": true,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 34,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 6,
+   "text": "Prove that sin ( 90   ) cos   = 2 sec  . 3 1  sin  1  cos ( 90   ) OR If A = 60°, B = 30° then verify that cos ( A + B ) = cos A . cos B – sin A . sin B.",
+   "has_or_choice": true,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 35,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 6,
+   "text": "Pupils of Xth Standard of a school had arranged for a function at a total cost of Rs. 1,000 which was to be shared equally among them. Since 10 of them failed to join the function each of them had to pay Rs. 5 more. Find the number of pupils in the class. 3 OR If m and n are the roots of the equation x 2 – 5x + 3 = 0, find the values of i) ( m + n )2 + ( m – n )2 ii) ( m + n ) 3 + 4 mn. 279930 RF+RR-426",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 36,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 7,
+   "text": "In the right angled triangle ABC, ABC = 90°. AM and CN are the medians drawn from A and C respectively to BC and AB. Show that 4 ( AM 2 + CN 2 ) = 5 AC 2 . 3 OR In the rhombus ABCD, show that 4 AB 2  AC 2  BD 2 .",
+   "has_or_choice": true,
+   "flags": [
+    "private-use glyphs (symbol lost)"
+   ]
+  },
+  {
+   "q_no": 37,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 7,
+   "text": "Prove that ―If two triangles are equiangular then their corresponding sides are in proportion.‖ 4",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 38,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 7,
+   "text": "Draw two direct common tangents to two circles of radii 4 cm and 2 cm whose centres are 8 cm apart. Measure the length of the tangents. 4 81-E 8 CCE RF+RR",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 39,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 8,
+   "text": "In an arithmetic progression, the sum of first term, third term and the fifth term is 39 and the sum of second term, fourth term and the sixth term is 51. Find the tenth term of the sequence. 4 OR In a geometric progression, the sum of the first 3 terms is 7 and the sum of the next 3 terms is 56. Find the geometric progression.",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 40,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 8,
+   "text": "Solve the equation graphically : 4 x 2 + x – 2 = 0. graph 279930 RF+RR-426",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+blueprint_row,chapter,textbook_chapter_no,1_mark_qns,2_mark_qns,3_mark_qns,4_mark_qns,5_mark_qns,total_qns,total_marks
+1,Real Numbers,1,1,2,0,0,0,3,5
+2,Polynomials,2,2,0,1,0,0,3,5
+3,Pair of Linear Equations in Two Variables,3,2,1,0,1,0,4,8
+4,Quadratic Equations,4,1,1,1,0,0,3,6
+5,Arithmetic Progressions,5,2,1,0,1,0,4,8
+6,Triangles,6,2,0,1,1,0,4,9
+7,Circles,10,0,1,1,0,0,2,5
+8,Coordinate Geometry,7,1,1,1,0,0,3,6
+9,Introduction to Trigonometry,8,1,1,1,0,0,3,6
+10,Some Applications of Trigonometry,9,0,0,0,1,0,1,4
+11,Surface Areas and Volumes,12,2,0,0,0,1,3,7
+12,Areas Related to Circles,11,0,0,1,0,0,1,3
+13,Statistics,13,1,0,1,0,0,2,4
+14,Probability,14,1,0,1,0,0,2,4

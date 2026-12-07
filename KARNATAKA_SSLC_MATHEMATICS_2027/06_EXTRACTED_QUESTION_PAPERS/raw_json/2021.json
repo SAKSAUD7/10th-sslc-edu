@@ -1,0 +1,447 @@
+{
+ "pdf": "2021/SSLC_2021_Maths_81E_QP.pdf",
+ "year": "2021",
+ "session": "Main (special OMR exam)",
+ "questions": [
+  {
+   "q_no": 1,
+   "pdf_page": 5,
+   "section": "I",
+   "marks": 1,
+   "text": "The nth term of an Arithmetic Progression is a n = 4n + 5. Then its 5th term is (A) 20 (B) 14 (C) 25 (D) 24",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 2,
+   "pdf_page": 5,
+   "section": "I",
+   "marks": 1,
+   "text": "When the quadratic equation 5 x 2 = 2 ( 2x + 3 ) is expressed in the standard form, the constant term obtained is (A) 5 (B) 6 (C) 4 (D) –6",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 3,
+   "pdf_page": 6,
+   "section": "I",
+   "marks": 1,
+   "text": "x – 2y = 0 and 3x + 4y – 20 = 0 are (A) Intersecting lines (B) Coincident lines (C) Parallel lines (D) Perpendicular lines",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 4,
+   "pdf_page": 6,
+   "section": "I",
+   "marks": 1,
+   "text": "The pair of equations of lines as shown in the graph are (A) x + y = 1 and 2x – y = 1 (B) 2x + y = 2 and x+y=2 (C) 2x – y = 2 and 4x – y = 4 (D) y – x = 0 and x–y=1",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 5,
+   "pdf_page": 7,
+   "section": "I",
+   "marks": 1,
+   "text": "a1 b1 c1 a1 b1 c1 a2 b2 c2 a2 b2 c2 a1 b1 a1 b a2 b2 b2 a2 If the pair of linear equations in two variables a1x  b1y  c1  0 and a 2 x  b2y  c 2  0 are parallel lines then the correct relation of their coefficients is a1 b1 c1 a1 b1 c1 a2 b2 c2 a2 b2 c2 a1 b1 a1 b a2 b2 b2 a2 (C)  (D)  1",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 6,
+   "pdf_page": 8,
+   "section": "I",
+   "marks": 1,
+   "text": "If the pair of lines 2x + 3y + 7 = 0 and ax + by + 14 = 0 are coincident lines then the values of ‘a’ and ‘b’ are respectively equal to (A) 2 and 3 (B) 3 and 2 (C) 4 and 6 (D) 1 and 2",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 7,
+   "pdf_page": 8,
+   "section": "I",
+   "marks": 1,
+   "text": "Which of the following is an Arithmetic Progression ? (A) 1, – 1, – 2, .......... (B) 1, 5, 9, .............. (C) 2, – 2, 2, – 2, ............ (D) 1, 2, 4, 8, ..........",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 8,
+   "pdf_page": 9,
+   "section": "I",
+   "marks": 1,
+   "text": "The 11th term of the Arithmetic Progression – 3, – 1, 1, 3, ....... is (A) 23 (B) – 23 (C) – 17 (D) 17",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 9,
+   "pdf_page": 9,
+   "section": "I",
+   "marks": 1,
+   "text": "The sum of the first 10 terms of an Arithmetic Progression is 155 and the sum of the first 9 terms of the same progression is 126 then the 10th term of the progression is (A) 27 (B) 126 (C) 29 (D) 25",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 10,
+   "pdf_page": 10,
+   "section": "I",
+   "marks": 1,
+   "text": "7 2 7 2 If one root of the equation 2 x 2 + ax + 6 = 0 is 2, then the value of ‘a’ is 7 2 7 2 (C) –7 (D) ",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 11,
+   "pdf_page": 10,
+   "section": "I",
+   "marks": 1,
+   "text": "The discriminant of the Quadratic equation px 2  qx  r  0 is (A) q 2  4 pr (B) q 2  4 pr (C) p 2  4 pr (D) p 2  4qr",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 12,
+   "pdf_page": 10,
+   "section": "I",
+   "marks": 1,
+   "text": "If 4, x, 10 are in Arithmetic Progression the value of x is (A) 14 (B) –6 (C) –7 (D) 7",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 13,
+   "pdf_page": 11,
+   "section": "I",
+   "marks": 1,
+   "text": "b  b 2  4ac 2a b  b 2  4ac 2a b  b 2  4c 2a b  b 2  4ac 2a The roots of the quadratic equation ax 2 + bx + c = 0 are b  b 2  4ac 2a b  b 2  4ac 2a b  b 2  4c 2a b  b 2  4ac 2a (D) x =",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 14,
+   "pdf_page": 11,
+   "section": "I",
+   "marks": 1,
+   "text": "The roots of the equation ( x – 3 ) ( x + 2 ) = 0 are (A) – 3, 2 (B) 3, – 2 (C) – 3, – 2 (D) 3, 2",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 15,
+   "pdf_page": 12,
+   "section": "I",
+   "marks": 1,
+   "text": "If the sum of two consecutive integers is 27, then the integers are (A) 7 and 20 (B) 13 and 14 (C) 1 and 26 (D) – 13 and – 14",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 16,
+   "pdf_page": 12,
+   "section": "I",
+   "marks": 1,
+   "text": "1 3 2 2 2 3 In the figure, the value of sin  is 1 3 2 2 2 3 (C) 3 (D)",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 17,
+   "pdf_page": 13,
+   "section": "I",
+   "marks": 1,
+   "text": "The value of ( sin 30° + cos 60° – tan 45° ) is (A) 1 (B) –1 (C) 2 (D) 0",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 18,
+   "pdf_page": 13,
+   "section": "I",
+   "marks": 1,
+   "text": "3 + sec 2  is equal to (A) 4 + tan 2  (B) 4 + cot 2  (C) 2 + cot 2  (D) 3 + cot 2 ",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 19,
+   "pdf_page": 13,
+   "section": "I",
+   "marks": 1,
+   "text": "The angle of elevation of the top of a tower from a point on the ground, which is 30 metres away from the foot of the tower, is 30°. Then the height of the tower is (A) 10 m (B) 30 m (C) 10 3 m (D) 30 3 m",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 20,
+   "pdf_page": 14,
+   "section": "I",
+   "marks": 1,
+   "text": "1 3 2 2 The value of ( sin   cosec  ) is 1 3 2 2 (C) – (D)",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 21,
+   "pdf_page": 14,
+   "section": "I",
+   "marks": 1,
+   "text": " x 2  x1 y 2  y1   x 2  x1 y 2  y1   2 2   2 2       x 2  y2 x1  y1   x 2  x1 y 2  y1   3 3   3 3      The formula to find the mid-point of the line segment joining the points A ( x1 , y1 ) and B ( x 2 , y 2 ) is  x 2  x1 y 2  y1   x 2  x1 y 2  y1   2 2   2 2       x 2  y2 x1  y1   x 2  x1 y 2  y1   3 3   3 3      (C)  ,  (D)  , ",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 22,
+   "pdf_page": 15,
+   "section": "I",
+   "marks": 1,
+   "text": "The distance between the points ( x1 , y1 ) and ( x 2 , y 2 ) is (A) ( x1  x 2 )2  ( y1  y 2 )2 (B) ( x 2  x1 )2  ( y 2  y1 )2 (C) ( x1  x 2 )2  ( y1  y 2 )2 (D) ( x 2  x1 )2  ( y 2  y1 )2",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 23,
+   "pdf_page": 15,
+   "section": "I",
+   "marks": 1,
+   "text": "The value among the observations of most repeated scores of the data is (A) the mean (B) the mode (C) the median (D) the range",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 24,
+   "pdf_page": 15,
+   "section": "I",
+   "marks": 1,
+   "text": "AíPÜWÜÙÜá 1 3 5 7 The Mean of the following scores is Marks 1 3 5 7 (A) 16 (B) 5 (C) 1.6 (D) 4",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 25,
+   "pdf_page": 16,
+   "section": "I",
+   "marks": 1,
+   "text": "The relation among the Mean, Mode and Median is (A) 3 Median = 2 Mean + Mode (B) 3 Mean = 2 Median + Mode (C) Mean = 3 Median + Mode (D) Mode = 3 Mean + 2 Median",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 26,
+   "pdf_page": 16,
+   "section": "I",
+   "marks": 1,
+   "text": "A cylinder made of wax is melted and recast completely into a sphere. Then the volume of the sphere is (A) two times the volume of the cylinder (B) half the volume of the cylinder (C) 3 times the volume of the cylinder (D) equal to the volume of the cylinder",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 27,
+   "pdf_page": 17,
+   "section": "I",
+   "marks": 1,
+   "text": "3 2 The formula to find the mid-point of the class interval is Upper limit  low er limit 2 Upper limit  low er limit 3 Upper limit  low er limit 2 Upper limit  low er limit 3 (D)",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 28,
+   "pdf_page": 17,
+   "section": "I",
+   "marks": 1,
+   "text": "AX AC AB AY AX AY BX CY AX XY BX AY AB AC BX AY In the  ABC, XY || BC then AX AC AB AY AX AY BX CY AX XY BX AY AB AC BX AY (D) ",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 29,
+   "pdf_page": 18,
+   "section": "I",
+   "marks": 1,
+   "text": "Observe the given two triangles and then identify the length of DF in the following : (A) 6 2 cm (B) 3 2 cm (C) 4.2 cm (D) 8.4 cm",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 30,
+   "pdf_page": 19,
+   "section": "I",
+   "marks": 1,
+   "text": " ABC ~  PQR. Area of  ABC = 64 cm 2 and the area of  PQR = 100 cm 2 . If AB = 8 cm then the length of PQ is (A) 12 cm (B) 15 cm (C) 10 cm (D) 8 cm",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 31,
+   "pdf_page": 19,
+   "section": "I",
+   "marks": 1,
+   "text": "In the  ABC, B = 90° and BD  AC. If AB = 6 cm, BC = 8 cm then the length of CD is (A) 10 cm (B) 6.4 cm (C) 4.8 cm (D) 3.6 cm",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 32,
+   "pdf_page": 20,
+   "section": "I",
+   "marks": 1,
+   "text": "In the given figure AT is a tangent drawn at the point A to the circle with centre O such that OT = 4 cm. If OTA = 30° then AT is (A) 4 cm (B) 2 cm (C) 2 3 cm (D) 4 3 cm",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 33,
+   "pdf_page": 21,
+   "section": "I",
+   "marks": 1,
+   "text": "In the given figure PA, PBC and CD are the tangents to a circle with centre O. If PC = 8 cm and AP = 5 cm, the length of the tangent CD is (A) 5 cm (B) 3 cm (C) 8 cm (D) 13 cm",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 34,
+   "pdf_page": 22,
+   "section": "I",
+   "marks": 1,
+   "text": "The wrong statement in the following is point on the circle contact radius drawn at the point of contact (D) the tangent drawn at any point to a circle is perpendicular to the",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 35,
+   "pdf_page": 23,
+   "section": "I",
+   "marks": 1,
+   "text": "Which is the next step of construction while constructing a pair of tangents to a circle from an external point ‘T ’, given in the figure ? (A) (B) (C) (D)",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 36,
+   "pdf_page": 25,
+   "section": "I",
+   "marks": 1,
+   "text": "The surface area of a sphere is 616 sq.cm. Then the radius of the same sphere is (A) 49 cm (B) 14 cm (C) 21 cm (D) 7 cm",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 37,
+   "pdf_page": 25,
+   "section": "I",
+   "marks": 1,
+   "text": "1 3 The volume of a cone as shown in the figure is 1 3 (C) r 2 h (D) r l",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 38,
+   "pdf_page": 26,
+   "section": "I",
+   "marks": 1,
+   "text": "1 3 The formula to find the total surface area of a right circular based cylindrical vessel of base radius r cm and height h cm opened at one end is 1 3 (C)  r 2h cm 3 (D) (  r 2 + h ) cm 2",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 39,
+   "pdf_page": 26,
+   "section": "I",
+   "marks": 1,
+   "text": "1 1 3 3 To find the curved surface area of a frustum of a cone as shown in the figure the formula used is 1 1 3 3 (C) l ( r1  r2 ) (D) l ( r1  r2 )",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  },
+  {
+   "q_no": 40,
+   "pdf_page": 27,
+   "section": "I",
+   "marks": 1,
+   "text": "The total surface area of solid hemisphere is 462 cm 2 . If the curved surface area of it is 308 cm 2 , then the area of the base of the hemisphere is ( SPACE FOR ROUGH WORK ) ( SPACE FOR ROUGH WORK ) ( SPACE FOR ROUGH WORK ) ( SPACE FOR ROUGH WORK ) (A) 308 cm 2 (B) 231 cm 2 (C) 154 cm 2 (D) 1078 cm 2",
+   "has_or_choice": false,
+   "flags": [
+    "bilingual paper: English stem reconstructed from layout"
+   ]
+  }
+ ]
+}

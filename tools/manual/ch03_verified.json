@@ -1,0 +1,250 @@
+{
+ "2019-Q02": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "The lines represented by 2x + 3y − 9 = 0 and 4x + 6y − 18 = 0 are (A) Intersecting lines (B) Perpendicular lines to each other (C) Parallel lines (D) Coincident lines",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "(D) Coincident lines",
+  "solution": "a1/a2 = 2/4 = 1/2, b1/b2 = 3/6 = 1/2, c1/c2 = −9/−18 = 1/2. All three ratios are equal, so the lines coincide."
+ },
+ "2019-Q09": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "The given graph represents a pair of linear equations in two variables. Write how many solutions these pair of equations have. [Graph: two lines intersecting at Q(4, 2)]",
+  "topic": "3.2 Graphical Method",
+  "textbook_ref": "Sec 3.2 (p.25–29); Example 1 (p.26); Exercise 3.1 Q4, Q7 (p.28–29)",
+  "answer": "One (unique) solution",
+  "solution": "The two lines intersect at exactly one point, Q(4, 2)."
+ },
+ "2019-Q18": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Solve the following pair of linear equations by any suitable method: x + y = 5, 2x − 3y = 5.",
+  "topic": "3.3 Algebraic Methods (elimination / substitution)",
+  "textbook_ref": "Sec 3.3 (p.30–36); Exercise 3.2 (p.33), Exercise 3.3 (p.36)",
+  "answer": "x = 4, y = 1",
+  "solution": "From x + y = 5, y = 5 − x. Then 2x − 3(5 − x) = 5 → 5x = 20 → x = 4, y = 1."
+ },
+ "2019-Q37": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Find the solution of the following pair of linear equations by the graphical method: 2x + y = 6, 2x − y = 2.",
+  "topic": "3.2 Graphical Method",
+  "textbook_ref": "Sec 3.2 (p.25–29); Example 1 (p.26); Exercise 3.1 Q4, Q7 (p.28–29)",
+  "answer": "x = 2, y = 2",
+  "solution": "Plot 2x + y = 6 through (0, 6), (3, 0) and 2x − y = 2 through (0, −2), (1, 0). The lines meet at (2, 2)."
+ },
+ "2020-Q01": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "In the pair of linear equations a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0, if a1/a2 ≠ b1/b2 then the (A) equations have no solution (B) equations have unique solution (C) equations have three solutions (D) equations have infinitely many solutions",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "(B) equations have unique solution",
+  "solution": "Unequal ratios a1/a2 ≠ b1/b2 means the lines intersect at exactly one point."
+ },
+ "2020-Q17": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Solve: 2x + y = 11, x + y = 8.",
+  "topic": "3.3 Algebraic Methods (elimination / substitution)",
+  "textbook_ref": "Sec 3.3 (p.30–36); Exercise 3.2 (p.33), Exercise 3.3 (p.36)",
+  "answer": "x = 3, y = 5",
+  "solution": "Subtract: (2x + y) − (x + y) = 11 − 8 → x = 3; y = 8 − 3 = 5."
+ },
+ "2020-Q19": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Find the value of k, if the pair of linear equations 2x − 3y = 8 and 2(k − 4)x − ky = k + 3 are inconsistent.",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29); Exercise 3.1 Q3 (p.29)",
+  "answer": "k = 6",
+  "solution": "Inconsistent: a1/a2 = b1/b2 ≠ c1/c2. 2/(2(k − 4)) = 3/k → k = 3k − 12 → k = 6. Check: c1/c2 = 8/9 ≠ 1/2. So k = 6."
+ },
+ "2020-Q34": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Find the solution of the pair of linear equations by graphical method: x + y = 7, 3x − y = 1.",
+  "topic": "3.2 Graphical Method",
+  "textbook_ref": "Sec 3.2 (p.25–29); Example 1 (p.26); Exercise 3.1 Q4, Q7 (p.28–29)",
+  "answer": "x = 2, y = 5",
+  "solution": "Plot x + y = 7 through (0, 7), (7, 0) and 3x − y = 1 through (0, −1), (1, 2). The lines meet at (2, 5)."
+ },
+ "2021-Q03": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "x − 2y = 0 and 3x + 4y − 20 = 0 are (A) Intersecting lines (B) Coincident lines (C) Parallel lines (D) Perpendicular lines",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "(A) Intersecting lines",
+  "solution": "a1/a2 = 1/3, b1/b2 = −2/4 = −1/2. Unequal, so the lines intersect."
+ },
+ "2021-Q04": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "The pair of equations of lines as shown in the graph are (A) x + y = 1 and 2x − y = 1 (B) 2x + y = 2 and x + y = 2 (C) 2x − y = 2 and 4x − y = 4 (D) y − x = 0 and x − y = 1 [Graph: one line through (0, −2), (1, 0), (2, 2); the other through (0, −4), (1, 0), (2, 4)]",
+  "topic": "3.2 Graphical Method",
+  "textbook_ref": "Sec 3.2 (p.25–29); Example 1 (p.26); Exercise 3.1 Q4, Q7 (p.28–29)",
+  "answer": "(C) 2x − y = 2 and 4x − y = 4",
+  "solution": "The line through (0, −2) and (2, 2) is 2x − y = 2; the line through (0, −4) and (2, 4) is 4x − y = 4."
+ },
+ "2021-Q05": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "If the pair of linear equations in two variables a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0 are parallel lines then the correct relation of their coefficients is (A) a1/a2 = b1/b2 ≠ c1/c2 (B) a1/a2 = b1/b2 = c1/c2 (C) a1/a2 ≠ b1/b2 (D) a1/b2 = b1/a2",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "(A) a1/a2 = b1/b2 ≠ c1/c2",
+  "solution": "Parallel lines: x and y coefficients in proportion, constants not."
+ },
+ "2021-Q06": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "If the pair of lines 2x + 3y + 7 = 0 and ax + by + 14 = 0 are coincident lines then the values of a and b are respectively equal to (A) 2 and 3 (B) 3 and 2 (C) 4 and 6 (D) 1 and 2",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "(C) 4 and 6",
+  "solution": "Coincident: 2/a = 3/b = 7/14 = 1/2 → a = 4, b = 6."
+ },
+ "2022-Q01": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "The graphical representation of the pair of lines x + 2y − 4 = 0 and 2x + 4y − 12 = 0 is (A) intersecting lines (B) parallel lines (C) coincident lines (D) perpendicular lines",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "(B) parallel lines",
+  "solution": "1/2 = 2/4 but c1/c2 = −4/−12 = 1/3 ≠ 1/2, so the lines are parallel."
+ },
+ "2022-Q09": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "If the pair of linear equations in two variables are inconsistent, then how many solutions do they have?",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "No solution",
+  "solution": "Inconsistent means the lines are parallel and never meet."
+ },
+ "2022-Q17": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Solve the given pair of linear equations by Elimination method: 2x + y = 8, x − y = 1.",
+  "topic": "3.3 Algebraic Methods (elimination / substitution)",
+  "textbook_ref": "Sec 3.3 (p.30–36); Exercise 3.2 (p.33), Exercise 3.3 (p.36)",
+  "answer": "x = 3, y = 2",
+  "solution": "Add: 3x = 9 → x = 3; y = 3 − 1 = 2."
+ },
+ "2022-Q34": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Find the solution of the given pair of linear equations by graphical method: x + 2y = 6, x + y = 5.",
+  "topic": "3.2 Graphical Method",
+  "textbook_ref": "Sec 3.2 (p.25–29); Example 1 (p.26); Exercise 3.1 Q4, Q7 (p.28–29)",
+  "answer": "x = 4, y = 1",
+  "solution": "Plot x + 2y = 6 through (0, 3), (6, 0) and x + y = 5 through (0, 5), (5, 0). They meet at (4, 1)."
+ },
+ "2023-Q07": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "The lines represented by the equations 4x + 5y − 10 = 0 and 8x + 10y + 20 = 0 are (A) intersecting lines (B) perpendicular lines to each other (C) coincident lines (D) parallel lines",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "(D) parallel lines",
+  "solution": "4/8 = 5/10 = 1/2 but c1/c2 = −10/20 = −1/2, so the lines are parallel."
+ },
+ "2023-Q10": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "If the pair of lines represented by the linear equations x + 2y − 4 = 0 and ax + by − 12 = 0 are coincident lines, then find the values of a and b.",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "a = 3, b = 6",
+  "solution": "1/a = 2/b = −4/−12 = 1/3 → a = 3, b = 6."
+ },
+ "2023-Q18": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Solve the given pair of linear equations: 3x + y = 12, x + y = 6.",
+  "topic": "3.3 Algebraic Methods (elimination / substitution)",
+  "textbook_ref": "Sec 3.3 (p.30–36); Exercise 3.2 (p.33), Exercise 3.3 (p.36)",
+  "answer": "x = 3, y = 3",
+  "solution": "Subtract: 2x = 6 → x = 3; y = 6 − 3 = 3."
+ },
+ "2023-Q35": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Find the solution of the given pair of linear equations by graphical method: 2x + y = 8, x − y = 1.",
+  "topic": "3.2 Graphical Method",
+  "textbook_ref": "Sec 3.2 (p.25–29); Example 1 (p.26); Exercise 3.1 Q4, Q7 (p.28–29)",
+  "answer": "x = 3, y = 2",
+  "solution": "Plot 2x + y = 8 through (0, 8), (4, 0) and x − y = 1 through (0, −1), (1, 0). They meet at (3, 2)."
+ },
+ "2024-Q12": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Find the number of solutions of the pair of linear equations 2x − 3y + 4 = 0 and 3x + 5y + 8 = 0.",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "One (unique) solution",
+  "solution": "a1/a2 = 2/3, b1/b2 = −3/5. Unequal, so the lines intersect in one point."
+ },
+ "2024-Q18": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Solve the given pair of linear equations by Elimination method: 2x + y = 8, 3x − y = 7.",
+  "topic": "3.3 Algebraic Methods (elimination / substitution)",
+  "textbook_ref": "Sec 3.3 (p.30–36); Exercise 3.2 (p.33), Exercise 3.3 (p.36)",
+  "answer": "x = 3, y = 2",
+  "solution": "Add: 5x = 15 → x = 3; y = 8 − 6 = 2."
+ },
+ "2024-Q34": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Find the solution of the given pair of linear equations by graphical method: 2x + y = 8, x + y = 5.",
+  "topic": "3.2 Graphical Method",
+  "textbook_ref": "Sec 3.2 (p.25–29); Example 1 (p.26); Exercise 3.1 Q4, Q7 (p.28–29)",
+  "answer": "x = 3, y = 2",
+  "solution": "Plot 2x + y = 8 through (0, 8), (4, 0) and x + y = 5 through (0, 5), (5, 0). They meet at (3, 2)."
+ },
+ "2025-Q02": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "If the lines represented by the equations a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0 are coincident, then the correct relation is (A) a1/a2 = b1/b2 = c1/c2 (B) a1/a2 ≠ b1/b2 (C) a1/a2 = b1/b2 ≠ c1/c2 (D) a1/a2 ≠ b1/b2 = c1/c2",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "(A) a1/a2 = b1/b2 = c1/c2",
+  "solution": "Coincident lines: all three ratios are equal."
+ },
+ "2025-Q13": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "How many solutions do the pair of linear equations 2x + 3y − 9 = 0 and 3x + 2y − 6 = 0 has?",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "One (unique) solution",
+  "solution": "a1/a2 = 2/3, b1/b2 = 3/2. Unequal, so one solution."
+ },
+ "2025-Q19": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Solve the given pair of linear equations by elimination method: 2x + y = 10, x − y = 2.",
+  "topic": "3.3 Algebraic Methods (elimination / substitution)",
+  "textbook_ref": "Sec 3.3 (p.30–36); Exercise 3.2 (p.33), Exercise 3.3 (p.36)",
+  "answer": "x = 4, y = 2",
+  "solution": "Add: 3x = 12 → x = 4; y = 4 − 2 = 2."
+ },
+ "2025-Q34": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Find the solution of the given pair of linear equations by graphical method: x + 2y = 8, x + y = 5.",
+  "topic": "3.2 Graphical Method",
+  "textbook_ref": "Sec 3.2 (p.25–29); Example 1 (p.26); Exercise 3.1 Q4, Q7 (p.28–29)",
+  "answer": "x = 2, y = 3",
+  "solution": "Plot x + 2y = 8 through (0, 4), (8, 0) and x + y = 5 through (0, 5), (5, 0). They meet at (2, 3)."
+ },
+ "2026-Q04": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "In the pair of linear equations a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0 if a1/a2 ≠ b1/b2, then the equations (A) have unique solution (B) do not have any solution (C) have three solutions (D) have infinitely many solutions",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "(A) have unique solution",
+  "solution": "Unequal ratios mean intersecting lines, one solution."
+ },
+ "2026-Q14": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "If the lines represented by the equations 4x + py + 8 = 0 and 4x + 4y + 2 = 0 are parallel, then find the value of 'p'.",
+  "topic": "3.2 Consistency via coefficient ratios",
+  "textbook_ref": "Sec 3.2 ratio table (p.27–28); Exercise 3.1 Q2–Q3 (p.29)",
+  "answer": "p = 4",
+  "solution": "Parallel: 4/4 = p/4 ≠ 8/2 → p = 4."
+ },
+ "2026-Q18": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Solve the given pair of linear equations by elimination method: 2x + y = 8, 3x − y = 7",
+  "topic": "3.3 Algebraic Methods (elimination / substitution)",
+  "textbook_ref": "Sec 3.3 (p.30–36); Exercise 3.2 (p.33), Exercise 3.3 (p.36)",
+  "answer": "x = 3, y = 2",
+  "solution": "Add: 5x = 15 → x = 3; y = 8 − 6 = 2. (Same pair as 2024 Q18.)"
+ },
+ "2026-Q34": {
+  "chapter": "Ch 3: Pair of Linear Equations in Two Variables",
+  "text": "Find the solution of the given pair of linear equations by graphical method: x + 2y = 6, x + y = 5",
+  "topic": "3.2 Graphical Method",
+  "textbook_ref": "Sec 3.2 (p.25–29); Example 1 (p.26); Exercise 3.1 Q4, Q7 (p.28–29)",
+  "answer": "x = 4, y = 1",
+  "solution": "Plot x + 2y = 6 through (0, 3), (6, 0) and x + y = 5 through (0, 5), (5, 0). They meet at (4, 1). (Same pair as 2022 Q34.)"
+ }
+}

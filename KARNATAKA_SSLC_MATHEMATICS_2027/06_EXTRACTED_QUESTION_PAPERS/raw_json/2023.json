@@ -1,0 +1,370 @@
+{
+ "pdf": "2023/SSLC_2023_Maths_81E_QP.pdf",
+ "year": "2023",
+ "session": "Main",
+ "pages": 16,
+ "questions": [
+  {
+   "q_no": 1,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "The number of zeroes of the polynomial y = p ( x ) in the given graph is (A) 3 (B) 2 (C) 1 (D) 4",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 2,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "For an event ‘E’, if P ( E ) = 0·75, then P ( E ) is (A) 2·5 (B) 0·25 (C) 0·025 (D) 1·25 2 RF(A)/100/3311 3 CCE RF 81-E",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 3,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "The total surface area of a right circular cylinder having radius ‘r’ and height ‘h’ is (A) πr(r+h) (B) 2π rh (C) 2π r ( r – h ) (D) 2π r ( r + h )",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 4,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "The number that represents the remainder when 19 = 6 × 3 + 1 is compared with Euclid’s division lemma a = bq + r is (A) 3 (B) 6 (C) 1 (D) 19",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 5,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "In the given figure, PB is a tangent drawn at the point A to the circle with centre ‘O’. If AOP = 45°, then the measure of OPA is (A) 45° (B) 90° (C) 35° (D) 65° 2 RF(A)/100/3311 4 CCE RF 81-E",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 6,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "In the figure, if DE || BC, then the correct relation among the following is AD AE (A) = AB EC AD EC (B) = DB AE AD AE (C) = DB EC DB AE (D) = AD EC",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 7,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "The lines represented by the equations 4x + 5y – 10 = 0 and 8x + 10y + 20 = 0 are (A) intersecting lines (B) perpendicular lines to each other (C) coincident lines (D) parallel lines 2 RF(A)/100/3311 5 CCE RF 81-E",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 8,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 5,
+   "text": "The distance of the point ( – 8, 3 ) from the x-axis is (A) – 8 units (B) 3 units (C) – 3 units (D) 8 units",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 9,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 5,
+   "text": "Express the denominator of in the form of 2n × 5m . 80",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 10,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 5,
+   "text": "If the pair of lines represented by the linear equations x + 2y – 4 = 0 and ax + by – 12 = 0 are coincident lines, then find the values of ‘a’ and ‘b’.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 11,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 5,
+   "text": "∆ ABC ~ ∆ PQR. Area of the ∆ ABC is 64 cm 2 and the area of the ∆ PQR is 100 cm 2 . If AB = 8 cm, then find the length of PQ. 2 RF(A)/100/3311 6 CCE RF 81-E",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 12,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "Express the equation x ( 2 + x ) = 3 in the standard form of a quadratic equation.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 13,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "Find the discriminant of the quadratic equation 2 x 2 – 4x + 3 = 0.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 14,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "Find the coordinates of the mid-point of the line segment joining the points ( 6, 3 ) and ( 4, 7 ).",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 15,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "Write the degree of the polynomial P ( x ) = 3 x 3 − x 4 + 2x 2 + 5x + 2.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 16,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 6,
+   "text": "Write the formula to find the volume of the frustum of a cone given in the figure. 2 RF(A)/100/3311 7 CCE RF 81-E",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 17,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 7,
+   "text": "Show that 5 + 3 is an irrational number. OR Find the H.C.F. of 72 and 120 by using Euclid’s division algorithm.",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 18,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 7,
+   "text": "Solve the given pair of linear equations : 3x + y = 12 x+y = 6",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 19,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 7,
+   "text": "Find the 20 th term of the Arithmetic progression 4, 7, 10, ..... by using formula.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 20,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 7,
+   "text": "Find the roots of the equation 2 x 2 – 5x + 3 = 0 by using ‘quadratic formula’. OR Find the roots of the equation 5 x 2 – 6x – 2 = 0 by the method of completing the square. 2 RF(A)/100/3311 8 CCE RF 81-E",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 21,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 8,
+   "text": "In the given figure, if ABC = 90°, then find the values of sin θ and cos α.",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 22,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 8,
+   "text": "A box contains cards which are numbered from 9 to 19. If one card is drawn at random from the box, find the probability that it bears a prime number.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 23,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 8,
+   "text": "In the given figure, ABCD is a trapezium in which AB || DC, and BC ⊥ DC. If AB = 6 cm, CD = 10 cm and AD = 5 cm, then find the distance between the parallel lines.",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 24,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 8,
+   "text": "Draw a circle of radius 4 cm and construct a pair of tangents to the circle such that the angle between them is 60°. 2 RF(A)/100/3311 9 CCE RF 81-E",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 25,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 9,
+   "text": "Divide p ( x ) = 3 x 3 + x 2 + 2x + 5 by g ( x ) = x 2 + 2x + 1 and find the quotient [ q ( x ) ] and remainder [ r ( x ) ]. OR Find the zeroes of the quadratic polynomial p ( x ) = x 2 + 7x + 10, and verify the relationship between zeroes and the coefficients.",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 26,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 9,
+   "text": "Prove that 1 + cos A = cosec A + cot A 1 − cos A OR Prove that sin A 1 + cos A + = 2 cosec A. 1 + cos A sin A",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 27,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 9,
+   "text": "Find the mean for the following data : Class-interval Frequency 1–5 4 6 – 10 3 11 – 15 2 16 – 20 1 21 – 25 5 OR 2 RF(A)/100/3311 10 CCE RF 81-E Find the mode for the following data : Class-interval Frequency 1–3 6 3–5 9 5–7 15 7–9 9 9 – 11 1",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 28,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 10,
+   "text": "Find the ratio in which the line segment joining the points A ( – 6, 10 ) and B ( 3, – 8 ) is divided by the point ( – 4, 6 ). OR Find the area of a triangle whose vertices are A ( 1, – 1 ), B ( – 4, 6 ) and C ( – 3, – 5 )",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 29,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 10,
+   "text": "Prove that “The lengths of tangents drawn from an external point to a circle are equal”. 2 RF(A)/100/3311 11 CCE RF 81-E",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 30,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 11,
+   "text": "In the given figure, ‘O’ is the centre of a circle and OAB is an equilateral triangle. P and Q are the mid-points of OA and OB respectively. If the area of ∆ OAB is 36 3 cm 2 , then find the area of the shaded region.",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 31,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 11,
+   "text": "Construct a triangle with sides 5 cm, 6 cm and 8 cm and then 3 construct another triangle whose sides are of the 4 corresponding sides of the first triangle.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 32,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 11,
+   "text": "The distance between two cities ‘A’ and ‘B’ is 132 km. Flyovers are built to avoid the traffic in the intermediate towns between these cities. Because of this, the average speed of a car travelling in this route through flyovers increases by 11 km/h and hence, the car takes 1 hour less time to travel the same distance than earlier. Find the current average speed of the car. 2 RF(A)/100/3311 12 CCE RF 81-E",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 33,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 12,
+   "text": "A life insurance agent found the following data for distribution of ages of 100 policy holders. Draw a “Less than type ogive” for the given data : Age ( in years ) Number of policy holders ( cumulative frequency ) Below 20 2 Below 25 6 Below 30 24 Below 35 45 Below 40 78 Below 45 89 Below 50 100",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 34,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 12,
+   "text": "The sum of 2nd and 4th terms of an arithmetic progression is 54 and the sum of its first 11 terms is 693. Find the arithmetic progression. Which term of this progression is 132 more than its 54th term ? OR 2 RF(A)/100/3311 13 CCE RF 81-E The first and the last terms of an arithmetic progression are 3 and 253 respectively. If the 20th term of the progression is 98, then find the arithmetic progression. Also find the sum of the last 10 terms of this progression.",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 35,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 13,
+   "text": "Find the solution of the given pair of linear equations by graphical method : 2x + y = 8 x–y = 1",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 36,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 13,
+   "text": "Prove that “If in two triangles, corresponding angles are equal, then their corresponding sides are in the same ratio ( or proportion ) and hence the two triangles are similar”. 2 RF(A)/100/3311 14 CCE RF 81-E",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 37,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 14,
+   "text": "In the given figure, a rope is tightly stretched and tied from the top of a vertical pole to a peg on the same level ground such that the length of the rope is 20 m and the angle made by it with the ground is 30°. A circus artist climbs the rope, reaches the top of the pole and from there he observes that the angle of elevation of the top of another pole on the same ground is found to be 60°. If the distance of the foot of the longer pole from the peg is 30 m, then find the height of this pole. ( Take 3 = 1·73 ) 2 RF(A)/100/3311 15 CCE RF 81-E",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 38,
+   "section": "VI",
+   "marks": 5,
+   "pdf_page": 15,
+   "text": "A wooden solid toy is made by mounting a cone on the circular base of a hemisphere as shown in the figure. If the area of base of the cone is 38·5 cm 2 and the total height of the toy is 15·5 cm, then find the total surface area and volume of the toy. 2 RF(A)/100/3311 16 CCE RF 81-E",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,938 @@
+{
+ "2015-Q12": {
+  "chapter": "Ch 10: Circles",
+  "text": "PQ and PR are tangents to given circle as shown in the figure. If ∠RPQ = 90° and PQ = 8 cm, find the radius of the circle.",
+  "topic": "10.2 Tangent to a Circle",
+  "textbook_ref": "Theorem 10.1 (p.34); Exercise 10.1 (p.35); Theorem 10.2 (p.37); Examples 1–3 (p.38–39); Exercise 10.2 (p.39)",
+  "answer": "8 cm",
+  "solution": "OQ ⊥ PQ and OR ⊥ PR, and PQ = PR, so OQPR is a square. Radius = PQ = 8 cm."
+ },
+ "2015-Q27": {
+  "chapter": "Ch 10: Circles",
+  "text": "In the given figure, AB, BC and AC are tangents to the circle at P, Q and R. If AB = AC, show that Q is the mid-point of BC.",
+  "topic": "10.3 Number of Tangents from a Point",
+  "textbook_ref": "Theorem 10.2 (p.37); Examples 1–3 (p.38–39); Exercise 10.2 (p.39)",
+  "answer": "Shown",
+  "solution": "AP = AR (tangents from A). AB = AC, so BP = AB − AP = AC − AR = CR. BQ = BP and CQ = CR (tangents), so BQ = CQ."
+ },
+ "2015-Q36": {
+  "chapter": "Ch 10: Circles",
+  "text": "Prove that the tangents drawn to a circle from an external point are equal.",
+  "topic": "10.3 Number of Tangents from a Point",
+  "textbook_ref": "Theorem 10.2 (p.37); Examples 1–3 (p.38–39); Exercise 10.2 (p.39)",
+  "answer": "Proof (Theorem 10.2)",
+  "solution": "Proof of Theorem 10.2: let PQ and PR be tangents from P, touching at Q and R. OQ ⊥ PQ and OR ⊥ PR (Theorem 10.1). In right triangles OQP and ORP, OQ = OR (radii) and OP is common, so ΔOQP ≅ ΔORP (RHS). Hence PQ = PR."
+ },
+ "2017-Q03": {
+  "chapter": "Ch 10: Circles",
+  "text": "In a circle the angle between a radius and a tangent at non-centre end of the radius is (A) 90° (B) 180° (C) 45° (D) 360°",
+  "topic": "10.2 Tangent to a Circle",
+  "textbook_ref": "Theorem 10.1 (p.34); Exercise 10.1 (p.35)",
+  "answer": "(A) 90°",
+  "solution": "Theorem 10.1."
+ },
+ "2019-Q04": {
+  "chapter": "Ch 11: Areas Related to Circles",
+  "text": "If the area of a circle is 49π sq.units then its perimeter is (A) 7π units (B) 9π units (C) 14π units (D) 49π units",
+  "topic": "11.1 Perimeter and area of a circle (recalled)",
+  "textbook_ref": "Sec 11.1 (p.42)",
+  "answer": "(C) 14π units",
+  "solution": "πr² = 49π → r = 7; circumference = 2πr = 14π."
+ },
+ "2019-Q31": {
+  "chapter": "Ch 10: Circles",
+  "text": "Prove that \"the lengths of tangents drawn from an external point to a circle are equal\".",
+  "topic": "10.3 Number of Tangents from a Point",
+  "textbook_ref": "Theorem 10.2 (p.37); Examples 1–3 (p.38–39); Exercise 10.2 (p.39)",
+  "answer": "Proof (Theorem 10.2)",
+  "solution": "Proof of Theorem 10.2: let PQ and PR be tangents from P, touching at Q and R. OQ ⊥ PQ and OR ⊥ PR (Theorem 10.1). In right triangles OQP and ORP, OQ = OR (radii) and OP is common, so ΔOQP ≅ ΔORP (RHS). Hence PQ = PR."
+ },
+ "2019-Q31-OR": {
+  "chapter": "Ch 10: Circles",
+  "text": "In the given figure PQ and RS are two parallel tangents to a circle with centre O and another tangent AB with point of contact C intersecting PQ at A and RS at B. Prove that ∠AOB = 90°.",
+  "topic": "10.3 Number of Tangents from a Point",
+  "textbook_ref": "Exercise 10.2 Q9 (p.40), the same question",
+  "answer": "Proof",
+  "solution": "OA bisects ∠XAB and OB bisects ∠YBA (equal tangents give congruent triangles). PQ || RS, so ∠XAB + ∠YBA = 180°. Hence ∠OAB + ∠OBA = 90° and ∠AOB = 90°."
+ },
+ "2020-Q07": {
+  "chapter": "Ch 11: Areas Related to Circles",
+  "text": "Length of an arc of a sector of a circle of radius r and angle θ is (A) (θ/360°) × πr² (B) (θ/360°) × 2πr² (C) (θ/180°) × 2πr (D) (θ/360°) × 2πr",
+  "topic": "11.1 Areas of Sector and Segment",
+  "textbook_ref": "Sec 11.1 (p.42–46); Examples 1–2 (p.43–44); Exercise 11.1 (p.46)",
+  "answer": "(D) (θ/360°) × 2πr",
+  "solution": "Arc length formula."
+ },
+ "2020-Q14": {
+  "chapter": "Ch 10: Circles",
+  "text": "In the figure AB and AC are the two tangents drawn from the point A to the circle with centre O. If ∠BOC = 130° then find ∠BAC.",
+  "topic": "10.3 Number of Tangents from a Point",
+  "textbook_ref": "Theorem 10.2 (p.37); Examples 1–3 (p.38–39); Exercise 10.2 (p.39); Exercise 10.2 Q2–Q3 (p.39)",
+  "answer": "50°",
+  "solution": "∠OBA = ∠OCA = 90°, so ∠BAC = 360° − 180° − 130° = 50°."
+ },
+ "2020-Q31": {
+  "chapter": "Ch 10: Circles",
+  "text": "Prove that the \"lengths of tangents drawn from an external point to a circle are equal\".",
+  "topic": "10.3 Number of Tangents from a Point",
+  "textbook_ref": "Theorem 10.2 (p.37); Examples 1–3 (p.38–39); Exercise 10.2 (p.39)",
+  "answer": "Proof (Theorem 10.2)",
+  "solution": "Proof of Theorem 10.2: let PQ and PR be tangents from P, touching at Q and R. OQ ⊥ PQ and OR ⊥ PR (Theorem 10.1). In right triangles OQP and ORP, OQ = OR (radii) and OP is common, so ΔOQP ≅ ΔORP (RHS). Hence PQ = PR."
+ },
+ "2020-Q33": {
+  "chapter": "Ch 11: Areas Related to Circles",
+  "text": "ABCD is a rectangle of length 20 cm and breadth 10 cm. OAPB is a sector of a circle of radius 10√2 cm. Calculate the area of the shaded region. [Take π = 3.14] [Figure: the shaded region is the rectangle minus the segment APB]",
+  "topic": "11.1 Areas of Sector and Segment",
+  "textbook_ref": "Sec 11.1 (p.42–46); Examples 1–2 (p.43–44); Exercise 11.1 (p.46)",
+  "answer": "143 cm²",
+  "solution": "Chord AB = 20 = 10√2 × √2, so ∠AOB = 90°. Segment = sector − ΔOAB = (1/4)(3.14)(200) − (1/2)(10√2)² = 157 − 100 = 57. Shaded = 200 − 57 = 143 cm²."
+ },
+ "2020-Q33-OR": {
+  "chapter": "Ch 11: Areas Related to Circles",
+  "text": "A hand fan is made up of cloth fixed in between the metallic wires. It is in the shape of a sector of a circle of radius 21 cm and of angle 120° as shown in the figure. Calculate the area of the cloth used and also find the total length of the metallic wire required to make such a fan.",
+  "topic": "11.1 Areas of Sector and Segment",
+  "textbook_ref": "Sec 11.1 (p.42–46); Examples 1–2 (p.43–44); Exercise 11.1 (p.46)",
+  "answer": "Cloth 462 cm²; wire 86 cm",
+  "solution": "Area = (120/360)(22/7)(21²) = 462 cm². Arc = (120/360)(2)(22/7)(21) = 44 cm. Wire = 44 + 21 + 21 = 86 cm."
+ },
+ "2021-Q32": {
+  "chapter": "Ch 10: Circles",
+  "text": "In the given figure AT is a tangent drawn at the point A to the circle with centre O such that OT = 4 cm. If ∠OTA = 30° then AT is (A) 4 cm (B) 2 cm (C) 2√3 cm (D) 4√3 cm",
+  "topic": "10.2 Tangent to a Circle",
+  "textbook_ref": "Theorem 10.1 (p.34); Exercise 10.1 (p.35)",
+  "answer": "(C) 2√3 cm",
+  "solution": "∠OAT = 90°, so AT = OT cos 30° = 4 × √3/2 = 2√3 cm."
+ },
+ "2021-Q33": {
+  "chapter": "Ch 10: Circles",
+  "text": "In the given figure PA, PBC and CD are the tangents to a circle with centre O. If PC = 8 cm and AP = 5 cm, the length of the tangent CD is (A) 5 cm (B) 3 cm (C) 8 cm (D) 13 cm",
+  "topic": "10.3 Number of Tangents from a Point",
+  "textbook_ref": "Theorem 10.2 (p.37); Examples 1–3 (p.38–39); Exercise 10.2 (p.39)",
+  "answer": "(B) 3 cm",
+  "solution": "PB = PA = 5, so CB = 8 − 5 = 3, and CD = CB = 3 cm."
+ },
+ "2021-Q34": {
+  "chapter": "Ch 10: Circles",
+  "text": "The wrong statement in the following is (A) a tangent to a circle touches the circle exactly at one point (B) when a straight line is drawn to a circle it always passes through a point on the circle (C) the point common to the circle and its tangent is called the point of contact (D) the tangent drawn at any point to a circle is perpendicular to the radius drawn at the point of contact",
+  "topic": "10.2 Tangent to a Circle",
+  "textbook_ref": "Sec 10.1–10.2 (p.32–34)",
+  "answer": "(B)",
+  "solution": "A line may not meet the circle at all (a non-intersecting line)."
+ },
+ "2022-Q06": {
+  "chapter": "Ch 10: Circles",
+  "text": "In a circle, the angle between the tangent and the radius at the point of contact is (A) 30° (B) 60° (C) 90° (D) 180°",
+  "topic": "10.2 Tangent to a Circle",
+  "textbook_ref": "Theorem 10.1 (p.34); Exercise 10.1 (p.35)",
+  "answer": "(C) 90°",
+  "solution": "Theorem 10.1."
+ },
+ "2022-Q31": {
+  "chapter": "Ch 10: Circles",
+  "text": "Prove that \"the lengths of tangents drawn from an external point to a circle are equal\".",
+  "topic": "10.3 Number of Tangents from a Point",
+  "textbook_ref": "Theorem 10.2 (p.37); Examples 1–3 (p.38–39); Exercise 10.2 (p.39)",
+  "answer": "Proof (Theorem 10.2)",
+  "solution": "Proof of Theorem 10.2: let PQ and PR be tangents from P, touching at Q and R. OQ ⊥ PQ and OR ⊥ PR (Theorem 10.1). In right triangles OQP and ORP, OQ = OR (radii) and OP is common, so ΔOQP ≅ ΔORP (RHS). Hence PQ = PR."
+ },
+ "2023-Q05": {
+  "chapter": "Ch 10: Circles",
+  "text": "In the given figure, PB is a tangent drawn at the point A to the circle with centre 'O'. If ∠AOP = 45°, then the measure of ∠OPA is (A) 45° (B) 90° (C) 35° (D) 65°",
+  "topic": "10.2 Tangent to a Circle",
+  "textbook_ref": "Theorem 10.1 (p.34); Exercise 10.1 (p.35)",
+  "answer": "(A) 45°",
+  "solution": "∠OAP = 90°, so ∠OPA = 180° − 90° − 45° = 45°."
+ },
+ "2023-Q29": {
+  "chapter": "Ch 10: Circles",
+  "text": "Prove that \"The lengths of tangents drawn from an external point to a circle are equal\".",
+  "topic": "10.3 Number of Tangents from a Point",
+  "textbook_ref": "Theorem 10.2 (p.37); Examples 1–3 (p.38–39); Exercise 10.2 (p.39)",
+  "answer": "Proof (Theorem 10.2)",
+  "solution": "Proof of Theorem 10.2: let PQ and PR be tangents from P, touching at Q and R. OQ ⊥ PQ and OR ⊥ PR (Theorem 10.1). In right triangles OQP and ORP, OQ = OR (radii) and OP is common, so ΔOQP ≅ ΔORP (RHS). Hence PQ = PR."
+ },
+ "2023-Q30": {
+  "chapter": "Ch 11: Areas Related to Circles",
+  "text": "In the given figure, 'O' is the centre of a circle and OAB is an equilateral triangle. P and Q are the mid-points of OA and OB respectively. If the area of ΔOAB is 36√3 cm², then find the area of the shaded region. [Figure: circle of radius OP; the shaded part is the circle outside the 60° sector POQ]",
+  "topic": "11.1 Areas of Sector and Segment",
+  "textbook_ref": "Sec 11.1 (p.42–46); Examples 1–2 (p.43–44); Exercise 11.1 (p.46)",
+  "answer": "30π ≈ 94.3 cm²",
+  "solution": "(√3/4)a² = 36√3 → a = 12, so the radius OP = 6. Shaded = (300/360) × π × 36 = 30π ≈ 94.3 cm²."
+ },
+ "2024-Q28": {
+  "chapter": "Ch 10: Circles",
+  "text": "Prove that \"The lengths of tangents drawn from an external point to a circle are equal\".",
+  "topic": "10.3 Number of Tangents from a Point",
+  "textbook_ref": "Theorem 10.2 (p.37); Examples 1–3 (p.38–39); Exercise 10.2 (p.39)",
+  "answer": "Proof (Theorem 10.2)",
+  "solution": "Proof of Theorem 10.2: let PQ and PR be tangents from P, touching at Q and R. OQ ⊥ PQ and OR ⊥ PR (Theorem 10.1). In right triangles OQP and ORP, OQ = OR (radii) and OP is common, so ΔOQP ≅ ΔORP (RHS). Hence PQ = PR."
+ },
+ "2024-Q29": {
+  "chapter": "Ch 11: Areas Related to Circles",
+  "text": "In the figure area of sector AOBPA of radius 'r' is 231 cm² and the length of the arc APB is 22 cm. Find the radius of the sector and angle θ.",
+  "topic": "11.1 Areas of Sector and Segment",
+  "textbook_ref": "Sec 11.1 (p.42–46); Examples 1–2 (p.43–44); Exercise 11.1 (p.46)",
+  "answer": "r = 21 cm, θ = 60°",
+  "solution": "Area = (1/2) × arc × r → 231 = 11r → r = 21. Arc = (θ/360)(2)(22/7)(21) = 22 → θ = 60°."
+ },
+ "2024-Q29-OR": {
+  "chapter": "Ch 11: Areas Related to Circles",
+  "text": "In the figure a rectangle ROQP is inscribed in the quadrant of a circle. If the length and breadth of the rectangle are 16 cm and 12 cm respectively, find the area of the shaded region.",
+  "topic": "11.1 Areas of Sector and Segment",
+  "textbook_ref": "Sec 11.1 (p.42–46); Examples 1–2 (p.43–44); Exercise 11.1 (p.46)",
+  "answer": "122 cm² (π = 3.14)",
+  "solution": "Radius = OP = √(16² + 12²) = 20. Shaded = quadrant − rectangle = (1/4)(3.14)(400) − 192 = 314 − 192 = 122 cm²."
+ },
+ "2025-Q08": {
+  "chapter": "Ch 11: Areas Related to Circles",
+  "text": "In the given figure 'O' is the centre of the circle and the length of the arc APB is 4π cm. If OB = 9 cm, then the measure of angle θ is (A) 60° (B) 80° (C) 85° (D) 70°",
+  "topic": "11.1 Areas of Sector and Segment",
+  "textbook_ref": "Sec 11.1 (p.42–46); Examples 1–2 (p.43–44); Exercise 11.1 (p.46)",
+  "answer": "(B) 80°",
+  "solution": "(θ/360) × 2π × 9 = 4π → θ = 80°."
+ },
+ "2025-Q22": {
+  "chapter": "Ch 10: Circles",
+  "text": "In the given figure, PA and PB are tangents to the circle with centre 'O'. If PA = 4 cm and ∠APO = 40°, then find the measure of ∠AOB and length of PB.",
+  "topic": "10.3 Number of Tangents from a Point",
+  "textbook_ref": "Theorem 10.2 (p.37); Examples 1–3 (p.38–39); Exercise 10.2 (p.39)",
+  "answer": "∠AOB = 100°, PB = 4 cm",
+  "solution": "PB = PA = 4 cm. ∠APB = 2 × 40° = 80°, so ∠AOB = 180° − 80° = 100°."
+ },
+ "2025-Q26": {
+  "chapter": "Ch 10: Circles",
+  "text": "Prove that \"The tangent at any point of a circle is perpendicular to the radius through the point of contact\".",
+  "topic": "10.2 Tangent to a Circle",
+  "textbook_ref": "Theorem 10.1 (p.34); Exercise 10.1 (p.35)",
+  "answer": "Proof (Theorem 10.1)",
+  "solution": "Proof of Theorem 10.1: let XY touch the circle at P. Take any other point Q on XY; Q lies outside the circle, so OQ > OP. Hence OP is the shortest distance from O to XY, so OP ⊥ XY."
+ },
+ "2025-Q28": {
+  "chapter": "Ch 11: Areas Related to Circles",
+  "text": "In the given figure 'O' is the centre of the circle of radius 21 cm. If ∠AOB = 60°, then find the area of the segment APB. [Take √3 = 1.73]",
+  "topic": "11.1 Areas of Sector and Segment",
+  "textbook_ref": "Sec 11.1 (p.42–46); Examples 1–2 (p.43–44); Exercise 11.1 (p.46)",
+  "answer": "≈ 40.27 cm²",
+  "solution": "Sector = (60/360)(22/7)(441) = 231. ΔAOB is equilateral: (1.73/4)(441) = 190.73. Segment = 231 − 190.73 = 40.27 cm²."
+ },
+ "2026-Q24": {
+  "chapter": "Ch 10: Circles",
+  "text": "AB is a tangent to the circle with centre 'O' and 'A' is the point of contact. If ∠OBA = 45°, then prove that ΔAOB is an isosceles triangle. If OB = 5√2 cm, then find the radius of the circle.",
+  "topic": "10.2 Tangent to a Circle",
+  "textbook_ref": "Theorem 10.1 (p.34); Exercise 10.1 (p.35)",
+  "answer": "Radius 5 cm",
+  "solution": "∠OAB = 90° and ∠OBA = 45°, so ∠AOB = 45° and OA = AB (isosceles). OA = OB cos 45° = 5√2 × 1/√2 = 5 cm."
+ },
+ "2026-Q26": {
+  "chapter": "Ch 10: Circles",
+  "text": "Prove that \"The tangent at any point of a circle is perpendicular to the radius through the point of contact\".",
+  "topic": "10.2 Tangent to a Circle",
+  "textbook_ref": "Theorem 10.1 (p.34); Exercise 10.1 (p.35)",
+  "answer": "Proof (Theorem 10.1)",
+  "solution": "Proof of Theorem 10.1: let XY touch the circle at P. Take any other point Q on XY; Q lies outside the circle, so OQ > OP. Hence OP is the shortest distance from O to XY, so OP ⊥ XY."
+ },
+ "2026-Q30": {
+  "chapter": "Ch 11: Areas Related to Circles",
+  "text": "A hand fan is made up of cloth fixed in between the metallic wires. It is in the shape of a sector of a circle of radius 21 cm and of an angle 120° as shown in the figure. Calculate the area of the cloth used and also find the total length of the metallic wire required to make such a fan.",
+  "topic": "11.1 Areas of Sector and Segment",
+  "textbook_ref": "Sec 11.1 (p.42–46); Examples 1–2 (p.43–44); Exercise 11.1 (p.46)",
+  "answer": "Cloth 462 cm²; wire 86 cm",
+  "solution": "Same as 2020 Q33-OR: area 462 cm², arc 44 cm, wire 44 + 42 = 86 cm."
+ },
+ "2026-Q30-OR": {
+  "chapter": "Ch 11: Areas Related to Circles",
+  "text": "In the given figure, 'O' is the centre of the circle of radius 21 cm. If ∠AOB = 60°, then find the area of the segment APB. [Take √3 = 1.73]",
+  "topic": "11.1 Areas of Sector and Segment",
+  "textbook_ref": "Sec 11.1 (p.42–46); Examples 1–2 (p.43–44); Exercise 11.1 (p.46)",
+  "answer": "≈ 40.27 cm²",
+  "solution": "Same as 2025 Q28: 231 − 190.73 = 40.27 cm²."
+ },
+ "2015-Q14": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "Write the formula to find the total surface area of a right circular cylinder.",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "2πr(r + h)",
+  "solution": ""
+ },
+ "2015-Q28": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "The radii of two circular ends of a frustum of a cone shaped dust bin are 15 cm and 8 cm. If its depth is 63 cm, find the volume of the dust bin.",
+  "topic": "Frustum of a cone (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "26994 cm³",
+  "solution": "(1/3)(22/7)(63)(225 + 64 + 120) = 66 × 409 = 26994 cm³."
+ },
+ "2016-Q14": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "Write the formula to find the total surface area of a cylinder.",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "2πr(r + h)",
+  "solution": ""
+ },
+ "2016-Q24": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "The radius of a cone is 7 cm and its slant height is 10 cm. Calculate the curved surface area of the cone.",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "220 cm²",
+  "solution": "πrl = (22/7)(7)(10) = 220 cm²."
+ },
+ "2016-Q24-OR": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "Calculate the volume of a right circular cylinder whose radius is 7 cm and height is 10 cm.",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "1540 cm³",
+  "solution": "πr²h = (22/7)(49)(10) = 1540 cm³."
+ },
+ "2016-Q29": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "A solid hemisphere of wax of radius 12 cm is melted and made into a cylinder of its base radius 6 cm. Calculate the height of the cylinder.",
+  "topic": "Conversion of solids, melting and recasting (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "32 cm",
+  "solution": "(2/3)π(12³) = π(6²)h → h = 1152/36 = 32 cm."
+ },
+ "2016-Q36": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "In the right angled triangle ABC, ∠ABC = 90°. AM and CN are the medians drawn from A and C respectively to BC and AB. Show that 4(AM² + CN²) = 5AC².",
+  "topic": "Pythagoras theorem (not in 2026-27 Ch 6)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "Proof",
+  "solution": ""
+ },
+ "2017-Q04": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "The volume of a right circular cylinder whose circular base area is 154 sq.cm and height 10 cm is (A) 15.40 c.c. (B) 15400 c.c. (C) 1.540 c.c. (D) 1540 c.c.",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "(D) 1540 c.c.",
+  "solution": "Base area × height = 154 × 10."
+ },
+ "2017-Q08": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Lateral surface area of the frustum of a cone is (A) π(r2 − r1)h (B) π(r1 + r2)h (C) π(r1 − r2)l (D) π(r1 + r2)l",
+  "topic": "Frustum of a cone (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "(D) π(r1 + r2)l",
+  "solution": ""
+ },
+ "2017-Q36": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "A toy is in the form of a cone mounted on a hemisphere as shown in the figure. If the radius of each of these solids is 7/2 cm and height of the cone is 5 cm, find the volume of the toy.",
+  "topic": "12.2/12.3 Surface area and volume of combinations of solids",
+  "textbook_ref": "Sec 12.3 (p.55); Exercise 12.1 Q3 (p.54) uses the same toy",
+  "answer": "154 cm³",
+  "solution": "V = (1/3)πr²h + (2/3)πr³ = πr²(5 + 7)/3 = (22/7)(12.25)(4) = 154 cm³."
+ },
+ "2017-Q36-OR": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "A solid is composed of a cylinder with a hemisphere at one end and a cone at other end as shown in the figure. If the radius of each of these solids is 7 cm and height of the cylinder is equal to slant height of the cone, find the total surface area of the solid if slant height is 4 cm.",
+  "topic": "12.2/12.3 Surface area and volume of combinations of solids",
+  "textbook_ref": "Sec 12.2–12.3 (p.50–58); Exercise 12.1 (p.54), Exercise 12.2 (p.57)",
+  "answer": "572 cm²",
+  "solution": "πrl + 2πrh + 2πr² = 88 + 176 + 308 = 572 cm². (As printed, a 4 cm slant height with a 7 cm radius is not a real cone; the arithmetic follows the paper.)"
+ },
+ "2018-Q08": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "The surface area of a sphere of radius 7 cm is (A) 88 cm² (B) 616 cm² (C) 661 cm² (D) 308 cm²",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "(B) 616 cm²",
+  "solution": "4πr² = 4(22/7)(49) = 616."
+ },
+ "2018-Q14": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "Write the formula used to find the total surface area of a right circular cylinder.",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "2πr(r + h)",
+  "solution": ""
+ },
+ "2018-Q36": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "A solid is in the form of a cone mounted on a right circular cylinder, both having same radii as shown in the figure. The radius of the base and height of the cone are 7 cm and 9 cm respectively. If the total height of the solid is 30 cm, find the volume of the solid.",
+  "topic": "12.2/12.3 Surface area and volume of combinations of solids",
+  "textbook_ref": "Sec 12.2–12.3 (p.50–58); Exercise 12.1 (p.54), Exercise 12.2 (p.57)",
+  "answer": "3696 cm³",
+  "solution": "Cylinder height = 21. V = π(49)(21) + (1/3)π(49)(9) = π(49)(24) = 3696 cm³."
+ },
+ "2018-Q36-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "The slant height of the frustum of a cone is 4 cm and the perimeter of its circular bases are 18 cm and 6 cm respectively. Find the curved surface area of the frustum.",
+  "topic": "Frustum of a cone (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "48 cm²",
+  "solution": "CSA = π(r1 + r2)l = (1/2)(18 + 6)(4) = 48 cm²."
+ },
+ "2019-Q14": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Write the formula to calculate the curved surface area of the frustum of a cone.",
+  "topic": "Frustum of a cone (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "π(r1 + r2)l",
+  "solution": ""
+ },
+ "2019-Q30": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "The radii of two circular ends of a frustum of a cone shaped dustbin are 15 cm and 8 cm. If its depth is 63 cm, find the volume of the dustbin.",
+  "topic": "Frustum of a cone (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "26994 cm³",
+  "solution": "Same as 2015 Q28."
+ },
+ "2019-Q39": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "The bottom of a right cylindrical shaped vessel made from metallic sheet is closed by a cone shaped vessel as shown in the figure. The radius of the circular base of the cylinder and radius of the circular base of the cone are each equal to 7 cm. If the height of the cylinder is 20 cm and height of cone is 3 cm, calculate the cost of milk to fill completely this vessel at the rate of Rs. 20 per litre.",
+  "topic": "12.2/12.3 Surface area and volume of combinations of solids",
+  "textbook_ref": "Sec 12.2–12.3 (p.50–58); Exercise 12.1 (p.54), Exercise 12.2 (p.57)",
+  "answer": "Rs. 58.52",
+  "solution": "Capacity = π(49)(20) − (1/3)π(49)(3) = π(49)(19) = 2926 cm³ = 2.926 L. Cost = 2.926 × 20 = Rs. 58.52."
+ },
+ "2019-Q39-OR": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "A hemispherical vessel of radius 14 cm is fully filled with sand. This sand is poured on a level ground. The heap of sand forms a cone shape of height 7 cm. Calculate the area of ground occupied by the circular base of the heap of the sand.",
+  "topic": "Conversion of solids, melting and recasting (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "2464 cm²",
+  "solution": "(2/3)π(14³) = (1/3)πR²(7) → R² = 784 → R = 28. Area = (22/7)(784) = 2464 cm²."
+ },
+ "2020-Q08": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "If the area of the circular base of a cylinder is 22 cm² and its height is 10 cm, then the volume of the cylinder is (A) 2200 cm² (B) 2200 cm³ (C) 220 cm³ (D) 220 cm²",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "(C) 220 cm³",
+  "solution": "22 × 10."
+ },
+ "2020-Q16": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "Write the formula to find the total surface area of the cone whose radius is 'r' units and slant height is 'l' units.",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "πr(r + l)",
+  "solution": ""
+ },
+ "2020-Q37": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "A container opened from the top is in the form of a frustum of a cone of height 16 cm with radii of its lower and upper ends are 8 cm and 20 cm respectively. Find the cost of the milk which can completely fill the container at the rate of Rs. 20 per litre. [Take π = 3.14]",
+  "topic": "Frustum of a cone (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "≈ Rs. 209",
+  "solution": "V = (1/3)(3.14)(16)(400 + 64 + 160) = 10449.92 cm³ ≈ 10.45 L; cost ≈ Rs. 209."
+ },
+ "2021-Q26": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "A cylinder made of wax is melted and recast completely into a sphere. Then the volume of the sphere is (A) two times the volume of the cylinder (B) half the volume of the cylinder (C) 3 times the volume of the cylinder (D) equal to the volume of the cylinder",
+  "topic": "Conversion of solids, melting and recasting (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "(D) equal to the volume of the cylinder",
+  "solution": ""
+ },
+ "2021-Q36": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "The surface area of a sphere is 616 sq.cm. Then the radius of the same sphere is (A) 49 cm (B) 14 cm (C) 21 cm (D) 7 cm",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "(D) 7 cm",
+  "solution": "4πr² = 616 → r² = 49."
+ },
+ "2021-Q37": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "The volume of a cone as shown in the figure is (A) πr²h (B) πr(r + l) (C) (1/3)πr²h (D) πrl",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "(C) (1/3)πr²h",
+  "solution": ""
+ },
+ "2021-Q38": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "The formula to find the total surface area of a right circular based cylindrical vessel of base radius r cm and height h cm opened at one end is (A) (πr² + 2πrh) cm² (B) 2πrh cm² (C) (1/3)πr²h cm³ (D) (πr² + h) cm²",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "(A) (πr² + 2πrh) cm²",
+  "solution": "One base plus the curved surface."
+ },
+ "2021-Q39": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "To find the curved surface area of a frustum of a cone as shown in the figure the formula used is (A) (1/3)πl(r1 + r2) (B) (1/3)πh(r1² + r2² + r1r2) (C) πl(r1 + r2) (D) πl(r1 − r2)",
+  "topic": "Frustum of a cone (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "(C) πl(r1 + r2)",
+  "solution": ""
+ },
+ "2021-Q40": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "The total surface area of solid hemisphere is 462 cm². If the curved surface area of it is 308 cm², then the area of the base of the hemisphere is (A) 308 cm² (B) 231 cm² (C) 154 cm² (D) 1078 cm²",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "(C) 154 cm²",
+  "solution": "462 − 308 = 154."
+ },
+ "2022-Q07": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "In the given figure, the volume of the frustum of a cone is (A) π(r1 + r2)l (B) π(r1 − r2)l (C) (1/3)πh(r1² − r2² − r1r2) (D) (1/3)πh(r1² + r2² + r1r2)",
+  "topic": "Frustum of a cone (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "(D)",
+  "solution": ""
+ },
+ "2022-Q08": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "Surface area of a sphere of radius 'r' unit is (A) πr² (B) 2πr² (C) 3πr² (D) 4πr² sq.units",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "(D) 4πr²",
+  "solution": ""
+ },
+ "2022-Q16": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "In the given figure, write the formula used to find the curved surface area of the cone.",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "πrl",
+  "solution": ""
+ },
+ "2022-Q33": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "The volume of a solid right circular cylinder is 2156 cm³. If the height of the cylinder is 14 cm, then find its curved surface area. [Take π = 22/7]",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "616 cm²",
+  "solution": "(22/7)r²(14) = 2156 → r² = 49 → r = 7. CSA = 2(22/7)(7)(14) = 616 cm²."
+ },
+ "2023-Q03": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "The total surface area of a right circular cylinder having radius 'r' and height 'h' is (A) πr(r + h) (B) 2πrh (C) 2πr(r − h) (D) 2πr(r + h)",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "(D) 2πr(r + h)",
+  "solution": ""
+ },
+ "2023-Q16": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "Write the formula to find the volume of the frustum of a cone given in the figure.",
+  "topic": "Frustum of a cone (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "(1/3)πh(r1² + r2² + r1r2)",
+  "solution": ""
+ },
+ "2023-Q38": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "A wooden solid toy is made by mounting a cone on the circular base of a hemisphere as shown in the figure. If the area of base of the cone is 38.5 cm² and the total height of the toy is 15.5 cm, then find the total surface area and volume of the toy.",
+  "topic": "12.2/12.3 Surface area and volume of combinations of solids",
+  "textbook_ref": "Exercise 12.1 Q3 (p.54): the same toy (radius 3.5 cm, total height 15.5 cm)",
+  "answer": "TSA 214.5 cm²; volume ≈ 243.83 cm³",
+  "solution": "πr² = 38.5 → r = 3.5. Cone height = 15.5 − 3.5 = 12, slant = 12.5. TSA = πrl + 2πr² = 137.5 + 77 = 214.5 cm². V = (1/3)(38.5)(12) + (2/3)(38.5)(3.5) = 154 + 89.83 = 243.83 cm³."
+ },
+ "2024-Q06": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "The volume of the frustum of a cone whose base radii are r1 and r2 and height 'h', is (A) (1/3)π(r1 + r2 + r1r2)h (B) (1/3)π(r1² + r2² − r1r2)h (C) (1/3)π(r1² + r2² + r1r2)h (D) (1/3)π(r1² − r2² − r1r2)h",
+  "topic": "Frustum of a cone (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "(C)",
+  "solution": ""
+ },
+ "2024-Q10": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "The radii of the base and the height of a cylinder and a cone are same. If the volume of the cylinder is 27 cubic units, then find the volume of the cone.",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "9 cubic units",
+  "solution": "Cone = (1/3) × cylinder."
+ },
+ "2024-Q38": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "An insect control device made of a cylinder, a frustum of a cone and a hemisphere attached to each other is as shown in the figure. Sticky liquid is completely filled in the hemispherical part. If the radii of hemisphere and cylinder are 21 cm and 14 cm respectively and total height of the device is 60 cm and height of the cylinder is 15 cm, then calculate the curved surface area of the device and also find the quantity of the sticky liquid in the hemisphere.",
+  "topic": "Frustum of a cone (not in 2026-27 Ch 12)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "CSA 6842 cm²; liquid 19404 cm³",
+  "solution": "Frustum height 24, slant √(24² + 7²) = 25. CSA = 2π(14)(15) + π(35)(25) + 2π(21²) = 1320 + 2750 + 2772 = 6842 cm². Liquid = (2/3)π(21³) = 19404 cm³."
+ },
+ "2025-Q05": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "The volume of a sphere of radius 'r' units is (A) (2/3)πr³ (B) (4/3)πr³ (C) (1/3)πr³ (D) (3/2)πr³ cubic units",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "(B) (4/3)πr³",
+  "solution": ""
+ },
+ "2025-Q10": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "Write the formula to find the total surface area of a cube of edge 'a' units.",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "6a² sq. units",
+  "solution": ""
+ },
+ "2025-Q36": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "A solid consisting of a right circular cone of height 120 cm and radius 60 cm standing on a hemisphere of radius 60 cm is placed upright in a right circular cylinder full of water such that it touches the bottom as shown in the figure. If the radius of the cylinder is 60 cm and height is 180 cm, then find the volume of water left in the cylinder in terms of π.",
+  "topic": "12.2/12.3 Surface area and volume of combinations of solids",
+  "textbook_ref": "Exercise 12.2 Q7 (p.58), the same question",
+  "answer": "360000π cm³",
+  "solution": "Cylinder = π(3600)(180) = 648000π. Cone = (1/3)π(3600)(120) = 144000π. Hemisphere = (2/3)π(216000) = 144000π. Water left = 648000π − 288000π = 360000π cm³."
+ },
+ "2025-Q36-OR": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "A solid is made of a cylinder with a hemispherical depression having the same radius ('r' cm) as that of cylinder at the top end as shown in the figure. The volume of the hemispherical depression is 18000π cm³. If the height of the cylinder is 145 cm, then find the total surface area of the solid.",
+  "topic": "12.2/12.3 Surface area and volume of combinations of solids",
+  "textbook_ref": "Sec 12.2–12.3 (p.50–58); Exercise 12.1 (p.54), Exercise 12.2 (p.57); Exercise 12.1 Q9 (p.54) is the same idea",
+  "answer": "11400π cm²",
+  "solution": "(2/3)πr³ = 18000π → r = 30. TSA = 2πrh + πr² + 2πr² = π(8700 + 900 + 1800) = 11400π cm²."
+ },
+ "2026-Q05": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "The volume of a sphere of radius 'r' units is (A) (2/3)πr² (B) (1/3)πr³ (C) (4/3)πr³ (D) (4/3)πr² cubic units",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "(C) (4/3)πr³",
+  "solution": ""
+ },
+ "2026-Q13": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "Write the formula to find the total surface area of a cube of edge of length 'a' units.",
+  "topic": "12.1 Introduction (formulas for single solids)",
+  "textbook_ref": "Sec 12.1 (p.49) recalls these Class 9 formulas",
+  "answer": "6a² sq. units",
+  "solution": "Same as 2025 Q10."
+ },
+ "2026-Q38": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "From a solid cuboidal metallic block of dimensions 15 cm × 10 cm × 8 cm, three cylindrical depressions each having diameter 4.2 cm and height 6 cm are drilled out as shown in the figure. Find the total surface area and volume of the remaining metallic block.",
+  "topic": "12.2/12.3 Surface area and volume of combinations of solids",
+  "textbook_ref": "Sec 12.2–12.3 (p.50–58); Exercise 12.1 (p.54), Exercise 12.2 (p.57); Exercise 12.2 Q4 (pen stand, p.57) is the same idea",
+  "answer": "TSA 937.6 cm²; volume 950.52 cm³",
+  "solution": "Cuboid TSA = 2(150 + 120 + 80) = 700. Each hole removes a top circle and adds a bottom circle (they cancel) plus a curved surface 2(22/7)(2.1)(6) = 79.2. TSA = 700 + 3(79.2) = 937.6 cm². Volume = 1200 − 3(22/7)(4.41)(6) = 1200 − 249.48 = 950.52 cm³."
+ },
+ "2026-Q38-OR": {
+  "chapter": "Ch 12: Surface Areas and Volumes",
+  "text": "In a cylinder of height 24 cm and radius 10 cm, water is filled up to the height of 14.4 cm. A solid is made by placing a cone of slant height 10 cm and curved surface area 60π cm² on the hemisphere having the same radius as that of the cone. If this solid is completely immersed in the cylinder as shown in the figure, then find the rise in the water level in the cylinder. Also find the amount of water still to be filled in the cylinder so that the water level rises up to the brim of the cylinder. (Take π = 3.14)",
+  "topic": "12.2/12.3 Surface area and volume of combinations of solids",
+  "textbook_ref": "Sec 12.2–12.3 (p.50–58); Exercise 12.1 (p.54), Exercise 12.2 (p.57)",
+  "answer": "Rise 2.4 cm; water still needed 2260.8 cm³",
+  "solution": "πrl = 60π → r = 6, cone height 8. Solid volume = (1/3)π(36)(8) + (2/3)π(216) = 96π + 144π = 240π. Rise = 240π ÷ 100π = 2.4 cm. New level 16.8 cm; remaining 7.2 cm needs π(100)(7.2) = 720π = 2260.8 cm³."
+ },
+ "2019-Q32": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Calculate the median of the following frequency distribution table: Class-interval 1–4, 4–7, 7–10, 10–13, 13–16, 16–19; Frequency 6, 30, 40, 16, 4, 4; Σf = 100",
+  "topic": "13.4 Median of Grouped Data",
+  "textbook_ref": "Sec 13.4 (p.76–86); Exercise 13.3 (p.86)",
+  "answer": "8.05",
+  "solution": "n/2 = 50; cumulative 6, 36, 76 → median class 7–10. Median = 7 + (50 − 36)/40 × 3 = 8.05."
+ },
+ "2019-Q32-OR": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Calculate the mode for the following frequency distribution table. Class-interval 10–25, 25–40, 40–55, 55–70, 70–85, 85–100; Frequency 2, 3, 7, 6, 6, 6; Σf = 30",
+  "topic": "13.3 Mode of Grouped Data",
+  "textbook_ref": "Sec 13.3 (p.71–74); Examples 4–5 (p.71–72); Exercise 13.2 (p.74)",
+  "answer": "52",
+  "solution": "Modal class 40–55: 40 + (7 − 3)/(14 − 3 − 6) × 15 = 40 + 12 = 52."
+ },
+ "2020-Q28": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Find the median of the following data: Class-interval 20–40, 40–60, 60–80, 80–100; Frequency 7, 15, 20, 8",
+  "topic": "13.4 Median of Grouped Data",
+  "textbook_ref": "Sec 13.4 (p.76–86); Exercise 13.3 (p.86)",
+  "answer": "63",
+  "solution": "n/2 = 25; cumulative 7, 22, 42 → median class 60–80. 60 + (25 − 22)/20 × 20 = 63."
+ },
+ "2020-Q28-OR": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Find the mode of the following data: Class-interval 1–3, 3–5, 5–7, 7–9, 9–11; Frequency 6, 9, 15, 9, 1",
+  "topic": "13.3 Mode of Grouped Data",
+  "textbook_ref": "Sec 13.3 (p.71–74); Examples 4–5 (p.71–72); Exercise 13.2 (p.74)",
+  "answer": "6",
+  "solution": "Modal class 5–7: 5 + (15 − 9)/(30 − 9 − 9) × 2 = 5 + 1 = 6."
+ },
+ "2021-Q23": {
+  "chapter": "Ch 13: Statistics",
+  "text": "The value among the observations of most repeated scores of the data is (A) the mean (B) the mode (C) the median (D) the range",
+  "topic": "13.3 Mode of Grouped Data",
+  "textbook_ref": "Sec 13.3 (p.71–74); Examples 4–5 (p.71–72); Exercise 13.2 (p.74)",
+  "answer": "(B) the mode",
+  "solution": ""
+ },
+ "2021-Q24": {
+  "chapter": "Ch 13: Statistics",
+  "text": "The Mean of the following scores is: Marks 1, 3, 5, 7 (A) 16 (B) 5 (C) 1.6 (D) 4",
+  "topic": "13.2 Mean of Grouped Data",
+  "textbook_ref": "Sec 13.2 (p.59–69); Example 1 (p.59); Exercise 13.1 (p.69)",
+  "answer": "(D) 4",
+  "solution": "(1 + 3 + 5 + 7)/4 = 4."
+ },
+ "2021-Q25": {
+  "chapter": "Ch 13: Statistics",
+  "text": "The relation among the Mean, Mode and Median is (A) 3 Median = 2 Mean + Mode (B) 3 Mean = 2 Median + Mode (C) Mean = 3 Median + Mode (D) Mode = 3 Mean + 2 Median",
+  "topic": "13.4 Empirical relation",
+  "textbook_ref": "Remark in Sec 13.4: 3 Median = Mode + 2 Mean",
+  "answer": "(A) 3 Median = 2 Mean + Mode",
+  "solution": ""
+ },
+ "2021-Q27": {
+  "chapter": "Ch 13: Statistics",
+  "text": "The formula to find the mid-point of the class interval is (A) (Upper limit − lower limit)/2 (B) (Upper limit × lower limit)/3 (C) (Upper limit + lower limit)/2 (D) (Upper limit + lower limit)/3",
+  "topic": "13.2 Mean of Grouped Data",
+  "textbook_ref": "Sec 13.2 (p.59–69); Example 1 (p.59); Exercise 13.1 (p.69)",
+  "answer": "(C) (Upper limit + lower limit)/2",
+  "solution": ""
+ },
+ "2022-Q14": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Find the median of the scores 6, 4, 2, 10 and 7.",
+  "topic": "13.4 Median of Grouped Data",
+  "textbook_ref": "Sec 13.4 (p.76) recalls the median of ungrouped data",
+  "answer": "6",
+  "solution": "Arrange: 2, 4, 6, 7, 10. The middle score is 6."
+ },
+ "2022-Q29": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Find the mean for the following grouped data by Direct method: Class-interval 10–20, 20–30, 30–40, 40–50, 50–60; Frequency 2, 3, 5, 7, 3",
+  "topic": "13.2 Mean of Grouped Data",
+  "textbook_ref": "Sec 13.2 (p.59–69); Example 1 (p.59); Exercise 13.1 (p.69)",
+  "answer": "38",
+  "solution": "Mid-points 15, 25, 35, 45, 55. Σfx = 30 + 75 + 175 + 315 + 165 = 760; n = 20; mean = 38."
+ },
+ "2022-Q29-OR": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Find the mode for the following grouped data: Class-interval 5–15, 15–25, 25–35, 35–45, 45–55; Frequency 3, 4, 8, 7, (last value on the next page)",
+  "topic": "13.3 Mode of Grouped Data",
+  "textbook_ref": "Sec 13.3 (p.71–74); Examples 4–5 (p.71–72); Exercise 13.2 (p.74)",
+  "answer": "33",
+  "solution": "Modal class 25–35: 25 + (8 − 4)/(16 − 4 − 7) × 10 = 33. (Same table as 2026 Q28-OR.)"
+ },
+ "2023-Q27": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Find the mean for the following data: Class-interval 1–5, 6–10, 11–15, 16–20, 21–25; Frequency 4, 3, 2, 1, 5",
+  "topic": "13.2 Mean of Grouped Data",
+  "textbook_ref": "Sec 13.2 (p.59–69); Example 1 (p.59); Exercise 13.1 (p.69)",
+  "answer": "13",
+  "solution": "Mid-points 3, 8, 13, 18, 23. Σfx = 12 + 24 + 26 + 18 + 115 = 195; n = 15; mean = 13."
+ },
+ "2023-Q27-OR": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Find the mode for the following data: Class-interval 1–3, 3–5, 5–7, 7–9, 9–11; Frequency 6, 9, 15, 9, 1",
+  "topic": "13.3 Mode of Grouped Data",
+  "textbook_ref": "Sec 13.3 (p.71–74); Examples 4–5 (p.71–72); Exercise 13.2 (p.74)",
+  "answer": "6",
+  "solution": "Same table as 2020 Q28-OR: 5 + 6/12 × 2 = 6."
+ },
+ "2024-Q26": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Find the mean for the following data: Class-interval 2–6, 7–11, 12–16, 17–21, 22–26; Frequency 2, 4, 5, 3, 1",
+  "topic": "13.2 Mean of Grouped Data",
+  "textbook_ref": "Sec 13.2 (p.59–69); Example 1 (p.59); Exercise 13.1 (p.69)",
+  "answer": "13",
+  "solution": "Mid-points 4, 9, 14, 19, 24. Σfx = 8 + 36 + 70 + 57 + 24 = 195; n = 15; mean = 13."
+ },
+ "2024-Q26-OR": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Find the mode for the following data: Class-interval 1–5, 5–9, 9–13, 13–17, 17–21; Frequency 1, 3, 7, 10, 9",
+  "topic": "13.3 Mode of Grouped Data",
+  "textbook_ref": "Sec 13.3 (p.71–74); Examples 4–5 (p.71–72); Exercise 13.2 (p.74)",
+  "answer": "16",
+  "solution": "Modal class 13–17: 13 + (10 − 7)/(20 − 7 − 9) × 4 = 13 + 3 = 16."
+ },
+ "2025-Q11": {
+  "chapter": "Ch 13: Statistics",
+  "text": "In the given frequency distribution table, write the modal class: Class-interval 1–3, 3–5, 5–7, 7–9; Frequency 4, 8, 2, 2",
+  "topic": "13.3 Mode of Grouped Data",
+  "textbook_ref": "Sec 13.3 (p.71–74); Examples 4–5 (p.71–72); Exercise 13.2 (p.74)",
+  "answer": "3–5",
+  "solution": "The highest frequency (8) is in 3–5."
+ },
+ "2025-Q30": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Find the mean for the following data: Class-interval 10–20, 20–30, 30–40, 40–50, 50–60; Frequency 2, 3, 6, 5, 4",
+  "topic": "13.2 Mean of Grouped Data",
+  "textbook_ref": "Sec 13.2 (p.59–69); Example 1 (p.59); Exercise 13.1 (p.69)",
+  "answer": "38",
+  "solution": "Σfx = 30 + 75 + 210 + 225 + 220 = 760; n = 20; mean = 38."
+ },
+ "2025-Q30-OR": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Find the median for the following data: Class-interval 15–20, 20–25, 25–30, 30–35, 35–40; Frequency 4, 5, 10, 5, 6",
+  "topic": "13.4 Median of Grouped Data",
+  "textbook_ref": "Sec 13.4 (p.76–86); Exercise 13.3 (p.86)",
+  "answer": "28",
+  "solution": "n/2 = 15; cumulative 4, 9, 19 → median class 25–30: 25 + (15 − 9)/10 × 5 = 28."
+ },
+ "2026-Q15": {
+  "chapter": "Ch 13: Statistics",
+  "text": "In the given cumulative frequency distribution table, write the median class. [Marks 0–10, 10–20, 20–30, 30–40; Number of students 3, 4, 7, 6; Cumulative frequency 3, 7, 14, 20; n = 20]",
+  "topic": "13.4 Median of Grouped Data",
+  "textbook_ref": "Sec 13.4 (p.76–86); Exercise 13.3 (p.86)",
+  "answer": "20–30",
+  "solution": "n/2 = 10 first falls in the cumulative frequency 14."
+ },
+ "2026-Q28": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Find the mean for the following data: [Class-interval 0–10, 10–20, 20–30, 30–40, 40–50; Frequency 4, 9, 15, 14, 8]",
+  "topic": "13.2 Mean of Grouped Data",
+  "textbook_ref": "Sec 13.2 (p.59–69); Example 1 (p.59); Exercise 13.1 (p.69)",
+  "answer": "27.6",
+  "solution": "Mid-points 5 … 45. Σfx = 20 + 135 + 375 + 490 + 360 = 1380; n = 50; mean = 27.6."
+ },
+ "2026-Q28-OR": {
+  "chapter": "Ch 13: Statistics",
+  "text": "Find the mode for the following data: [Class-interval 5–15, 15–25, 25–35, 35–45, 45–55; Frequency 3, 4, 8, 7, 3]",
+  "topic": "13.3 Mode of Grouped Data",
+  "textbook_ref": "Sec 13.3 (p.71–74); Examples 4–5 (p.71–72); Exercise 13.2 (p.74)",
+  "answer": "33",
+  "solution": "Modal class 25–35: 25 + (8 − 4)/(16 − 4 − 7) × 10 = 33."
+ },
+ "2015-Q04": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "\"The occurrence of one event excludes the occurrence of other event.\" In a random experiment of probability theory it is called (A) Complementary event (B) Impossible event (C) Mutually exclusive event (D) Certain event",
+  "topic": "Mutually exclusive events (term not in 2026-27 Ch 14)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "(C) Mutually exclusive event",
+  "solution": ""
+ },
+ "2015-Q19": {
+  "chapter": "Ch 14: Probability",
+  "text": "An unbiased cubical die whose faces are numbered 1 to 6 is rolled once. Find the probability of getting a square number on the top face.",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "1/3",
+  "solution": "Square numbers 1 and 4: 2/6 = 1/3."
+ },
+ "2016-Q03": {
+  "chapter": "Ch 14: Probability",
+  "text": "If the probability of winning a game is 0.3, then what is the probability of losing it? (A) 0.1 (B) 0.3 (C) 0.7 (D) 1.3",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "(C) 0.7",
+  "solution": "1 − 0.3."
+ },
+ "2016-Q17": {
+  "chapter": "Ch 14: Probability",
+  "text": "There are 500 wrist watches in a box. Out of these 50 wrist watches are found defective. One watch is drawn randomly from the box. Find the probability that wrist watch chosen is a defective watch.",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "1/10",
+  "solution": "50/500."
+ },
+ "2017-Q12": {
+  "chapter": "Ch 14: Probability",
+  "text": "A fair coin is tossed once. Find the probability that head occurs.",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "1/2",
+  "solution": ""
+ },
+ "2017-Q19": {
+  "chapter": "Ch 14: Probability",
+  "text": "If A is an event in a random experiment such that P(A) : P(Ā) = 5 : 11, then find P(A) and P(Ā).",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "P(A) = 5/16, P(Ā) = 11/16",
+  "solution": "P(A) + P(Ā) = 1, split in the ratio 5 : 11."
+ },
+ "2018-Q04": {
+  "chapter": "Not in 2026-27 textbook",
+  "text": "In a random experiment, if the occurrence of one event prevents the occurrence of other event, it is (A) a complementary event (B) a certain event (C) not mutually exclusive event (D) mutually exclusive event",
+  "topic": "Mutually exclusive events (term not in 2026-27 Ch 14)",
+  "textbook_ref": "Not in the 2026-27 book",
+  "answer": "(D) mutually exclusive event",
+  "solution": ""
+ },
+ "2018-Q20": {
+  "chapter": "Ch 14: Probability",
+  "text": "A dice numbered 1 to 6 on its faces is rolled once. Find the probability of getting either an even number or multiple of '3' on its top face.",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "2/3",
+  "solution": "Favourable {2, 3, 4, 6}: 4/6 = 2/3."
+ },
+ "2019-Q08": {
+  "chapter": "Ch 14: Probability",
+  "text": "If P(A) = 0.05 then P(Ā) is (A) 0.59 (B) 0.95 (C) 1 (D) 1.05",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "(B) 0.95",
+  "solution": "1 − 0.05."
+ },
+ "2019-Q29": {
+  "chapter": "Ch 14: Probability",
+  "text": "A cubical die numbered from 1 to 6 is rolled twice. Find the probability of getting the sum of numbers on its faces is 10.",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102); Example 13 (two dice) in Ch 14",
+  "answer": "1/12",
+  "solution": "(4, 6), (5, 5), (6, 4): 3/36 = 1/12."
+ },
+ "2020-Q30": {
+  "chapter": "Ch 14: Probability",
+  "text": "A bag contains 3 red balls, 5 white balls and 8 blue balls. One ball is taken out of the bag at random. Find the probability that the ball taken out is (a) a red ball, (b) not a white ball.",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "(a) 3/16 (b) 11/16",
+  "solution": "Total 16. Not white = 1 − 5/16."
+ },
+ "2023-Q02": {
+  "chapter": "Ch 14: Probability",
+  "text": "For an event 'E', if P(E) = 0.75, then P(Ē) is (A) 2.5 (B) 0.25 (C) 0.025 (D) 1.25",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "(B) 0.25",
+  "solution": "1 − 0.75."
+ },
+ "2023-Q22": {
+  "chapter": "Ch 14: Probability",
+  "text": "A box contains cards which are numbered from 9 to 19. If one card is drawn at random from the box, find the probability that it bears a prime number.",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "4/11",
+  "solution": "11 cards; primes 11, 13, 17, 19."
+ },
+ "2024-Q04": {
+  "chapter": "Ch 14: Probability",
+  "text": "The probability of a sure event is (A) 1 (B) 0 (C) −1 (D) 1.5",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "(A) 1",
+  "solution": ""
+ },
+ "2024-Q23": {
+  "chapter": "Ch 14: Probability",
+  "text": "A basket contains 36 mangoes. 1/4th of them are rotten and others are good. If one mango is drawn at random from the basket, then find the probability of getting a good mango.",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "3/4",
+  "solution": "Rotten 9, good 27: 27/36 = 3/4."
+ },
+ "2025-Q12": {
+  "chapter": "Ch 14: Probability",
+  "text": "Write the probability of an impossible event.",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "0",
+  "solution": ""
+ },
+ "2025-Q31": {
+  "chapter": "Ch 14: Probability",
+  "text": "A box contains 20 cards numbered from 1 to 20. One card is drawn randomly from the box. Find the probability of getting a card bearing — i) a perfect square number ii) a number which is divisible by both 2 and 3.",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "(i) 1/5 (ii) 3/20",
+  "solution": "Squares 1, 4, 9, 16: 4/20. Multiples of 6: 6, 12, 18: 3/20."
+ },
+ "2026-Q01": {
+  "chapter": "Ch 14: Probability",
+  "text": "The probability of an impossible event is (A) 1 (B) 0 (C) 1.5 (D) −1",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "(B) 0",
+  "solution": "Same idea as 2025 Q12."
+ },
+ "2026-Q33": {
+  "chapter": "Ch 14: Probability",
+  "text": "Two fair dice whose faces are numbered from 1 to 6 are rolled once. Find the probability a) that the sum of the numbers on the top faces is 6 b) of getting a square number on one of the faces only.",
+  "topic": "14.1 Probability – a theoretical approach",
+  "textbook_ref": "Chapter 14 (p.90–105); Exercise 14.1 (p.102)",
+  "answer": "(a) 5/36 (b) 4/9",
+  "solution": "(a) (1,5), (2,4), (3,3), (4,2), (5,1): 5/36. (b) Square numbers 1, 4. Exactly one face square: 2 × 2 × 4 = 16 outcomes, 16/36 = 4/9."
+ }
+}

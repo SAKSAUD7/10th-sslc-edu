@@ -1,0 +1,2215 @@
+{
+ "chapters": [
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "title": "Real Numbers",
+   "printed_start_page": 1,
+   "printed_end_page": 9,
+   "pdf_start_page": 13,
+   "n_sections": 4,
+   "n_examples": 7,
+   "n_exercises": 2,
+   "n_exercise_questions": 10,
+   "verification": "Verified against Contents page of the PDF"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 2,
+   "title": "Polynomials",
+   "printed_start_page": 10,
+   "printed_end_page": 23,
+   "pdf_start_page": 22,
+   "n_sections": 4,
+   "n_examples": 5,
+   "n_exercises": 2,
+   "n_exercise_questions": 3,
+   "verification": "Verified against Contents page of the PDF"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "title": "Pair of Linear Equations in Two Variables",
+   "printed_start_page": 24,
+   "printed_end_page": 37,
+   "pdf_start_page": 36,
+   "n_sections": 4,
+   "n_examples": 10,
+   "n_exercises": 3,
+   "n_exercise_questions": 12,
+   "verification": "Verified against Contents page of the PDF"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "title": "Quadratic Equations",
+   "printed_start_page": 38,
+   "printed_end_page": 47,
+   "pdf_start_page": 50,
+   "n_sections": 5,
+   "n_examples": 9,
+   "n_exercises": 3,
+   "n_exercise_questions": 13,
+   "verification": "Verified against Contents page of the PDF"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "title": "Arithmetic Progressions",
+   "printed_start_page": 48,
+   "printed_end_page": 71,
+   "pdf_start_page": 60,
+   "n_sections": 5,
+   "n_examples": 16,
+   "n_exercises": 4,
+   "n_exercise_questions": 49,
+   "verification": "Verified against Contents page of the PDF"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "title": "Triangles",
+   "printed_start_page": 72,
+   "printed_end_page": 97,
+   "pdf_start_page": 84,
+   "n_sections": 5,
+   "n_examples": 8,
+   "n_exercises": 3,
+   "n_exercise_questions": 29,
+   "verification": "Verified against Contents page of the PDF"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "title": "Coordinate Geometry",
+   "printed_start_page": 98,
+   "printed_end_page": "",
+   "pdf_start_page": 110,
+   "n_sections": 4,
+   "n_examples": 10,
+   "n_exercises": 2,
+   "n_exercise_questions": 20,
+   "verification": "Verified against Contents page of the PDF"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "title": "Introduction to Trigonometry",
+   "printed_start_page": 1,
+   "printed_end_page": 20,
+   "pdf_start_page": 5,
+   "n_sections": 5,
+   "n_examples": 12,
+   "n_exercises": 3,
+   "n_exercise_questions": 19,
+   "verification": "Verified against Contents page of the PDF"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 9,
+   "title": "Some Applications of Trigonometry",
+   "printed_start_page": 21,
+   "printed_end_page": 31,
+   "pdf_start_page": 25,
+   "n_sections": 2,
+   "n_examples": 7,
+   "n_exercises": 1,
+   "n_exercise_questions": 15,
+   "verification": "Verified against Contents page of the PDF"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 10,
+   "title": "Circles",
+   "printed_start_page": 32,
+   "printed_end_page": 41,
+   "pdf_start_page": 36,
+   "n_sections": 4,
+   "n_examples": 3,
+   "n_exercises": 2,
+   "n_exercise_questions": 17,
+   "verification": "Verified against Contents page of the PDF"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 11,
+   "title": "Areas Related to Circles",
+   "printed_start_page": 42,
+   "printed_end_page": 48,
+   "pdf_start_page": 46,
+   "n_sections": 2,
+   "n_examples": 2,
+   "n_exercises": 1,
+   "n_exercise_questions": 14,
+   "verification": "Verified against Contents page of the PDF"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "title": "Surface Areas and Volumes",
+   "printed_start_page": 49,
+   "printed_end_page": 58,
+   "pdf_start_page": 53,
+   "n_sections": 4,
+   "n_examples": 7,
+   "n_exercises": 2,
+   "n_exercise_questions": 9,
+   "verification": "Verified against Contents page of the PDF"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "title": "Statistics",
+   "printed_start_page": 59,
+   "printed_end_page": 89,
+   "pdf_start_page": 63,
+   "n_sections": 5,
+   "n_examples": 8,
+   "n_exercises": 3,
+   "n_exercise_questions": 22,
+   "verification": "Verified against Contents page of the PDF"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "title": "Probability",
+   "printed_start_page": 90,
+   "printed_end_page": "",
+   "pdf_start_page": 94,
+   "n_sections": 1,
+   "n_examples": 14,
+   "n_exercises": 1,
+   "n_exercise_questions": 19,
+   "verification": "Verified against Contents page of the PDF"
+  }
+ ],
+ "sections": [
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "section_no": "1.1",
+   "section_title": "Introduction",
+   "printed_page": 1,
+   "pdf_page": 13,
+   "source": "Contents page",
+   "chapter": "Real Numbers"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "section_no": "1.2",
+   "section_title": "The Fundamental Theorem of Arithmetic",
+   "printed_page": 2,
+   "pdf_page": 14,
+   "source": "Contents page",
+   "chapter": "Real Numbers"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "section_no": "1.3",
+   "section_title": "Revisiting Irrational Numbers",
+   "printed_page": 6,
+   "pdf_page": 18,
+   "source": "Contents page",
+   "chapter": "Real Numbers"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "section_no": "1.4",
+   "section_title": "Summary",
+   "printed_page": 9,
+   "pdf_page": 21,
+   "source": "Contents page",
+   "chapter": "Real Numbers"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 2,
+   "section_no": "2.1",
+   "section_title": "Introduction",
+   "printed_page": 10,
+   "pdf_page": 22,
+   "source": "Contents page",
+   "chapter": "Polynomials"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 2,
+   "section_no": "2.2",
+   "section_title": "Geometrical Meaning of the Zeroes of a Polynomial",
+   "printed_page": 11,
+   "pdf_page": 23,
+   "source": "Contents page",
+   "chapter": "Polynomials"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 2,
+   "section_no": "2.3",
+   "section_title": "Relationship between Zeroes and Coefficients of a Polynomial",
+   "printed_page": 18,
+   "pdf_page": 30,
+   "source": "Contents page",
+   "chapter": "Polynomials"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 2,
+   "section_no": "2.4",
+   "section_title": "Summary",
+   "printed_page": 23,
+   "pdf_page": 35,
+   "source": "Contents page",
+   "chapter": "Polynomials"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "section_no": "3.1",
+   "section_title": "Introduction",
+   "printed_page": 24,
+   "pdf_page": 36,
+   "source": "Contents page",
+   "chapter": "Pair of Linear Equations in Two Variables"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "section_no": "3.2",
+   "section_title": "Graphical Method of Solution of a Pair of Linear Equations",
+   "printed_page": 25,
+   "pdf_page": 37,
+   "source": "Contents page",
+   "chapter": "Pair of Linear Equations in Two Variables"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "section_no": "3.3",
+   "section_title": "Algebraic Methods of Solving a Pair of Linear Equations",
+   "printed_page": 30,
+   "pdf_page": 42,
+   "source": "Contents page",
+   "chapter": "Pair of Linear Equations in Two Variables"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "section_no": "3.4",
+   "section_title": "Summary",
+   "printed_page": 37,
+   "pdf_page": 49,
+   "source": "Contents page",
+   "chapter": "Pair of Linear Equations in Two Variables"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "section_no": "4.1",
+   "section_title": "Introduction",
+   "printed_page": 38,
+   "pdf_page": 50,
+   "source": "Contents page",
+   "chapter": "Quadratic Equations"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "section_no": "4.2",
+   "section_title": "Quadratic Equations",
+   "printed_page": 39,
+   "pdf_page": 51,
+   "source": "Contents page",
+   "chapter": "Quadratic Equations"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "section_no": "4.3",
+   "section_title": "Solution of a Quadratic Equation by Factorisation",
+   "printed_page": 42,
+   "pdf_page": 54,
+   "source": "Contents page",
+   "chapter": "Quadratic Equations"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "section_no": "4.4",
+   "section_title": "Nature of Roots",
+   "printed_page": 44,
+   "pdf_page": 56,
+   "source": "Contents page",
+   "chapter": "Quadratic Equations"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "section_no": "4.5",
+   "section_title": "Summary",
+   "printed_page": 47,
+   "pdf_page": 59,
+   "source": "Contents page",
+   "chapter": "Quadratic Equations"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "section_no": "5.1",
+   "section_title": "Introduction",
+   "printed_page": 48,
+   "pdf_page": 60,
+   "source": "Contents page",
+   "chapter": "Arithmetic Progressions"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "section_no": "5.2",
+   "section_title": "Arithmetic Progressions",
+   "printed_page": 50,
+   "pdf_page": 62,
+   "source": "Contents page",
+   "chapter": "Arithmetic Progressions"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "section_no": "5.3",
+   "section_title": "nth Term of an AP",
+   "printed_page": 55,
+   "pdf_page": 67,
+   "source": "Contents page",
+   "chapter": "Arithmetic Progressions"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "section_no": "5.4",
+   "section_title": "Sum of First n Terms of an AP",
+   "printed_page": 62,
+   "pdf_page": 74,
+   "source": "Contents page",
+   "chapter": "Arithmetic Progressions"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "section_no": "5.5",
+   "section_title": "Summary",
+   "printed_page": 71,
+   "pdf_page": 83,
+   "source": "Contents page",
+   "chapter": "Arithmetic Progressions"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "section_no": "6.1",
+   "section_title": "Introduction",
+   "printed_page": 72,
+   "pdf_page": 84,
+   "source": "Contents page",
+   "chapter": "Triangles"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "section_no": "6.2",
+   "section_title": "Similar Figures",
+   "printed_page": 73,
+   "pdf_page": 85,
+   "source": "Contents page",
+   "chapter": "Triangles"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "section_no": "6.3",
+   "section_title": "Similarity of Triangles",
+   "printed_page": 78,
+   "pdf_page": 90,
+   "source": "Contents page",
+   "chapter": "Triangles"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "section_no": "6.4",
+   "section_title": "Criteria for Similarity of Triangles",
+   "printed_page": 84,
+   "pdf_page": 96,
+   "source": "Contents page",
+   "chapter": "Triangles"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "section_no": "6.5",
+   "section_title": "Summary",
+   "printed_page": 96,
+   "pdf_page": 108,
+   "source": "Contents page",
+   "chapter": "Triangles"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "section_no": "7.1",
+   "section_title": "Introduction",
+   "printed_page": 98,
+   "pdf_page": 110,
+   "source": "Contents page",
+   "chapter": "Coordinate Geometry"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "section_no": "7.2",
+   "section_title": "Distance Formula",
+   "printed_page": 99,
+   "pdf_page": 111,
+   "source": "Contents page",
+   "chapter": "Coordinate Geometry"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "section_no": "7.3",
+   "section_title": "Section Formula",
+   "printed_page": 105,
+   "pdf_page": 117,
+   "source": "Contents page",
+   "chapter": "Coordinate Geometry"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "section_no": "7.4",
+   "section_title": "Summary",
+   "printed_page": 111,
+   "pdf_page": 123,
+   "source": "Contents page",
+   "chapter": "Coordinate Geometry"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "section_no": "8.1",
+   "section_title": "Introduction",
+   "printed_page": 1,
+   "pdf_page": 5,
+   "source": "Contents page",
+   "chapter": "Introduction to Trigonometry"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "section_no": "8.2",
+   "section_title": "Trigonometric Ratios",
+   "printed_page": 2,
+   "pdf_page": 6,
+   "source": "Contents page",
+   "chapter": "Introduction to Trigonometry"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "section_no": "8.3",
+   "section_title": "Trigonometric Ratios of Some Specific Angles",
+   "printed_page": 9,
+   "pdf_page": 13,
+   "source": "Contents page",
+   "chapter": "Introduction to Trigonometry"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "section_no": "8.4",
+   "section_title": "Trigonometric Identities",
+   "printed_page": 16,
+   "pdf_page": 20,
+   "source": "Contents page",
+   "chapter": "Introduction to Trigonometry"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "section_no": "8.5",
+   "section_title": "Summary",
+   "printed_page": 20,
+   "pdf_page": 24,
+   "source": "Contents page",
+   "chapter": "Introduction to Trigonometry"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 9,
+   "section_no": "9.1",
+   "section_title": "Heights and Distances",
+   "printed_page": 21,
+   "pdf_page": 25,
+   "source": "Contents page",
+   "chapter": "Some Applications of Trigonometry"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 9,
+   "section_no": "9.2",
+   "section_title": "Summary I",
+   "printed_page": 31,
+   "pdf_page": 35,
+   "source": "Contents page",
+   "chapter": "Some Applications of Trigonometry"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 10,
+   "section_no": "10.1",
+   "section_title": "Introduction",
+   "printed_page": 32,
+   "pdf_page": 36,
+   "source": "Contents page",
+   "chapter": "Circles"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 10,
+   "section_no": "10.2",
+   "section_title": "Tangent to a Circle",
+   "printed_page": 33,
+   "pdf_page": 37,
+   "source": "Contents page",
+   "chapter": "Circles"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 10,
+   "section_no": "10.3",
+   "section_title": "Number of Tangents from a Point on a Circle",
+   "printed_page": 35,
+   "pdf_page": 39,
+   "source": "Contents page",
+   "chapter": "Circles"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 10,
+   "section_no": "10.4",
+   "section_title": "Summary",
+   "printed_page": 41,
+   "pdf_page": 45,
+   "source": "Contents page",
+   "chapter": "Circles"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 11,
+   "section_no": "11.1",
+   "section_title": "Areas of Sector and Segment of a Circle",
+   "printed_page": 42,
+   "pdf_page": 46,
+   "source": "Contents page",
+   "chapter": "Areas Related to Circles"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 11,
+   "section_no": "11.2",
+   "section_title": "Summary",
+   "printed_page": 48,
+   "pdf_page": 52,
+   "source": "Contents page",
+   "chapter": "Areas Related to Circles"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "section_no": "12.1",
+   "section_title": "Introduction",
+   "printed_page": 49,
+   "pdf_page": 53,
+   "source": "Contents page",
+   "chapter": "Surface Areas and Volumes"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "section_no": "12.2",
+   "section_title": "Surface Area of a Combination of Solids",
+   "printed_page": 50,
+   "pdf_page": 54,
+   "source": "Contents page",
+   "chapter": "Surface Areas and Volumes"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "section_no": "12.3",
+   "section_title": "Volume of a Combination of Solids",
+   "printed_page": 55,
+   "pdf_page": 59,
+   "source": "Contents page",
+   "chapter": "Surface Areas and Volumes"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "section_no": "12.4",
+   "section_title": "Summary",
+   "printed_page": 58,
+   "pdf_page": 62,
+   "source": "Contents page",
+   "chapter": "Surface Areas and Volumes"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "section_no": "13.1",
+   "section_title": "Introduction",
+   "printed_page": 59,
+   "pdf_page": 63,
+   "source": "Contents page",
+   "chapter": "Statistics"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "section_no": "13.2",
+   "section_title": "Mean of Grouped Data",
+   "printed_page": 59,
+   "pdf_page": 63,
+   "source": "Contents page",
+   "chapter": "Statistics"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "section_no": "13.3",
+   "section_title": "Mode of Grouped Data",
+   "printed_page": 71,
+   "pdf_page": 75,
+   "source": "Contents page",
+   "chapter": "Statistics"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "section_no": "13.4",
+   "section_title": "Median of Grouped Data",
+   "printed_page": 76,
+   "pdf_page": 80,
+   "source": "Contents page",
+   "chapter": "Statistics"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "section_no": "13.5",
+   "section_title": "Summary",
+   "printed_page": 88,
+   "pdf_page": 92,
+   "source": "Contents page",
+   "chapter": "Statistics"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "section_no": "14.2",
+   "section_title": "Summary",
+   "printed_page": 105,
+   "pdf_page": 109,
+   "source": "Contents page",
+   "chapter": "Probability"
+  }
+ ],
+ "examples": [
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "chapter": "Real Numbers",
+   "example_no": 1,
+   "first_line": "Consider the numbers 4n, where n is a natural number. Check whether",
+   "printed_page": 4,
+   "pdf_page": 16
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "chapter": "Real Numbers",
+   "example_no": 2,
+   "first_line": "Find the LCM and HCF of 6 and 20 by the prime factorisation method.",
+   "printed_page": 4,
+   "pdf_page": 16
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "chapter": "Real Numbers",
+   "example_no": 3,
+   "first_line": "Find the HCF of 96 and 404 by the prime factorisation method. Hence,",
+   "printed_page": 4,
+   "pdf_page": 16
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "chapter": "Real Numbers",
+   "example_no": 4,
+   "first_line": "Find the HCF and LCM of 6, 72 and 120, using the prime factorisation",
+   "printed_page": 5,
+   "pdf_page": 17
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "chapter": "Real Numbers",
+   "example_no": 5,
+   "first_line": "Prove that 3 is irrational.",
+   "printed_page": 7,
+   "pdf_page": 19
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "chapter": "Real Numbers",
+   "example_no": 6,
+   "first_line": "Show that 5 – 3 is irrational.",
+   "printed_page": 8,
+   "pdf_page": 20
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "chapter": "Real Numbers",
+   "example_no": 7,
+   "first_line": "Show that 3 2 is irrational.",
+   "printed_page": 8,
+   "pdf_page": 20
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 2,
+   "chapter": "Polynomials",
+   "example_no": 1,
+   "first_line": "Look at the graphs in Fig. 2.9 given below. Each is the graph of y = p(x),",
+   "printed_page": 17,
+   "pdf_page": 29
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 2,
+   "chapter": "Polynomials",
+   "example_no": 2,
+   "first_line": "Find the zeroes of the quadratic polynomial x2 + 7x + 10, and verify the",
+   "printed_page": 20,
+   "pdf_page": 32
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 2,
+   "chapter": "Polynomials",
+   "example_no": 3,
+   "first_line": "Find the zeroes of the polynomial x2 – 3 and verify the relationship",
+   "printed_page": 20,
+   "pdf_page": 32
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 2,
+   "chapter": "Polynomials",
+   "example_no": 4,
+   "first_line": "Find a quadratic polynomial, the sum and product of whose zeroes are",
+   "printed_page": 21,
+   "pdf_page": 33
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 2,
+   "chapter": "Polynomials",
+   "example_no": 5,
+   "first_line": "* : Verify that 3, –1,  are the zeroes of the cubic polynomial",
+   "printed_page": 22,
+   "pdf_page": 34
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "chapter": "Pair of Linear Equations in Two Variables",
+   "example_no": 1,
+   "first_line": "Check graphically whether the pair of equations",
+   "printed_page": 26,
+   "pdf_page": 38
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "chapter": "Pair of Linear Equations in Two Variables",
+   "example_no": 2,
+   "first_line": "Graphically, find whether the following pair of equations has no solution,",
+   "printed_page": 27,
+   "pdf_page": 39
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "chapter": "Pair of Linear Equations in Two Variables",
+   "example_no": 3,
+   "first_line": "Champa went to a ‘Sale’ to purchase some pants and skirts. When her",
+   "printed_page": 27,
+   "pdf_page": 39
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "chapter": "Pair of Linear Equations in Two Variables",
+   "example_no": 4,
+   "first_line": "Solve the following pair of equations by substitution method:",
+   "printed_page": 30,
+   "pdf_page": 42
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "chapter": "Pair of Linear Equations in Two Variables",
+   "example_no": 5,
+   "first_line": "Solve the following question—Aftab tells his daughter, “Seven years",
+   "printed_page": 31,
+   "pdf_page": 43
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "chapter": "Pair of Linear Equations in Two Variables",
+   "example_no": 6,
+   "first_line": "In a shop the cost of 2 pencils and 3 erasers is `9 and the cost of 4",
+   "printed_page": 32,
+   "pdf_page": 44
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "chapter": "Pair of Linear Equations in Two Variables",
+   "example_no": 7,
+   "first_line": "Two rails are represented by the equations",
+   "printed_page": 32,
+   "pdf_page": 44
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "chapter": "Pair of Linear Equations in Two Variables",
+   "example_no": 8,
+   "first_line": "The ratio of incomes of two persons is 9 : 7 and the ratio of their",
+   "printed_page": 34,
+   "pdf_page": 46
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "chapter": "Pair of Linear Equations in Two Variables",
+   "example_no": 9,
+   "first_line": "Use elimination method to find all possible solutions of the following pair",
+   "printed_page": 35,
+   "pdf_page": 47
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "chapter": "Pair of Linear Equations in Two Variables",
+   "example_no": 10,
+   "first_line": "The sum of a two-digit number and the number obtained by reversing",
+   "printed_page": 35,
+   "pdf_page": 47
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "chapter": "Quadratic Equations",
+   "example_no": 1,
+   "first_line": "Represent the following situations mathematically:",
+   "printed_page": 39,
+   "pdf_page": 51
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "chapter": "Quadratic Equations",
+   "example_no": 2,
+   "first_line": "Check whether the following are quadratic equations:",
+   "printed_page": 40,
+   "pdf_page": 52
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "chapter": "Quadratic Equations",
+   "example_no": 3,
+   "first_line": "Find the roots of the equation 2x2 – 5x + 3 = 0, by factorisation.",
+   "printed_page": 42,
+   "pdf_page": 54
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "chapter": "Quadratic Equations",
+   "example_no": 4,
+   "first_line": "Find the roots of the quadratic equation 6x2 – x – 2 = 0.",
+   "printed_page": 43,
+   "pdf_page": 55
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "chapter": "Quadratic Equations",
+   "example_no": 5,
+   "first_line": "Find the roots of the quadratic equation 3 x2  2 6 x  2  0 .",
+   "printed_page": 43,
+   "pdf_page": 55
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "chapter": "Quadratic Equations",
+   "example_no": 6,
+   "first_line": "Find the dimensions of the prayer hall discussed in Section 4.1.",
+   "printed_page": 44,
+   "pdf_page": 56
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "chapter": "Quadratic Equations",
+   "example_no": 7,
+   "first_line": "Find the discriminant of the quadratic equation 2x2 – 4x + 3 = 0, and",
+   "printed_page": 45,
+   "pdf_page": 57
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "chapter": "Quadratic Equations",
+   "example_no": 8,
+   "first_line": "A pole has to be erected at a point on the boundary of a circular park of",
+   "printed_page": 45,
+   "pdf_page": 57
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "chapter": "Quadratic Equations",
+   "example_no": 9,
+   "first_line": "Find the discriminant of the equation 3x2 – 2x + = 0 and hence find the",
+   "printed_page": 46,
+   "pdf_page": 58
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 1,
+   "first_line": "For the AP : , ,– ,– , . . ., write the first term a and the",
+   "printed_page": 53,
+   "pdf_page": 65
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 2,
+   "first_line": "Which of the following list of numbers form an AP? If they form an AP,",
+   "printed_page": 53,
+   "pdf_page": 65
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 3,
+   "first_line": "Find the 10th term of the AP : 2, 7, 12, . . .",
+   "printed_page": 57,
+   "pdf_page": 69
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 4,
+   "first_line": "Which term of the AP : 21, 18, 15, . . . is – 81? Also, is any term 0? Give",
+   "printed_page": 57,
+   "pdf_page": 69
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 5,
+   "first_line": "Determine the AP whose 3rd term is 5 and the 7th term is 9.",
+   "printed_page": 57,
+   "pdf_page": 69
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 6,
+   "first_line": "Check whether 301 is a term of the list of numbers 5, 11, 17, 23, . . .",
+   "printed_page": 58,
+   "pdf_page": 70
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 7,
+   "first_line": "How many two-digit numbers are divisible by 3?",
+   "printed_page": 58,
+   "pdf_page": 70
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 8,
+   "first_line": "Find the 11th term from the last term (towards the first term) of the",
+   "printed_page": 58,
+   "pdf_page": 70
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 9,
+   "first_line": "A sum of ` 1000 is invested at 8% simple interest per year. Calculate the",
+   "printed_page": 59,
+   "pdf_page": 71
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 10,
+   "first_line": "In a flower bed, there are 23 rose plants in the first row, 21 in the",
+   "printed_page": 60,
+   "pdf_page": 72
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 11,
+   "first_line": "Find the sum of the first 22 terms of the AP : 8, 3, –2, . . .",
+   "printed_page": 64,
+   "pdf_page": 76
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 12,
+   "first_line": "If the sum of the first 14 terms of an AP is 1050 and its first term is 10,",
+   "printed_page": 64,
+   "pdf_page": 76
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 13,
+   "first_line": "How many terms of the AP : 24, 21, 18, . . . must be taken so that their",
+   "printed_page": 65,
+   "pdf_page": 77
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 14,
+   "first_line": "Find the sum of :",
+   "printed_page": 65,
+   "pdf_page": 77
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 15,
+   "first_line": "Find the sum of first 24 terms of the list of numbers whose nth term is",
+   "printed_page": 66,
+   "pdf_page": 78
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "example_no": 16,
+   "first_line": "A manufacturer of TV sets produced 600 sets in the third year and 700",
+   "printed_page": 66,
+   "pdf_page": 78
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "example_no": 1,
+   "first_line": "If a line intersects sides AB and AC of a  ABC at D and E respectively",
+   "printed_page": 81,
+   "pdf_page": 93
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "example_no": 2,
+   "first_line": "ABCD is a trapezium with AB || DC. E",
+   "printed_page": 82,
+   "pdf_page": 94
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "example_no": 3,
+   "first_line": "In Fig. 6.16, = and  PST =",
+   "printed_page": 82,
+   "pdf_page": 94
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "example_no": 4,
+   "first_line": "In Fig. 6.29, if PQ || RS, prove that  POQ ~  SOR.",
+   "printed_page": 90,
+   "pdf_page": 102
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "example_no": 5,
+   "first_line": "Observe Fig. 6.30 and then find  P.",
+   "printed_page": 90,
+   "pdf_page": 102
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "example_no": 6,
+   "first_line": "In Fig. 6.31,",
+   "printed_page": 91,
+   "pdf_page": 103
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "example_no": 7,
+   "first_line": "A girl of height 90 cm is",
+   "printed_page": 91,
+   "pdf_page": 103
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "example_no": 8,
+   "first_line": "In Fig. 6.33, CM and RN are",
+   "printed_page": 92,
+   "pdf_page": 104
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "chapter": "Coordinate Geometry",
+   "example_no": 1,
+   "first_line": "Do the points (3, 2), (–2, –3) and (2, 3) form a triangle? If so, name the",
+   "printed_page": 101,
+   "pdf_page": 113
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "chapter": "Coordinate Geometry",
+   "example_no": 2,
+   "first_line": "Show that the points (1, 7), (4, 2), (–1, –1) and (– 4, 4) are the vertices",
+   "printed_page": 102,
+   "pdf_page": 114
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "chapter": "Coordinate Geometry",
+   "example_no": 3,
+   "first_line": "Fig. 7.6 shows the",
+   "printed_page": 102,
+   "pdf_page": 114
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "chapter": "Coordinate Geometry",
+   "example_no": 4,
+   "first_line": "Find a relation between x and y such that the point (x , y) is equidistant",
+   "printed_page": 103,
+   "pdf_page": 115
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "chapter": "Coordinate Geometry",
+   "example_no": 5,
+   "first_line": "Find a point on the y-axis which",
+   "printed_page": 103,
+   "pdf_page": 115
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "chapter": "Coordinate Geometry",
+   "example_no": 6,
+   "first_line": "Find the coordinates of the point which divides the line segment joining",
+   "printed_page": 107,
+   "pdf_page": 119
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "chapter": "Coordinate Geometry",
+   "example_no": 7,
+   "first_line": "In what ratio does the point (– 4, 6) divide the line segment joining the",
+   "printed_page": 107,
+   "pdf_page": 119
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "chapter": "Coordinate Geometry",
+   "example_no": 8,
+   "first_line": "Find the coordinates of the points of trisection (i.e., points dividing in",
+   "printed_page": 108,
+   "pdf_page": 120
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "chapter": "Coordinate Geometry",
+   "example_no": 9,
+   "first_line": "Find the ratio in which the y-axis divides the line segment joining the",
+   "printed_page": 109,
+   "pdf_page": 121
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "chapter": "Coordinate Geometry",
+   "example_no": 10,
+   "first_line": "If the points A(6, 1), B(8, 2), C(9, 4) and D(p, 3) are the vertices of a",
+   "printed_page": 109,
+   "pdf_page": 121
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "example_no": 1,
+   "first_line": "Given tan A = , find the other",
+   "printed_page": 6,
+   "pdf_page": 10
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "example_no": 2,
+   "first_line": "If  B and  Q are",
+   "printed_page": 6,
+   "pdf_page": 10
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "example_no": 3,
+   "first_line": "Consider  ACB, right-angled at C, in",
+   "printed_page": 7,
+   "pdf_page": 11
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "example_no": 4,
+   "first_line": "In a right triangle ABC, right-angled at B,",
+   "printed_page": 8,
+   "pdf_page": 12
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "example_no": 5,
+   "first_line": "In  OPQ, right-angled at P,",
+   "printed_page": 8,
+   "pdf_page": 12
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "example_no": 6,
+   "first_line": "In  ABC, right-angled at B,",
+   "printed_page": 13,
+   "pdf_page": 17
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "example_no": 7,
+   "first_line": "In  PQR, right - angled at",
+   "printed_page": 14,
+   "pdf_page": 18
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "example_no": 8,
+   "first_line": "If sin (A – B) = , cos (A + B) = , 0° < A + B  90°, A > B, find A",
+   "printed_page": 14,
+   "pdf_page": 18
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "example_no": 9,
+   "first_line": "Express the ratios cos A, tan A and sec A in terms of sin A.",
+   "printed_page": 17,
+   "pdf_page": 21
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "example_no": 10,
+   "first_line": "Prove that sec A (1 – sin A)(sec A + tan A) = 1.",
+   "printed_page": 17,
+   "pdf_page": 21
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "example_no": 11,
+   "first_line": "Prove that ",
+   "printed_page": 18,
+   "pdf_page": 22
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "example_no": 12,
+   "first_line": "Prove that ",
+   "printed_page": 18,
+   "pdf_page": 22
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 9,
+   "chapter": "Some Applications of Trigonometry",
+   "example_no": 1,
+   "first_line": "A tower stands vertically on the ground. From a point on the ground,",
+   "printed_page": 23,
+   "pdf_page": 27
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 9,
+   "chapter": "Some Applications of Trigonometry",
+   "example_no": 2,
+   "first_line": "An electrician has to repair an",
+   "printed_page": 24,
+   "pdf_page": 28
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 9,
+   "chapter": "Some Applications of Trigonometry",
+   "example_no": 3,
+   "first_line": "An observer 1.5 m tall is 28.5 m away",
+   "printed_page": 25,
+   "pdf_page": 29
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 9,
+   "chapter": "Some Applications of Trigonometry",
+   "example_no": 4,
+   "first_line": "From a point P on the ground the angle of elevation of the top of a 10 m",
+   "printed_page": 25,
+   "pdf_page": 29
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 9,
+   "chapter": "Some Applications of Trigonometry",
+   "example_no": 5,
+   "first_line": "The shadow of a tower standing",
+   "printed_page": 26,
+   "pdf_page": 30
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 9,
+   "chapter": "Some Applications of Trigonometry",
+   "example_no": 6,
+   "first_line": "The angles of depression of the top and the bottom of an 8 m tall building",
+   "printed_page": 27,
+   "pdf_page": 31
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 9,
+   "chapter": "Some Applications of Trigonometry",
+   "example_no": 7,
+   "first_line": "From a point on a bridge across a river, the angles of depression of",
+   "printed_page": 28,
+   "pdf_page": 32
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 10,
+   "chapter": "Circles",
+   "example_no": 1,
+   "first_line": "Prove that in two concentric circles,",
+   "printed_page": 37,
+   "pdf_page": 41
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 10,
+   "chapter": "Circles",
+   "example_no": 2,
+   "first_line": "Two tangents TP and TQ are drawn",
+   "printed_page": 38,
+   "pdf_page": 42
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 10,
+   "chapter": "Circles",
+   "example_no": 3,
+   "first_line": "PQ is a chord of length 8 cm of a",
+   "printed_page": 38,
+   "pdf_page": 42
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 11,
+   "chapter": "Areas Related to Circles",
+   "example_no": 1,
+   "first_line": "Find the area of the sector of a circle",
+   "printed_page": 44,
+   "pdf_page": 48
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 11,
+   "chapter": "Areas Related to Circles",
+   "example_no": 2,
+   "first_line": "Find the area of the segment AYB",
+   "printed_page": 45,
+   "pdf_page": 49
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "chapter": "Surface Areas and Volumes",
+   "example_no": 1,
+   "first_line": "Rasheed got a playing top (lattu) as his",
+   "printed_page": 51,
+   "pdf_page": 55
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "chapter": "Surface Areas and Volumes",
+   "example_no": 2,
+   "first_line": "The decorative block shown",
+   "printed_page": 52,
+   "pdf_page": 56
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "chapter": "Surface Areas and Volumes",
+   "example_no": 3,
+   "first_line": "A wooden toy rocket is in the",
+   "printed_page": 53,
+   "pdf_page": 57
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "chapter": "Surface Areas and Volumes",
+   "example_no": 4,
+   "first_line": "Mayank made a bird-bath for his garden",
+   "printed_page": 54,
+   "pdf_page": 58
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "chapter": "Surface Areas and Volumes",
+   "example_no": 5,
+   "first_line": "Shanta runs an industry in",
+   "printed_page": 55,
+   "pdf_page": 59
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "chapter": "Surface Areas and Volumes",
+   "example_no": 6,
+   "first_line": "A juice seller was serving his",
+   "printed_page": 56,
+   "pdf_page": 60
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "chapter": "Surface Areas and Volumes",
+   "example_no": 7,
+   "first_line": "A solid toy is in the form of a",
+   "printed_page": 57,
+   "pdf_page": 61
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "chapter": "Statistics",
+   "example_no": 1,
+   "first_line": "The marks obtained by 30 students of Class X of a certain school in a",
+   "printed_page": 60,
+   "pdf_page": 64
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "chapter": "Statistics",
+   "example_no": 2,
+   "first_line": "The table below gives the percentage distribution of female teachers in",
+   "printed_page": 66,
+   "pdf_page": 70
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "chapter": "Statistics",
+   "example_no": 3,
+   "first_line": "The distribution below shows the number of wickets taken by bowlers in",
+   "printed_page": 68,
+   "pdf_page": 72
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "chapter": "Statistics",
+   "example_no": 4,
+   "first_line": "The wickets taken by a bowler in 10 cricket matches are as follows:",
+   "printed_page": 71,
+   "pdf_page": 75
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "chapter": "Statistics",
+   "example_no": 5,
+   "first_line": "A survey conducted on 20 households in a locality by a group of students",
+   "printed_page": 72,
+   "pdf_page": 76
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "chapter": "Statistics",
+   "example_no": 6,
+   "first_line": "The marks distribution of 30 students in a mathematics examination are",
+   "printed_page": 73,
+   "pdf_page": 77
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "chapter": "Statistics",
+   "example_no": 7,
+   "first_line": "A survey regarding the heights (in cm) of 51 girls of Class X of a school",
+   "printed_page": 82,
+   "pdf_page": 86
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "chapter": "Statistics",
+   "example_no": 8,
+   "first_line": "The median of the following data is 525. Find the values of x and y, if the",
+   "printed_page": 83,
+   "pdf_page": 87
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 1,
+   "first_line": "Find the probability of getting a head when a coin is tossed once. Also",
+   "printed_page": 92,
+   "pdf_page": 96
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 2,
+   "first_line": "A bag contains a red ball, a blue ball and a yellow ball, all the balls being",
+   "printed_page": 92,
+   "pdf_page": 96
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 2,
+   "first_line": ", all the three events, Y, B and R are elementary events.",
+   "printed_page": 93,
+   "pdf_page": 97
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 3,
+   "first_line": "Suppose we throw a die once. (i) What is the probability of getting a",
+   "printed_page": 93,
+   "pdf_page": 97
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 4,
+   "first_line": "One card is drawn from a well-shuffled deck of 52 cards. Calculate the",
+   "printed_page": 95,
+   "pdf_page": 99
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 5,
+   "first_line": "Two players, Sangeeta and Reshma, play a tennis match. It is known",
+   "printed_page": 96,
+   "pdf_page": 100
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 6,
+   "first_line": "Savita and Hamida are friends. What is the probability that both will",
+   "printed_page": 96,
+   "pdf_page": 100
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 7,
+   "first_line": "There are 40 students in Class X of a school of whom 25 are girls and 15",
+   "printed_page": 97,
+   "pdf_page": 101
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 8,
+   "first_line": "A box contains 3 blue, 2 white, and 4 red marbles. If a marble is drawn",
+   "printed_page": 97,
+   "pdf_page": 101
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 9,
+   "first_line": "Harpreet tosses two different coins simultaneously (say, one is of ` 1",
+   "printed_page": 98,
+   "pdf_page": 102
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 10,
+   "first_line": "* : In a musical chair game, the person playing the music has been",
+   "printed_page": 98,
+   "pdf_page": 102
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 11,
+   "first_line": "* : A missing helicopter is reported to have crashed somewhere in the",
+   "printed_page": 99,
+   "pdf_page": 103
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 12,
+   "first_line": "A carton consists of 100 shirts of which 88 are good, 8 have minor",
+   "printed_page": 100,
+   "pdf_page": 104
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "example_no": 13,
+   "first_line": "Two dice, one blue and one grey, are thrown at the same time. Write",
+   "printed_page": 100,
+   "pdf_page": 104
+  }
+ ],
+ "exercises": [
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "chapter": "Real Numbers",
+   "exercise": "1.1",
+   "printed_page": 5,
+   "pdf_page": 17,
+   "question_count": 7,
+   "first_question": "Express each number as a product of its prime factors:"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "chapter": "Real Numbers",
+   "exercise": "1.2",
+   "printed_page": 9,
+   "pdf_page": 21,
+   "question_count": 3,
+   "first_question": "Prove that 5 is irrational."
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 2,
+   "chapter": "Polynomials",
+   "exercise": "2.1",
+   "printed_page": 18,
+   "pdf_page": 30,
+   "question_count": 1,
+   "first_question": "The graphs of y = p(x) are given in Fig. 2.10 below, for some polynomials p(x). Find the"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 2,
+   "chapter": "Polynomials",
+   "exercise": "2.2",
+   "printed_page": 23,
+   "pdf_page": 35,
+   "question_count": 2,
+   "first_question": "Find the zeroes of the following quadratic polynomials and verify the relationship between"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "chapter": "Pair of Linear Equations in Two Variables",
+   "exercise": "3.1",
+   "printed_page": 28,
+   "pdf_page": 40,
+   "question_count": 7,
+   "first_question": "Form the pair of linear equations in the following problems, and find their solutions"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "chapter": "Pair of Linear Equations in Two Variables",
+   "exercise": "3.2",
+   "printed_page": 33,
+   "pdf_page": 45,
+   "question_count": 3,
+   "first_question": "Solve the following pair of linear equations by the substitution method."
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 3,
+   "chapter": "Pair of Linear Equations in Two Variables",
+   "exercise": "3.3",
+   "printed_page": 36,
+   "pdf_page": 48,
+   "question_count": 2,
+   "first_question": "Solve the following pair of linear equations by the elimination method and the substitution"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "chapter": "Quadratic Equations",
+   "exercise": "4.1",
+   "printed_page": 41,
+   "pdf_page": 53,
+   "question_count": 2,
+   "first_question": "Check whether the following are quadratic equations :"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "chapter": "Quadratic Equations",
+   "exercise": "4.2",
+   "printed_page": 44,
+   "pdf_page": 56,
+   "question_count": 6,
+   "first_question": "Find the roots of the following quadratic equations by factorisation:"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 4,
+   "chapter": "Quadratic Equations",
+   "exercise": "4.3",
+   "printed_page": 47,
+   "pdf_page": 59,
+   "question_count": 5,
+   "first_question": "Find the nature of the roots of the following quadratic equations. If the real roots exist,"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "exercise": "5.1",
+   "printed_page": 54,
+   "pdf_page": 66,
+   "question_count": 4,
+   "first_question": "In which of the following situations, does the list of numbers involved make an arithmetic"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "exercise": "5.2",
+   "printed_page": 60,
+   "pdf_page": 72,
+   "question_count": 20,
+   "first_question": "Fill in the blanks in the following table, given that a is the first term, d the common"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "exercise": "5.3",
+   "printed_page": 67,
+   "pdf_page": 79,
+   "question_count": 20,
+   "first_question": "Find the sum of the following APs:"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 5,
+   "chapter": "Arithmetic Progressions",
+   "exercise": "5.4",
+   "printed_page": 70,
+   "pdf_page": 82,
+   "question_count": 5,
+   "first_question": "Which term of the AP : 121, 117, 113, . . ., is"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "exercise": "6.1",
+   "printed_page": 77,
+   "pdf_page": 89,
+   "question_count": 3,
+   "first_question": "Fill in the blanks using the correct word given in brackets :"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "exercise": "6.2",
+   "printed_page": 83,
+   "pdf_page": 95,
+   "question_count": 10,
+   "first_question": "In Fig. 6.17, (i) and (ii), DE || BC. Find EC in (i) and AD in (ii)."
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "exercise": "6.3",
+   "printed_page": 93,
+   "pdf_page": 105,
+   "question_count": 16,
+   "first_question": "State which pairs of triangles in Fig. 6.34 are similar. Write the similarity criterion used by"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "chapter": "Coordinate Geometry",
+   "exercise": "7.1",
+   "printed_page": 104,
+   "pdf_page": 116,
+   "question_count": 10,
+   "first_question": "Find the distance between the following pairs of points :"
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 7,
+   "chapter": "Coordinate Geometry",
+   "exercise": "7.2",
+   "printed_page": 110,
+   "pdf_page": 122,
+   "question_count": 10,
+   "first_question": "Find the coordinates of the point which divides the join of (–1, 7) and (4, –3) in the"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "exercise": "8.1",
+   "printed_page": 9,
+   "pdf_page": 13,
+   "question_count": 11,
+   "first_question": "In  ABC, right-angled at B, AB = 24 cm, BC = 7 cm. Determine :"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "exercise": "8.2",
+   "printed_page": 15,
+   "pdf_page": 19,
+   "question_count": 4,
+   "first_question": "Evaluate the following :"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 8,
+   "chapter": "Introduction to Trigonometry",
+   "exercise": "8.3",
+   "printed_page": 19,
+   "pdf_page": 23,
+   "question_count": 4,
+   "first_question": "Express the trigonometric ratios sin A, sec A and tan A in terms of cot A."
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 9,
+   "chapter": "Some Applications of Trigonometry",
+   "exercise": "9.1",
+   "printed_page": 29,
+   "pdf_page": 33,
+   "question_count": 15,
+   "first_question": "A circus artist is climbing a 20 m long rope, which is"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 10,
+   "chapter": "Circles",
+   "exercise": "10.1",
+   "printed_page": 35,
+   "pdf_page": 39,
+   "question_count": 4,
+   "first_question": "How many tangents can a circle have?"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 10,
+   "chapter": "Circles",
+   "exercise": "10.2",
+   "printed_page": 39,
+   "pdf_page": 43,
+   "question_count": 13,
+   "first_question": "From a point Q, the length of the tangent to a circle is 24 cm and the distance of Q from"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 11,
+   "chapter": "Areas Related to Circles",
+   "exercise": "11.1",
+   "printed_page": 46,
+   "pdf_page": 50,
+   "question_count": 14,
+   "first_question": "Find the area of a sector of a circle with radius 6 cm if angle of the sector is 60°."
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "chapter": "Surface Areas and Volumes",
+   "exercise": "12.1",
+   "printed_page": 54,
+   "pdf_page": 58,
+   "question_count": 9,
+   "first_question": "2 cubes each of volume 64 cm3 are joined end to end. Find the surface area of the"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 12,
+   "chapter": "Surface Areas and Volumes",
+   "exercise": "12.2",
+   "printed_page": 57,
+   "pdf_page": 61,
+   "question_count": 0,
+   "first_question": ""
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "chapter": "Statistics",
+   "exercise": "13.1",
+   "printed_page": 69,
+   "pdf_page": 73,
+   "question_count": 9,
+   "first_question": "A survey was conducted by a group of students as a part of their environment awareness"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "chapter": "Statistics",
+   "exercise": "13.2",
+   "printed_page": 74,
+   "pdf_page": 78,
+   "question_count": 6,
+   "first_question": "The following table shows the ages of the patients admitted in a hospital during a year:"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 13,
+   "chapter": "Statistics",
+   "exercise": "13.3",
+   "printed_page": 86,
+   "pdf_page": 90,
+   "question_count": 7,
+   "first_question": "The following frequency distribution gives the monthly consumption of electricity of"
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 14,
+   "chapter": "Probability",
+   "exercise": "14.1",
+   "printed_page": 102,
+   "pdf_page": 106,
+   "question_count": 19,
+   "first_question": "Complete the following statements:"
+  }
+ ],
+ "theorems": [
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "chapter": "Real Numbers",
+   "theorem": "1.1",
+   "statement_start": "(Fundamental Theorem of Arithmetic) : Every composite",
+   "printed_page": 3,
+   "pdf_page": 15
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "chapter": "Real Numbers",
+   "theorem": "1.2",
+   "statement_start": "Let p be a prime number. If p divides a2, then p divides a, where",
+   "printed_page": 6,
+   "pdf_page": 18
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 1,
+   "chapter": "Real Numbers",
+   "theorem": "1.3",
+   "statement_start": "2 is irrational.",
+   "printed_page": 6,
+   "pdf_page": 18
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "theorem": "6.1",
+   "statement_start": "If a line is drawn parallel to one side of a triangle to intersect the",
+   "printed_page": 79,
+   "pdf_page": 91
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "theorem": "6.1",
+   "statement_start": "",
+   "printed_page": 80,
+   "pdf_page": 92
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "theorem": "6.2",
+   "statement_start": "If a line divides any two sides of a",
+   "printed_page": 81,
+   "pdf_page": 93
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "theorem": "6.3",
+   "statement_start": "If in two triangles, corresponding angles are equal, then their",
+   "printed_page": 86,
+   "pdf_page": 98
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "theorem": "6.4",
+   "statement_start": "If in two triangles, sides of one triangle are proportional to",
+   "printed_page": 87,
+   "pdf_page": 99
+  },
+  {
+   "part": "Part 1",
+   "chapter_no": 6,
+   "chapter": "Triangles",
+   "theorem": "6.5",
+   "statement_start": "If one angle of a triangle is equal to one angle of the other",
+   "printed_page": 89,
+   "pdf_page": 101
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 10,
+   "chapter": "Circles",
+   "theorem": "10.1",
+   "statement_start": "The tangent at any point of a circle is perpendicular to the",
+   "printed_page": 34,
+   "pdf_page": 38
+  },
+  {
+   "part": "Part 2",
+   "chapter_no": 10,
+   "chapter": "Circles",
+   "theorem": "10.2",
+   "statement_start": "The lengths of tangents drawn",
+   "printed_page": 37,
+   "pdf_page": 41
+  }
+ ]
+}

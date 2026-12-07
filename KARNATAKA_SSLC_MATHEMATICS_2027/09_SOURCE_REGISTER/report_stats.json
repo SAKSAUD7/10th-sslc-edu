@@ -1,0 +1,156 @@
+{
+ "sources": 25,
+ "missing": 10,
+ "status": {
+  "Partially verified \u2013 needs manual review": 25,
+  "Verified": 437,
+  "Partially verified \u2013 wording from text layer, mapping auto": 67,
+  "Partially verified \u2013 wording from text layer, mapping manual": 18
+ },
+ "by_paper": [
+  {
+   "year": "2015",
+   "session": "Annual (March/April) main exam",
+   "questions": 40,
+   "records_incl_OR": 47,
+   "marks_total_main": 80,
+   "verified": 28,
+   "partially_verified": 8,
+   "needs_manual_review": 11,
+   "not_in_2026_27_textbook": 28,
+   "mapping_needs_review": 0
+  },
+  {
+   "year": "2016",
+   "session": "Annual (March/April) main exam",
+   "questions": 40,
+   "records_incl_OR": 47,
+   "marks_total_main": 80,
+   "verified": 29,
+   "partially_verified": 13,
+   "needs_manual_review": 5,
+   "not_in_2026_27_textbook": 26,
+   "mapping_needs_review": 0
+  },
+  {
+   "year": "2017",
+   "session": "Annual main exam",
+   "questions": 40,
+   "records_incl_OR": 47,
+   "marks_total_main": 80,
+   "verified": 24,
+   "partially_verified": 23,
+   "needs_manual_review": 0,
+   "not_in_2026_27_textbook": 29,
+   "mapping_needs_review": 0
+  },
+  {
+   "year": "2018",
+   "session": "Annual main exam",
+   "questions": 40,
+   "records_incl_OR": 47,
+   "marks_total_main": 80,
+   "verified": 25,
+   "partially_verified": 19,
+   "needs_manual_review": 3,
+   "not_in_2026_27_textbook": 29,
+   "mapping_needs_review": 0
+  },
+  {
+   "year": "2019",
+   "session": "Annual main exam",
+   "questions": 40,
+   "records_incl_OR": 47,
+   "marks_total_main": 80,
+   "verified": 41,
+   "partially_verified": 5,
+   "needs_manual_review": 1,
+   "not_in_2026_27_textbook": 14,
+   "mapping_needs_review": 0
+  },
+  {
+   "year": "2020",
+   "session": "Annual main exam",
+   "questions": 38,
+   "records_incl_OR": 45,
+   "marks_total_main": 80,
+   "verified": 40,
+   "partially_verified": 4,
+   "needs_manual_review": 1,
+   "not_in_2026_27_textbook": 9,
+   "mapping_needs_review": 0
+  },
+  {
+   "year": "2021",
+   "session": "SSLC Main Examination 2021 (special OMR exam, Maths+Science+Social in one booklet)",
+   "questions": 40,
+   "records_incl_OR": 40,
+   "marks_total_main": 40,
+   "verified": 37,
+   "partially_verified": 0,
+   "needs_manual_review": 3,
+   "not_in_2026_27_textbook": 5,
+   "mapping_needs_review": 0
+  },
+  {
+   "year": "2022",
+   "session": "Annual main exam",
+   "questions": 38,
+   "records_incl_OR": 45,
+   "marks_total_main": 80,
+   "verified": 40,
+   "partially_verified": 4,
+   "needs_manual_review": 1,
+   "not_in_2026_27_textbook": 9,
+   "mapping_needs_review": 0
+  },
+  {
+   "year": "2023",
+   "session": "Annual main exam",
+   "questions": 38,
+   "records_incl_OR": 45,
+   "marks_total_main": 80,
+   "verified": 39,
+   "partially_verified": 6,
+   "needs_manual_review": 0,
+   "not_in_2026_27_textbook": 12,
+   "mapping_needs_review": 0
+  },
+  {
+   "year": "2024",
+   "session": "Exam-1",
+   "questions": 38,
+   "records_incl_OR": 45,
+   "marks_total_main": 80,
+   "verified": 42,
+   "partially_verified": 3,
+   "needs_manual_review": 0,
+   "not_in_2026_27_textbook": 9,
+   "mapping_needs_review": 0
+  },
+  {
+   "year": "2025",
+   "session": "Exam-1",
+   "questions": 38,
+   "records_incl_OR": 45,
+   "marks_total_main": 80,
+   "verified": 45,
+   "partially_verified": 0,
+   "needs_manual_review": 0,
+   "not_in_2026_27_textbook": 0,
+   "mapping_needs_review": 0
+  },
+  {
+   "year": "2026",
+   "session": "Exam-1",
+   "questions": 38,
+   "records_incl_OR": 47,
+   "marks_total_main": 80,
+   "verified": 47,
+   "partially_verified": 0,
+   "needs_manual_review": 0,
+   "not_in_2026_27_textbook": 0,
+   "mapping_needs_review": 0
+  }
+ ]
+}

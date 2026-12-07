@@ -1,0 +1,380 @@
+{
+ "pdf": "2019/SSLC_2019_Maths_81E_QP.pdf",
+ "year": "2019",
+ "session": "Main",
+ "pages": 12,
+ "questions": [
+  {
+   "q_no": 1,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "If the n-th term of an arithmetic progression a n = 24 − 3n , then its 2nd term is (A) 18 (B) 15 (C) 0 (D) 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 2,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "The lines represented by 2x + 3y – 9 = 0 and 4x + 6y – 18 = 0 are (A) Intersecting lines (B) Perpendicular lines to each other (C) Parallel lines (D) Coincident lines",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 3,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "A straight line which passes through two points on a circle is (A) a chord (B) a secant (C) a tangent (D) the radius",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 4,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "If the area of a circle is 49π sq.units then its perimeter is (A) 7 π units (B) 9 π units (C) 14 π units (D) 49 π units",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 5,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 2,
+   "text": "“The product of two consecutive positive integers is 30.” This can be expressed algebraically as (A) x ( x + 2 ) = 30 (B) x ( x – 2 ) = 30 (C) x ( x – 3 ) = 30 (D) x ( x + 1 ) = 30 RF(A)-1008",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 6,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "If a and b are any two positive integers then HCF ( a, b ) × LCM ( a, b ) is equal to (A) a+b (B) a–b (C) a×b (D) a ÷ b",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 7,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "The value of cos 48° – sin 42° is 1 (A) 0 (B) 4 1 (C) (D) 1 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 8,
+   "section": "I",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "If P ( A ) = 0·05 then P ( A ) is (A) 0·59 (B) 0·95 (C) 1 (D) 1·05",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 9,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 3,
+   "text": "The given graph represents a pair of linear equations in two variables. Write how many solutions these pair of equations have. 81-E 4 CCE RF",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 10,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "17 = 6 × 2 + 5 is compared with Euclid’s Division lemma a = bq + r, then which number is representing the remainder ?",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 11,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "Find the zeroes of the polynomial P ( x ) = x 2 – 3.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 12,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "Write the degree of the polynomial P ( x ) = 2x 2 – x 3 + 5.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 13,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "Find the value of the discriminant of the quadratic equation 2x 2 – 4x + 3 = 0.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 14,
+   "section": "II",
+   "marks": 1,
+   "pdf_page": 4,
+   "text": "Write the formula to calculate the curved surface area of the frustum of a cone.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 15,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "Find the sum of first twenty terms of Arithmetic series 2 + 7 + 12 + ... using suitable formula. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 16,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 4,
+   "text": "In Δ ABC, AD ⊥ BC and AD2 = BD × CD. Prove that AB 2 + AC 2 = ( BD + CD ) 2 . 2 RF(A)-1008",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 17,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "In Δ ABC, DE || BC. If AD = 5 cm, BD = 7 cm and AC = 18 cm, find the length of AE. 2 OR In the given figure if PQ || RS, prove that Δ POQ ~ Δ SOR.",
+   "has_or_choice": true,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 18,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "Solve the following pair of linear equations by any suitable method : 2 x+y = 5 2x – 3y = 5.",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 19,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 5,
+   "text": "In the figure, ABCD is a square of side 14 cm. A, B, C and D are the centres of four congruent circles such that each circle touches externally two of the remaining three circles. Find the area of the shaded region. 2 81-E 6 CCE RF",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 20,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 6,
+   "text": "Draw a circle of radius 4 cm and construct a pair of tangents such that the angle between them is 60°. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 21,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 6,
+   "text": "Find the co-ordinates of point which divides the line segment joining the points A ( 4, – 3 ) and B ( 8, 5 ) in the ratio 3 : 1 internally. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 22,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 6,
+   "text": "Prove that 3 + 5 is an irrational number. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 23,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 6,
+   "text": "The sum and product of the zeroes of a quadratic polynomial P ( x ) = ax 2 + bx + c are – 3 and 2 respectively. Show that b + c = 5a. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 24,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 6,
+   "text": "Find the quotient and the remainder when P ( x ) = 3x 3 + x 2 + 2x + 5 is divided by g ( x ) = x 2 + 2x + 1. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 25,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 6,
+   "text": "Solve 2x 2 – 5x + 3 = 0 by using formula. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 26,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 6,
+   "text": "The length of a rectangular field is 3 times its breadth. If the area of the field is 147 sq.m, find its length and breadth. 2 12",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 27,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 6,
+   "text": "If sin θ = , find the values of cos θ and tan θ. 2 13 OR If 3 tan θ = 1 and θ is acute, find the value of sin 3θ + cos 2θ. RF(A)-1008 ⎛ 1 + cos θ ⎞ 2",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 28,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 7,
+   "text": "Prove that ⎜⎜ 1 − cos θ ⎟⎟ = ( cosec θ + cot θ ) . 2 ⎝ ⎠",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 29,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 7,
+   "text": "A cubical die numbered from 1 to 6 is rolled twice. Find the probability of getting the sum of numbers on its faces is 10. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 30,
+   "section": "III",
+   "marks": 2,
+   "pdf_page": 7,
+   "text": "The radii of two circular ends of a frustum of a cone shaped dustbin are 15 cm and 8 cm. If its depth is 63 cm, find the volume of the dustbin. 2",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 31,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 7,
+   "text": "Prove that “the lengths of tangents drawn from an external point to a circle are equal”. 3 OR In the given figure PQ and RS are two parallel tangents to a circle with centre O and another tangent AB with point of contact C intersecting PQ at A and RS at B. Prove that AOB = 90°. 81-E 8 CCE RF",
+   "has_or_choice": true,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 32,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 8,
+   "text": "Calculate the median of the following frequency distribution table : 3 Class-interval Frequency ( f i ) 1—4 6 4—7 30 7 — 10 40 10 — 13 16 13 — 16 4 16 — 19 4 ∑ f i = 100 OR Calculate the mode for the following frequency distribution table. Class-interval Frequency ( f i ) 10 — 25 2 25 — 40 3 40 — 55 7 55 — 70 6 70 — 85 6 85 — 100 6 ∑ f i = 30",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 33,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 8,
+   "text": "During the medical check-up of 35 students of a class, their weights were recorded as follows. Draw a less than type of ogive for the given data : 3 Weight ( in kg ) Number of students Less than 38 0 Less than 40 3 Less than 42 5 Less than 44 9 Less than 46 14 Less than 48 28 Less than 50 32 Less than 52 35 RF(A)-1008",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 34,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 9,
+   "text": "The seventh term of an Arithmetic progression is four times its second term and twelfth term is 2 more than three times of its fourth term. Find the progression. 3 OR A line segment is divided into four parts forming an Arithmetic progression. The sum of the lengths of 3rd and 4th parts is three times the sum of the lengths of first two parts. If the length of fourth part is 14 cm, find the total length of the line segment.",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 35,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 9,
+   "text": "The vertices of a Δ ABC are A ( – 3, 2 ), B ( – 1, – 4 ) and C ( 5, 2 ). If M and N are the mid-points of AB and AC respectively, show that 2 MN = BC. 3 OR The vertices of a Δ ABC are A ( – 5, – 1 ), B ( 3, – 5 ), C ( 5, 2 ). Show that the area of the Δ ABC is four times the area of the triangle formed by joining the mid-points of the sides of the triangle ABC.",
+   "has_or_choice": true,
+   "flags": []
+  },
+  {
+   "q_no": 36,
+   "section": "IV",
+   "marks": 3,
+   "pdf_page": 9,
+   "text": "Construct a triangle with sides 5 cm, 6 cm and 7 cm and then construct 7 another triangle whose sides are of the corresponding sides of the first 5 triangle. 3 81-E 10 CCE RF",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 37,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 10,
+   "text": "Find the solution of the following pairs of linear equation by the graphical method : 4 2x + y = 6 2x – y = 2",
+   "has_or_choice": false,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 38,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 10,
+   "text": "The angles of elevation of the top of a tower from two points at a distance of 4 m and 9 m from the base of the tower and in the same straight line with it are complementary. Find the height of the tower. 4",
+   "has_or_choice": false,
+   "flags": []
+  },
+  {
+   "q_no": 39,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 10,
+   "text": "The bottom of a right cylindrical shaped vessel made from metallic sheet is closed by a cone shaped vessel as shown in the figure. The radius of the circular base of the cylinder and radius of the circular base of the cone are each is equal to 7 cm. If the height of the cylinder is 20 cm and height of cone is 3 cm, calculate the cost of milk to fill completely this vessel at the rate of Rs. 20 per litre. 4 OR RF(A)-1008 A hemispherical vessel of radius 14 cm is fully filled with sand. This sand is poured on a level ground. The heap of sand forms a cone shape of height 7 cm. Calculate the area of ground occupied by the circular base of the heap of the sand.",
+   "has_or_choice": true,
+   "flags": [
+    "refers to figure/graph not captured"
+   ]
+  },
+  {
+   "q_no": 40,
+   "section": "V",
+   "marks": 4,
+   "pdf_page": 11,
+   "text": "Prove that “the ratio of the areas of two similar triangles is equal to the square of the ratio of their corresponding sides”. 4 81-E 12 CCE RF RF(A)-1008",
+   "has_or_choice": false,
+   "flags": []
+  }
+ ]
+}

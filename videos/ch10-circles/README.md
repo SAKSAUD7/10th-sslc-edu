@@ -6,7 +6,7 @@ Karnataka SSLC Class 10 Maths (81E, 2026–27 book). Each folder holds the mp4, 
 |---|---|---|
 | 01 | Tangents and Theorem 10.1 | done |
 | 02 | Tangents From an External Point | done |
-| 03 | Tangent Problems Solved | in progress |
+| 03 | Tangent Problems Solved | done |
 | 04 | Tangent Proofs: Board Questions Solved | in progress |
 
 Board data comes from 12 verified main papers (2015–2026). It is past evidence, not a prediction.

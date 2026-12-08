@@ -30,5 +30,5 @@ Teacher-facing source sheet. Board questions are from `research/Ch08_Introductio
 
 1. Exercise 8.1 Q1: in ΔABC, right-angled at B, AB = 24 cm and BC = 7 cm. Find sin A, cos A, sin C and cos C. Hint: find AC by Pythagoras first. **Answer:** AC = 25; sin A = 7/25, cos A = 24/25, sin C = 24/25, cos C = 7/25.
 2. SSLC 2023 Q21: ∠ABC = 90°, AB = 1, BC = √3, AC = 2, θ at C and α at A. Find sin θ and cos α. **Answer:** sin θ = AB/AC = 1/2; cos α = AB/AC = 1/2.
-3. Exercise 8.1 Q11 (ii): true or false? sec A = 12/5 for some value of angle A. **Answer:** True. sec A = hypotenuse/adjacent, which is always more than 1, and 12/5 > 1 (a 5, 12, 13 triangle has sec A = 13/12, and a triangle with hypotenuse 12 and adjacent side 5 gives 12/5).
+3. Exercise 8.1 Q11 (ii): true or false? sec A = 12/5 for some value of angle A. **Answer:** True. sec A = hypotenuse/adjacent, which is always greater than 1. A right triangle with hypotenuse 12 and adjacent side 5 (opposite side √119) gives sec A = 12/5.
 4. Exercise 8.1 Q11 (v): true or false? sin θ = 4/3 for some angle θ. **Answer:** False. sin θ = opposite/hypotenuse, and the hypotenuse is the longest side, so sin θ < 1 for an acute angle.

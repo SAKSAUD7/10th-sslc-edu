@@ -1,0 +1,56 @@
+[
+{"id":"s1","segments":[
+"A passport photo and a postcard photo of the same person. A map of Karnataka and the real state. Same shape, different size.",
+"Mathematicians call such figures similar. And one simple theorem about similar shapes, the Basic Proportionality Theorem, has appeared in every single SSLC paper from twenty fifteen to twenty twenty-six.",
+"Chapter six, Triangles. Video one: similar figures and the Basic Proportionality Theorem."]},
+{"id":"s2","segments":[
+"Congruent figures have the same shape and the same size. Similar figures have the same shape, but not necessarily the same size.",
+"So all circles are similar. All squares are similar. All equilateral triangles are similar. Every congruent pair is similar, but similar figures need not be congruent.",
+"For polygons with the same number of sides, the textbook gives two conditions. One: corresponding angles are equal. Two: corresponding sides are in the same ratio.",
+"That common ratio is called the scale factor. A photographer enlarging a thirty-five millimetre picture to forty-five millimetres multiplies every length by forty-five over thirty-five, and keeps every angle the same."]},
+{"id":"s3","segments":[
+"Both conditions are needed. A square and a rectangle have all angles equal to ninety degrees, but their sides are not in one ratio. Not similar.",
+"A square and a rhombus have all sides in the same ratio, but their angles are different. Not similar either.",
+"SSLC twenty twenty-five asked: which shapes are always similar? Any two equilateral triangles, square and rectangle, square and rhombus, or any two trapeziums?",
+"Equilateral triangles always have angles of sixty degrees, and their three sides are equal, so the ratio is the same for all three pairs. The answer is A."]},
+{"id":"s4","segments":[
+"Two triangles are similar if their corresponding angles are equal and their corresponding sides are in the same ratio.",
+"The Greek mathematician Thales noticed something about a line drawn parallel to one side of a triangle. Mark five equal steps along side A B, and stop at D after three of them.",
+"Draw D E parallel to B C. Then A D over D B is three over two. Measure A E and E C, and their ratio is also three over two. That is no coincidence.",
+"Theorem six point one, the Basic Proportionality Theorem. If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio.",
+"This exact statement was a one-mark question in twenty twenty and in twenty twenty-two. Learn it word for word. Its proof is a four-mark favourite, and it gets its own video next."]},
+{"id":"s5","segments":[
+"With D E parallel to B C, the theorem says A D over D B equals A E over E C. Top piece over bottom piece, on both sides.",
+"Add one to both sides and flip, as in textbook example one, and you also get A D over A B equals A E over A C. Piece over whole side. The same works for D B over A B equals E C over A C.",
+"SSLC twenty twenty-three. If D E is parallel to B C, the correct relation is? A D over D B equals A E over E C. Option C.",
+"SSLC twenty twenty-one used X Y parallel to B C. Match the pieces in order: A X over B X equals A Y over C Y. Option B. The other options mix a piece with a whole, or flip one side."]},
+{"id":"s6","segments":[
+"SSLC twenty nineteen, two marks. In triangle A B C, D E is parallel to B C. A D is five, B D is seven and A C is eighteen centimetres. Find A E.",
+"We know the whole side A C, not E C. So let A E be x. Then E C is eighteen minus x.",
+"By the theorem, five over seven equals x over eighteen minus x. Cross multiply: five times eighteen minus x equals seven x. Ninety equals twelve x.",
+"x is seven point five. A E is seven point five centimetres. Check: E C is ten point five, and seven point five over ten point five is five over seven."]},
+{"id":"s7","segments":[
+"SSLC twenty sixteen used the same idea with the triangle turned around. D E is parallel to A B. A D is seven, C D is five, and B C is eighteen. Find C E.",
+"Now the parallel line is near the vertex C, so the pieces are measured from C. C D over D A equals C E over E B.",
+"Let C E be x. Five over seven equals x over eighteen minus x. Again twelve x equals ninety, so C E is seven point five centimetres.",
+"The tip: always start the ratio from the vertex that the parallel line cuts off."]},
+{"id":"s8","segments":[
+"SSLC twenty fifteen used a two-step figure. Three rays start from O. A C is parallel to B D, and C E is parallel to D F. O A is twelve, A B is nine, O C is eight and E F is four point five. Find O E.",
+"Step one. In triangle O B D, A C is parallel to B D. So O A over A B equals O C over C D. Twelve over nine equals eight over C D, so C D is six.",
+"Step two. In triangle O D F, C E is parallel to D F. So O C over C D equals O E over E F. Eight over six equals O E over four point five.",
+"O E is four point five times eight over six, which is six centimetres. The middle ray links the two triangles."]},
+{"id":"s9","segments":[
+"SSLC twenty twenty-six, one mark. A B C D is a trapezium with A B parallel to D C. P is on A D and Q is on B C, with P Q parallel to D C. P D is eighteen, B Q is thirty-five and Q C is fifteen. Find A D.",
+"A trapezium is not a triangle, so draw the diagonal A C. It cuts P Q at G, and now we have two triangles.",
+"In triangle A D C, A P over P D equals A G over G C. In triangle C A B, C Q over Q B equals C G over G A. Together: A P over P D equals B Q over Q C. This is textbook example two.",
+"A P over eighteen equals thirty-five over fifteen. A P is forty-two. A D is forty-two plus eighteen, which is sixty centimetres. Option D."]},
+{"id":"s10","segments":[
+"The theorem also works backwards. Theorem six point two: if a line divides any two sides of a triangle in the same ratio, then the line is parallel to the third side.",
+"Textbook exercise six point two asks: P E is four, E Q is four point five, P F is eight and F R is nine. Is E F parallel to Q R? Four over four point five is eight over nine. Eight over nine is eight over nine. Same ratio, so yes, parallel.",
+"SSLC twenty twenty-six. D and E are the mid-points of A B and A C, and D E is four centimetres. Find B C.",
+"Mid-points give A D over D B equals one, and A E over E C equals one, so D E is parallel to B C. And by the mid-point theorem from class nine, D E is half of B C. So B C is eight centimetres."]},
+{"id":"s11","segments":[
+"Let's sum up. Similar means equal angles and sides in one ratio. A line parallel to one side of a triangle divides the other two sides in the same ratio, and a line that divides two sides in the same ratio is parallel to the third side.",
+"In the exam: the statement for one mark, the ratio M C Q for one mark, a two-mark numerical, and the proof for four marks.",
+"Practise exercise six point two, questions one and two, and the questions on screen. The answers are in the source sheet. Next video: the proof of the Basic Proportionality Theorem, step by step."]}
+]

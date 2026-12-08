@@ -70,6 +70,7 @@ const top = [...chapters].sort((a, b) => b.marks - a.marks).slice(0, 3);
   .crumb { color: var(--muted); font-weight: 600; }
   .crumb::after { content: ' /'; color: var(--dim); }
   .facts { display: flex; flex-wrap: wrap; gap: 8px; }
+  .facts .chip { white-space: normal; }
   .part { padding-top: 48px; }
   .phead { grid-column: 1 / -1; font-size: 26px; color: var(--muted); margin-top: 14px; }
   .phead:first-child { order: 0; }
@@ -82,12 +83,13 @@ const top = [...chapters].sort((a, b) => b.marks - a.marks).slice(0, 3);
   .seg button { border: 0; background: none; padding: 10px 16px; min-height: 44px; border-radius: 999px; font-weight: 600; color: var(--muted); transition: background .3s, color .3s; }
   .seg button[aria-pressed='true'] { background: rgb(255 255 255 / .14); color: var(--text); box-shadow: inset 0 1px 0 rgb(255 255 255 / .3); }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 18px; }
+  @media (max-width: 600px) { .grid { grid-template-columns: 1fr 1fr; gap: 12px; } }
 
   .heat { padding: 8px; }
   .heat-scroll { overflow-x: auto; }
   table { border-collapse: separate; border-spacing: 3px; width: 100%; font-size: 14px; }
   th, td { padding: 0; }
-  thead th { color: var(--dim); font-weight: 600; font-size: 12.5px; padding: 8px 2px; text-align: center; }
+  thead th { position: relative; color: var(--dim); font-weight: 600; font-size: 12.5px; padding: 8px 2px; text-align: center; }
   thead th:first-child { text-align: left; padding-left: 10px; }
   tbody th { text-align: left; font-weight: 600; white-space: nowrap; padding-right: 12px; }
   tbody th a { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 10px; }

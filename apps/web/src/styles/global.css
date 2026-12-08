@@ -30,7 +30,7 @@
   --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-padding-top: 96px; -webkit-text-size-adjust: 100%; }
+html { overflow-x: clip; scroll-padding-top: 96px; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--ink-0);

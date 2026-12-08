@@ -9,6 +9,6 @@ Karnataka SSLC Class 10 Maths (81E, 2026–27 book). Each folder holds the mp4, 
 | 03 | Mode of Grouped Data | done |
 | 04 | Median of Grouped Data | done |
 | 05 | Missing Values and Choosing a Measure | done |
-| 06 | Board Questions Solved | in progress |
+| 06 | Board Questions Solved | done |
 
 Board data comes from 12 verified main papers (2015–2026). It is past evidence, not a prediction.

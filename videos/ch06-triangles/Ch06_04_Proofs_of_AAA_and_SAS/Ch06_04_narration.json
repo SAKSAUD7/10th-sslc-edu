@@ -1,0 +1,44 @@
+[
+{"id":"s1","segments":[
+"If in two triangles corresponding angles are equal, then their corresponding sides are in the same ratio. Prove it. This four-mark proof came in twenty fifteen, twenty sixteen, twenty twenty-three and twenty twenty-six. Twenty twenty-three and twenty twenty-six used exactly the same words.",
+"And in twenty twenty-six, the OR choice was the S A S criterion. The two proofs share one construction, so learn them together.",
+"Chapter six, Triangles. Video four: proofs of the A A A and S A S similarity criteria."]},
+{"id":"s2","segments":[
+"Theorem six point three. If in two triangles, corresponding angles are equal, then their corresponding sides are in the same ratio, or proportion, and hence the two triangles are similar.",
+"Draw a smaller triangle A B C and a bigger triangle D E F.",
+"Data: in triangles A B C and D E F, angle A equals angle D, angle B equals angle E, and angle C equals angle F.",
+"To prove: A B over D E equals B C over E F equals A C over D F."]},
+{"id":"s3","segments":[
+"The idea is to place a copy of the small triangle inside the big one, at the matching corner D.",
+"Construction: cut D P equal to A B on D E, and D Q equal to A C on D F. Join P Q.",
+"Now triangle D P Q is a copy of triangle A B C, sitting in the corner of triangle D E F. If P Q turns out to be parallel to E F, the Basic Proportionality Theorem will do the rest."]},
+{"id":"s4","segments":[
+"Proof. In triangles A B C and D P Q: A B equals D P, angle A equals angle D, and A C equals D Q. So the triangles are congruent, by S A S.",
+"Congruent triangles have equal angles, so angle B equals angle D P Q. But angle B equals angle E, from the data. So angle D P Q equals angle E.",
+"These are corresponding angles made by the line D E with P Q and E F. Equal corresponding angles mean P Q is parallel to E F."]},
+{"id":"s5","segments":[
+"P Q is parallel to E F in triangle D E F, so by the Basic Proportionality Theorem, D P over D E equals D Q over D F.",
+"Replace D P with A B and D Q with A C. A B over D E equals A C over D F.",
+"Do the same construction at vertex E, cutting E P equal to B A and E R equal to B C, and you get A B over D E equals B C over E F.",
+"So all three ratios are equal. The corresponding sides are proportional, and the triangles are similar. Hence proved."]},
+{"id":"s6","segments":[
+"Here is the full answer as it should appear on your paper. Statement, figure, data, to prove, construction, and the proof in four steps: congruence, parallel lines, B P T, and the conclusion.",
+"Notice the reason written beside every line. S A S, data, corresponding angles, B P T. Those reasons are what earn the marks. Pause and copy it once."]},
+{"id":"s7","segments":[
+"Now the OR question from twenty twenty-six. Theorem six point five. If one angle of a triangle is equal to one angle of the other triangle, and the sides including these angles are proportional, then the two triangles are similar.",
+"Data: in triangles A B C and D E F, angle A equals angle D, and A B over D E equals A C over D F.",
+"To prove: triangle A B C is similar to triangle D E F."]},
+{"id":"s8","segments":[
+"Construction: exactly the same. Cut D P equal to A B and D Q equal to A C, and join P Q.",
+"Proof. From the data, D P over D E equals D Q over D F. So P Q divides the two sides of triangle D E F in the same ratio. By the converse of the Basic Proportionality Theorem, P Q is parallel to E F.",
+"So angle D P Q equals angle E, and angle D Q P equals angle F, as corresponding angles.",
+"Also, triangle A B C is congruent to triangle D P Q by S A S. So angle B equals angle D P Q, which equals angle E. And angle C equals angle D Q P, which equals angle F.",
+"All three angles match. By the A A A criterion, triangle A B C is similar to triangle D E F."]},
+{"id":"s9","segments":[
+"Compare the two proofs. Same construction: D P equals A B, D Q equals A C. A A A starts from equal angles, gets P Q parallel, and uses B P T to reach the ratios.",
+"S A S starts from the ratios, uses the converse of B P T to get P Q parallel, and reaches the angles. One goes forward through the theorem, the other comes back through its converse."]},
+{"id":"s10","segments":[
+"To sum up. Cut a copy of the small triangle into the corner of the big one. Show P Q is parallel to E F. Then use B P T for A A A, or its converse for S A S.",
+"Practise by writing both proofs from memory, and try the exercise on screen. Answers are in the source sheet.",
+"Next video: three-mark proofs that two triangles are similar, using these criteria."]}
+]

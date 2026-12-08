@@ -7,6 +7,6 @@ Karnataka SSLC 2027, Mathematics 81-E, 2026-27 textbook Part 2, Chapter 9. Appea
 | 01 | Angles of Elevation and Depression (4:20) | done |
 | 02 | Two Angles from Two Points (3:58) | done |
 | 03 | Two Objects: Towers, Poles and Buildings (4:41) | done |
-| 04 | Four-mark Figure Questions | planned |
+| 04 | Four-mark Figure Questions (4:09) | done |
 
 Each folder has the 1080p video, a teacher source sheet with verified references, the narration, scene timings, a contact sheet and the Manim source.

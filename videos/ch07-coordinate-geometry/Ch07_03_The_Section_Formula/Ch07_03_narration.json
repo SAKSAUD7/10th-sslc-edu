@@ -1,0 +1,82 @@
+[
+{
+"id": "s1",
+"segments": [
+"A telephone company wants a relay tower on the straight road between town A and town B, so that the tower is twice as far from B as from A. Where exactly should it go?",
+"That question needs the section formula. It has appeared in seven of the last twelve papers, and two of its questions came back almost word for word in later years.",
+"Chapter seven, Coordinate Geometry. Video three: the section formula."
+]
+},
+{
+"id": "s2",
+"segments": [
+"P divides the segment A B internally in the ratio m one to m two when P lies between A and B, and P A to P B is m one to m two.",
+"For example, the ratio one to two cuts the segment into three equal parts and places P at the first mark from A. The ratio three to one places P three quarters of the way along."
+]
+},
+{
+"id": "s3",
+"segments": [
+"Here is where the formula comes from. Draw horizontal and vertical lines through A, P and B. The two small right triangles are similar, by A A.",
+"So x minus x one over x two minus x equals m one over m two. Solve for x, and you get x equals m one x two plus m two x one, over m one plus m two.",
+"The y-coordinate works the same way. This is the section formula. Notice the cross pattern: m one multiplies the second point, and m two multiplies the first."
+]
+},
+{
+"id": "s4",
+"segments": [
+"SSLC twenty nineteen, and again SSLC twenty twenty-four. It is also textbook example six. Find the coordinates of the point which divides the line segment joining four, minus three and eight, five in the ratio three to one internally.",
+"m one is three and m two is one. x is three times eight plus one times four, over four. Twenty-four plus four is twenty-eight, over four, seven.",
+"y is three times five plus one times minus three, over four. Fifteen minus three is twelve, over four, three. The point is seven, three."
+]
+},
+{
+"id": "s5",
+"segments": [
+"SSLC twenty twenty-two and SSLC twenty twenty-five, three marks each, the same question. It is exercise seven point two, question one. Find the point that divides the join of minus one, seven and four, minus three in the ratio two to three.",
+"x is two times four plus three times minus one, over five. Eight minus three is five, over five, one.",
+"y is two times minus three plus three times seven, over five. Minus six plus twenty-one is fifteen, over five, three. The point is one, three."
+]
+},
+{
+"id": "s6",
+"segments": [
+"SSLC twenty twenty, two marks. The point dividing the join of one, six and four, three in the ratio one to two. x is four plus two, over three, which is two. y is three plus twelve, over three, which is five. The point is two, five.",
+"SSLC twenty twenty-six gave the points on a graph. Read them first: A is two, five and B is five, two. Divide A B in the ratio one to two.",
+"x is one times five plus two times two, over three, which is three. y is one times two plus two times five, over three, which is four. The point is three, four. It sits exactly one third of the way from A on the grid."
+]
+},
+{
+"id": "s7",
+"segments": [
+"Now the reverse question. SSLC twenty twenty-three, three marks, which is textbook example seven. In what ratio does the point minus four, six divide the line segment joining A minus six, ten and B three, minus eight?",
+"Use the ratio k to one. Then the x-coordinate is three k minus six, over k plus one. Set it equal to minus four.",
+"Minus four k minus four equals three k minus six. So seven k equals two, and k is two sevenths. The ratio is two to seven.",
+"Always check with y. Minus eight k plus ten, over k plus one, with k equal to two sevenths, gives fifty-four sevenths over nine sevenths, which is six. It matches."
+]
+},
+{
+"id": "s8",
+"segments": [
+"Textbook example eight. Find the points of trisection of the segment joining A two, minus two and B minus seven, four.",
+"Trisection means three equal parts. The first point P divides A B in the ratio one to two. P is minus seven plus four over three, and four minus four over three. That is minus one, zero.",
+"The second point Q divides A B in the ratio two to one. Q is minus fourteen plus two over three, and eight minus two over three. That is minus four, two."
+]
+},
+{
+"id": "s9",
+"segments": [
+"Textbook example nine. Find the ratio in which the y-axis divides the segment joining five, minus six and minus one, minus four.",
+"Any point on the y-axis has x-coordinate zero. Using the ratio k to one, the x-coordinate is minus k plus five, over k plus one. Set it to zero, so k is five. The ratio is five to one.",
+"Put k equal to five into the y-coordinate: minus twenty minus six, over six, which is minus thirteen over three. The point is zero, minus thirteen over three."
+]
+},
+{
+"id": "s10",
+"segments": [
+"To sum up. The section formula: m one x two plus m two x one, over m one plus m two, and the same for y. To find a ratio, use k to one, solve with one coordinate, and check with the other. On the y-axis, x is zero. On the x-axis, y is zero.",
+"Practise exercise seven point two with the questions on screen. Answers are in the source sheet.",
+"Next video: the mid-point formula, and the mixed problems built on it."
+]
+}
+]

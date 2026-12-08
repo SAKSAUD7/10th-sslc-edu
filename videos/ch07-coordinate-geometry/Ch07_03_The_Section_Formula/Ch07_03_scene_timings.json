@@ -1,0 +1,202 @@
+{
+ "s1": {
+  "dur": 25.95,
+  "marks": [
+   [
+    "A telephone company wants a relay tower on the straight road between town A and town B, so that the tower is twice as far from B as from A. Where exactly should it go?",
+    0.0,
+    10.5
+   ],
+   [
+    "That question needs the section formula. It has appeared in seven of the last twelve papers, and two of its questions came back almost word for word in later years.",
+    10.8,
+    9.9
+   ],
+   [
+    "Chapter seven, Coordinate Geometry. Video three: the section formula.",
+    20.99,
+    4.65
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 22.1,
+  "marks": [
+   [
+    "P divides the segment A B internally in the ratio m one to m two when P lies between A and B, and P A to P B is m one to m two.",
+    0.0,
+    9.71
+   ],
+   [
+    "For example, the ratio one to two cuts the segment into three equal parts and places P at the first mark from A. The ratio three to one places P three quarters of the way along.",
+    10.01,
+    11.8
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 34.31,
+  "marks": [
+   [
+    "Here is where the formula comes from. Draw horizontal and vertical lines through A, P and B. The two small right triangles are similar, by A A.",
+    0.0,
+    9.9
+   ],
+   [
+    "So x minus x one over x two minus x equals m one over m two. Solve for x, and you get x equals m one x two plus m two x one, over m one plus m two.",
+    10.2,
+    12.74
+   ],
+   [
+    "The y-coordinate works the same way. This is the section formula. Notice the cross pattern: m one multiplies the second point, and m two multiplies the first.",
+    23.23,
+    10.77
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 36.1,
+  "marks": [
+   [
+    "SSLC twenty nineteen, and again SSLC twenty twenty-four. It is also textbook example six. Find the coordinates of the point which divides the line segment joining four, minus three and eight, five in the ratio three to one internally.",
+    0.0,
+    16.38
+   ],
+   [
+    "m one is three and m two is one. x is three times eight plus one times four, over four. Twenty-four plus four is twenty-eight, over four, seven.",
+    16.68,
+    9.94
+   ],
+   [
+    "y is three times five plus one times minus three, over four. Fifteen minus three is twelve, over four, three. The point is seven, three.",
+    26.93,
+    8.87
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 35.16,
+  "marks": [
+   [
+    "SSLC twenty twenty-two and SSLC twenty twenty-five, three marks each, the same question. It is exercise seven point two, question one. Find the point that divides the join of minus one, seven and four, minus three in the ratio two to three.",
+    0.0,
+    17.32
+   ],
+   [
+    "x is two times four plus three times minus one, over five. Eight minus three is five, over five, one.",
+    17.62,
+    7.13
+   ],
+   [
+    "y is two times minus three plus three times seven, over five. Minus six plus twenty-one is fifteen, over five, three. The point is one, three.",
+    25.05,
+    9.81
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 41.84,
+  "marks": [
+   [
+    "SSLC twenty twenty, two marks. The point dividing the join of one, six and four, three in the ratio one to two. x is four plus two, over three, which is two. y is three plus twelve, over three, which is five. The point is two, five.",
+    0.0,
+    16.17
+   ],
+   [
+    "SSLC twenty twenty-six gave the points on a graph. Read them first: A is two, five and B is five, two. Divide A B in the ratio one to two.",
+    16.47,
+    10.15
+   ],
+   [
+    "x is one times five plus two times two, over three, which is three. y is one times two plus two times five, over three, which is four. The point is three, four. It sits exactly one third of the way from A on the grid.",
+    26.93,
+    14.61
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 45.45,
+  "marks": [
+   [
+    "Now the reverse question. SSLC twenty twenty-three, three marks, which is textbook example seven. In what ratio does the point minus four, six divide the line segment joining A minus six, ten and B three, minus eight?",
+    0.0,
+    15.04
+   ],
+   [
+    "Use the ratio k to one. Then the x-coordinate is three k minus six, over k plus one. Set it equal to minus four.",
+    15.34,
+    8.55
+   ],
+   [
+    "Minus four k minus four equals three k minus six. So seven k equals two, and k is two sevenths. The ratio is two to seven.",
+    24.19,
+    9.26
+   ],
+   [
+    "Always check with y. Minus eight k plus ten, over k plus one, with k equal to two sevenths, gives fifty-four sevenths over nine sevenths, which is six. It matches.",
+    33.75,
+    11.39
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 32.54,
+  "marks": [
+   [
+    "Textbook example eight. Find the points of trisection of the segment joining A two, minus two and B minus seven, four.",
+    0.0,
+    7.7
+   ],
+   [
+    "Trisection means three equal parts. The first point P divides A B in the ratio one to two. P is minus seven plus four over three, and four minus four over three. That is minus one, zero.",
+    8.0,
+    13.48
+   ],
+   [
+    "The second point Q divides A B in the ratio two to one. Q is minus fourteen plus two over three, and eight minus two over three. That is minus four, two.",
+    21.78,
+    10.45
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 35.33,
+  "marks": [
+   [
+    "Textbook example nine. Find the ratio in which the y-axis divides the segment joining five, minus six and minus one, minus four.",
+    0.0,
+    9.0
+   ],
+   [
+    "Any point on the y-axis has x-coordinate zero. Using the ratio k to one, the x-coordinate is minus k plus five, over k plus one. Set it to zero, so k is five. The ratio is five to one.",
+    9.3,
+    14.42
+   ],
+   [
+    "Put k equal to five into the y-coordinate: minus twenty minus six, over six, which is minus thirteen over three. The point is zero, minus thirteen over three.",
+    24.02,
+    11.01
+   ]
+  ]
+ },
+ "s10": {
+  "dur": 29.08,
+  "marks": [
+   [
+    "To sum up. The section formula: m one x two plus m two x one, over m one plus m two, and the same for y. To find a ratio, use k to one, solve with one coordinate, and check with the other. On the y-axis, x is zero. On the x-axis, y is zero.",
+    0.0,
+    18.22
+   ],
+   [
+    "Practise exercise seven point two with the questions on screen. Answers are in the source sheet.",
+    18.52,
+    5.76
+   ],
+   [
+    "Next video: the mid-point formula, and the mixed problems built on it.",
+    24.58,
+    4.2
+   ]
+  ]
+ }
+}

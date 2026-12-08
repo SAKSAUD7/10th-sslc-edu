@@ -1,0 +1,57 @@
+[
+{"id":"s1","segments":[
+"Here's the big one. A word problem on quadratic equations has come in ten of the last twelve board papers, usually for three marks. This video covers the ones about shapes: rectangles, triangles and squares.",
+"Every one of them goes in three steps. One, draw the figure and call the unknown side x. Two, use the area, perimeter or Pythagoras to make an equation. Three, solve it, reject a negative length, and answer in words with units.",
+"Chapter four, Quadratic Equations. Video five: word problems on areas and shapes."]},
+{"id":"s2","segments":[
+"SSLC twenty nineteen. The length of a rectangular field is three times its breadth. If the area is one hundred forty-seven square metres, find its length and breadth.",
+"Let the breadth be x. Then the length is three x. Area is length times breadth, so three x times x equals one hundred forty-seven.",
+"Three x squared equals one forty-seven, so x squared equals forty-nine. x is seven or minus seven. A length can't be negative, so x is seven.",
+"The breadth is seven metres, and the length is twenty-one metres."]},
+{"id":"s3","segments":[
+"SSLC twenty fifteen. The length of a rectangular playground is two metres more than its breadth. The area is one hundred ninety-five square metres. Find the length and breadth.",
+"Breadth x, length x plus two. x times x plus two equals one ninety-five. So x squared plus two x minus one ninety-five equals zero.",
+"Multiply to minus one ninety-five, add to two. Fifteen and minus thirteen. So x plus fifteen, times x minus thirteen. x is thirteen.",
+"The breadth is thirteen metres, and the length is fifteen metres."]},
+{"id":"s4","segments":[
+"SSLC twenty twenty-five, three marks. The difference between the altitude and base of a right-angled triangle is five centimetres. Its area is one hundred fifty square centimetres. Find the base and altitude.",
+"Let the base be x. The altitude is x plus five. The area of a triangle is half base times height. So half of x times x plus five equals one hundred fifty.",
+"Multiply both sides by two. x squared plus five x equals three hundred. So x squared plus five x minus three hundred equals zero.",
+"Multiply to minus three hundred, add to five. Twenty and minus fifteen. x plus twenty, times x minus fifteen. x is fifteen.",
+"The base is fifteen centimetres, and the altitude is twenty centimetres. Check: half of fifteen times twenty is one fifty."]},
+{"id":"s5","segments":[
+"Right triangles often need Pythagoras. SSLC twenty twenty-two. It's also Exercise four point two, question five. The hypotenuse is thirteen centimetres, and one side is seven centimetres more than the other. Find the sides.",
+"Let the shorter side be x. The other is x plus seven. By Pythagoras, x squared plus x plus seven squared equals thirteen squared.",
+"Two x squared plus fourteen x plus forty-nine equals one sixty-nine. Divide by two: x squared plus seven x minus sixty equals zero. That's x plus twelve, times x minus five.",
+"x is five. The sides are five centimetres and twelve centimetres. And five, twelve, thirteen is a famous Pythagorean triple."]},
+{"id":"s6","segments":[
+"The other choice in twenty twenty-two. The diagonal of a rectangular field is sixty metres more than its shorter side. The longer side is thirty metres more than the shorter side. Find the sides.",
+"Shorter side x. Longer side x plus thirty. Diagonal x plus sixty. The diagonal makes a right triangle with the two sides.",
+"So x squared plus x plus thirty squared equals x plus sixty squared. Expanding, two x squared plus sixty x plus nine hundred equals x squared plus one twenty x plus three thousand six hundred.",
+"Bring everything to one side. x squared minus sixty x minus two thousand seven hundred equals zero. Multiply to minus twenty-seven hundred, add to minus sixty. Minus ninety and thirty. So x is ninety.",
+"The sides are ninety metres and one hundred twenty metres. The diagonal is one fifty."]},
+{"id":"s7","segments":[
+"The latest, SSLC twenty twenty-six. The perimeter of square A B C D is twelve metres less than the perimeter of square P Q R S. The sum of their areas is one hundred seventeen square metres. Find the ratio of the areas.",
+"If the perimeter is twelve less, each side is three less, because a square has four sides. So let the side of A B C D be x, and the side of P Q R S be x plus three.",
+"The areas add up. x squared plus x plus three squared equals one seventeen. That gives two x squared plus six x minus one hundred eight equals zero, or x squared plus three x minus fifty-four equals zero.",
+"Nine and minus six. x plus nine, times x minus six. So x is six, and the other side is nine.",
+"The areas are thirty-six and eighty-one. The ratio is thirty-six to eighty-one, which is four to nine."]},
+{"id":"s8","segments":[
+"One from Model Paper three. A farmer wants a rectangular garden of one hundred square metres. He has only thirty metres of barbed wire, and his house wall forms the fourth side.",
+"Let the breadth be b. The wire covers two breadths and one length, so the length is thirty minus two b. Area: b times thirty minus two b equals one hundred.",
+"That gives two b squared minus thirty b plus one hundred equals zero, or b squared minus fifteen b plus fifty equals zero. b minus five, times b minus ten.",
+"Here both roots are positive, so both work. Breadth five, length twenty. Or breadth ten, length ten. Always check if both answers make sense."]},
+{"id":"s9","segments":[
+"Your turn. Pause and try these.",
+"One. Can a rectangular mango grove have its length twice its breadth, and area eight hundred square metres?",
+"Two. The sum of the areas of two squares is six hundred forty square metres, and their perimeters differ by sixty-four metres. Find the sides.",
+"Three. The base of a triangle is four centimetres more than twice its height. Its area is forty-eight. Find the base and height.",
+"Four. A rectangular field has area sixty and perimeter thirty-two. Find its sides.",
+"Five. A plot has area five hundred twenty-eight square metres, and its length is one more than twice its breadth. Find its sides."]},
+{"id":"s10","segments":[
+"Let's recap.",
+"Draw the figure and name the shorter side x.",
+"Use area, or Pythagoras for right triangles and diagonals.",
+"Reject negative lengths. If both roots are positive, check if both answers work.",
+"Next video: word problems on numbers, ages, speed and money."]}
+]

@@ -8,7 +8,7 @@ Karnataka SSLC 2027, Mathematics 81-E, 2026-27 textbook Part 2, Chapter 8. Appea
 | 02 | Finding All Ratios from One (4:08) | done |
 | 03 | Ratios of 0°, 30°, 45°, 60° and 90° (4:52) | done |
 | 04 | Evaluating Expressions with Standard Angles (3:48) | done |
-| 05 | Trigonometric Identities | planned |
+| 05 | Trigonometric Identities (4:57) | done |
 | 06 | Proving Identities: 3-mark Questions | planned |
 
 Each folder has the 1080p video, a teacher source sheet with verified references, the narration, scene timings, a contact sheet and the Manim source.

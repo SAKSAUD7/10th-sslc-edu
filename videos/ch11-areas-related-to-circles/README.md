@@ -6,7 +6,7 @@ Karnataka SSLC Class 10 Maths (81E, 2026–27 book). Each folder holds the mp4, 
 |---|---|---|
 | 01 | Sectors and Arc Length | done |
 | 02 | Area of a Segment | done |
-| 03 | Fans, Clocks and Other Sectors | in progress |
+| 03 | Fans, Clocks and Other Sectors | done |
 | 04 | Shaded Regions: Board Questions Solved | done |
 
 Board data comes from 12 verified main papers (2015–2026). It is past evidence, not a prediction.

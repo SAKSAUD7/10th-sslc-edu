@@ -70,6 +70,7 @@ const kinds = Object.entries(c.blueprint as Record<string, number>).map(([m, n])
         ))}
       </div>
       <p class="muted small">Past evidence, not a prediction. 2021 was a 40-mark paper.</p>
+      {c.videos.some((v: any) => v.board.length) && <a class="blink" href={`/maths/board-questions/#ch${c.n}`}>See the {new Set(c.videos.flatMap((v: any) => v.board.map((b: any) => `${b.year}-${b.q}`))).size} board questions from this chapter, solved →</a>}
     </div>
   </section>
 
@@ -102,6 +103,7 @@ const kinds = Object.entries(c.blueprint as Record<string, number>).map(([m, n])
   .secs { margin: 0; padding-left: 22px; display: grid; gap: 8px; }
   .secs li::marker { color: hsl(var(--h, 190) 90% 70%); font-weight: 700; }
   .small { font-size: 14px; }
+  .blink { color: var(--teal); font-weight: 700; }
   .bars { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 6px; height: 170px; align-items: end; }
   .bar { display: grid; grid-template-rows: auto 1fr auto; height: 100%; text-align: center; gap: 4px; }
   .bv { font: 700 12.5px var(--body); color: var(--muted); }

@@ -133,7 +133,7 @@ html.lg .glass[data-liquid] { -webkit-backdrop-filter: none; }
 .nav a.l, .nav button.l { padding: 10px 14px; border-radius: 999px; font-weight: 600; font-size: 15px; color: var(--muted); background: none; border: 0; transition: color .2s, background .2s; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; }
 .nav a.l:hover, .nav button.l:hover, .nav a.l[aria-current] { color: var(--text); background: rgb(255 255 255 / 0.08); }
 .kbd { font: 600 12px var(--body); color: var(--dim); border: 1px solid var(--line); padding: 2px 6px; border-radius: 6px; }
-@media (max-width: 640px) { .logo small, .nav .hide-sm, .kbd { display: none; } }
+@media (max-width: 640px) { .logo small, .nav .hide-sm, .kbd { display: none; } .nav a.l, .nav button.l { padding: 10px 11px; font-size: 14.5px; } }
 
 /* ---------- Buttons & chips ---------- */
 .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 50px; padding: 0 24px; border-radius: 999px; font-weight: 700; font-size: 16px; border: 0; transition: transform .35s var(--spring), box-shadow .3s; }

@@ -66,9 +66,32 @@ function transcript(dir, id) {
   return paras;
 }
 
+// Board questions solved in a video, read from the notes' tables (| Paper | Q | Marks | Question | Answer |).
+function boardQuestions(md) {
+  const out = [];
+  const lines = md.split('\n');
+  const cells = (l) => l.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim().replace(/\*\*|`/g, ''));
+  for (let i = 0; i < lines.length - 2; i++) {
+    if (!lines[i].trim().startsWith('|') || !/^\s*\|[\s:|-]+\|\s*$/.test(lines[i + 1])) continue;
+    const head = cells(lines[i]).map((h) => h.toLowerCase());
+    const col = (re) => head.findIndex((h) => re.test(h));
+    const P = col(/^paper/), Q = col(/^q$/), M = col(/^marks/);
+    if (P < 0 || Q < 0 || M < 0) continue;
+    const T = col(/^(question|pair|wording|asked)/), A = col(/^answer/);
+    for (let j = i + 2; j < lines.length && lines[j].trim().startsWith('|'); j++) {
+      const r = cells(lines[j]);
+      const paper = r[P] || '';
+      const year = +((/\b(20(?:1[5-9]|2\d))\b/.exec(paper) || [])[1] || 0);
+      if (!year || /model|lba|bank/i.test(paper)) continue;
+      out.push({ paper, year, q: r[Q] || '', marks: +((/\d/.exec(r[M] || '') || [])[0] || 0), question: T >= 0 ? r[T] || '' : '', answer: A >= 0 ? r[A] || '' : '' });
+    }
+  }
+  return out;
+}
+
 function notesFor(dir, id) {
   const f = ls(dir).find((e) => e.isFile() && /(_notes|_source_sheet)\.md$/i.test(e.name));
-  if (!f) return { title: null, html: null, file: null };
+  if (!f) return { title: null, html: null, file: null, board: [] };
   let md = read(path.join(dir, f.name));
   const h1 = /^#\s+(.+)$/m.exec(md);
   const title = h1 ? h1[1].split('·').pop().trim() : null;
@@ -80,7 +103,7 @@ function notesFor(dir, id) {
   const practice = parts.filter(isPractice).join('\n');
   const rest = parts.filter((p) => !isPractice(p)).join('\n');
   return {
-    title, runtime, file: f.name,
+    title, runtime, file: f.name, board: boardQuestions(md),
     html: marked.parse(rest),
     practiceHtml: practice ? marked.parse(practice) : null,
   };
@@ -144,6 +167,7 @@ for (const root of roots) {
         notesUrl: notes.file ? `https://github.com/${REPO}/blob/main/videos/${chDir.name}/${vDir.name}/${notes.file}` : null,
         codeUrl: `https://github.com/${REPO}/tree/main/videos/${chDir.name}/${vDir.name}/source`,
         transcript: transcript(dir, id),
+        board: notes.board,
       });
     }
   }

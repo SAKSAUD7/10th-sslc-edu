@@ -6,7 +6,7 @@ Karnataka SSLC 2027, Mathematics 81-E, 2026-27 textbook Part 1, Chapter 6. Appea
 |---|---|---|
 | 01 | Similar Figures and the Basic Proportionality Theorem (8:23) | done |
 | 02 | Proof of the Basic Proportionality Theorem (5:05) | done |
-| 03 | Similarity Criteria: AA, SSS, SAS | planned |
+| 03 | Similarity Criteria: AA, SSS, SAS (8:23) | done |
 | 04 | Proofs of AAA and SAS Similarity | planned |
 | 05 | Proving Triangles Similar: 3-mark Questions | planned |
 

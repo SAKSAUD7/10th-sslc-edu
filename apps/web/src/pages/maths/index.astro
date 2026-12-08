@@ -1,0 +1,88 @@
+---
+import Base from '../../layouts/Base.astro';
+import ChapterCard from '../../components/ChapterCard.astro';
+import { catalog, chapters, hue, chapterUrl } from '../../lib/catalog';
+const years = catalog.subject.years;
+const max = 9;
+const p1 = chapters.filter((c) => c.part === 1);
+const p2 = chapters.filter((c) => c.part === 2);
+const top = [...chapters].sort((a, b) => b.marks - a.marks).slice(0, 3);
+---
+<Base title="Mathematics" active="maths" search="The Mathematics subject page of ACE, a free Karnataka SSLC Class 10 video course. It lists all 14 chapters of the 81-E textbook as glass cards with animated diagrams, and a heatmap of marks per chapter in board papers from 2015 to 2026.">
+  <section class="wrap head">
+    <a class="crumb rv" href="/">ACE</a>
+    <h1 class="rv" style="--d:.05s">Mathematics</h1>
+    <p class="lede rv" style="--d:.1s">The 2026–27 Karnataka SSLC textbook (81-E), all 14 chapters in order. The paper is 80 marks. {catalog.stats.videos} lessons are ready, and chapters without videos are marked as coming soon.</p>
+    <div class="facts rv" style="--d:.15s">
+      <span class="chip">Part 1 · Chapters 1–7</span><span class="chip">Part 2 · Chapters 8–14</span><span class="chip amber">Biggest: {top.map((c) => `${c.short} ${c.marks}`).join(' · ')} marks</span>
+    </div>
+  </section>
+
+  <section class="wrap part">
+    <h2 class="rv">Part 1</h2>
+    <div class="grid">{p1.map((c, i) => <ChapterCard c={c} i={i} />)}</div>
+  </section>
+  <section class="wrap part">
+    <h2 class="rv">Part 2</h2>
+    <div class="grid">{p2.map((c, i) => <ChapterCard c={c} i={i} />)}</div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="section-head rv">
+        <span class="kicker">Where the marks are</span>
+        <h2>Triangles, AP and linear equations carry the most marks</h2>
+        <p class="lede">{catalog.subject.yearsNote} The right-hand column is the 2026–27 blueprint.</p>
+      </div>
+      <div class="heat glass rv" data-liquid data-bezel="18">
+        <div class="heat-scroll">
+          <table>
+            <thead><tr><th scope="col">Chapter</th>{years.map((y) => <th scope="col">{String(y).slice(2)}<span class="sr">{y}</span></th>)}<th scope="col" class="bp">2026–27</th></tr></thead>
+            <tbody>
+              {chapters.map((c) => (
+                <tr>
+                  <th scope="row"><a href={chapterUrl(c)}><span class="hn" style={`--h:${hue(c.n)}`}>{c.n}</span>{c.short}</a></th>
+                  {c.byYear.map((m, i) => (
+                    <td style={`--a:${(m / max).toFixed(2)}`} class={m ? (m / max >= 0.6 ? 'hi' : '') : 'zero'} title={`${c.title}, ${years[i]}: ${m} marks`}>{m || '·'}</td>
+                  ))}
+                  <td class="bp"><b>{c.marks}</b></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="heat-note muted">Marks from main questions only (OR choices left out). 2021 was a 40-mark OMR paper. Source: ACE research database of 12 verified board papers.</p>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .head { padding-top: 150px; display: grid; gap: 18px; justify-items: start; }
+  .crumb { color: var(--muted); font-weight: 600; }
+  .crumb::after { content: ' /'; color: var(--dim); }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px; }
+  .part { padding-top: 56px; }
+  .part h2 { font-size: 26px; margin-bottom: 18px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 18px; }
+
+  .heat { padding: 8px; }
+  .heat-scroll { overflow-x: auto; }
+  table { border-collapse: separate; border-spacing: 3px; width: 100%; font-size: 14px; }
+  th, td { padding: 0; }
+  thead th { color: var(--dim); font-weight: 600; font-size: 12.5px; padding: 8px 2px; text-align: center; }
+  thead th:first-child { text-align: left; padding-left: 10px; }
+  tbody th { text-align: left; font-weight: 600; white-space: nowrap; padding-right: 12px; }
+  tbody th a { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 10px; }
+  tbody th a:hover { background: rgb(255 255 255 / .06); }
+  .hn { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; font: 800 12px var(--display); background: hsl(var(--h) 90% 60% / .18); color: hsl(var(--h) 95% 75%); flex: none; }
+  td { text-align: center; min-width: 38px; height: 38px; border-radius: 9px; font-weight: 600; font-variant-numeric: tabular-nums;
+       background: rgb(47 230 200 / calc(var(--a) * .85)); color: #eef7ff; transition: transform .2s; }
+  td:hover { transform: scale(1.12); outline: 2px solid rgb(255 255 255 / .6); }
+  td.hi { color: #03201b; }
+  td.zero { background: rgb(255 255 255 / .03); color: var(--dim); }
+  td.bp, th.bp { background: none; color: var(--amber); padding-left: 10px; min-width: 64px; }
+  td.bp b { font: 800 17px var(--display); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .heat-note { font-size: 13.5px; padding: 12px 12px 8px; }
+</style>

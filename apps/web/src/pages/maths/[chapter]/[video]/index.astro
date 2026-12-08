@@ -1,0 +1,236 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import { chapters, hue, clock, chapterUrl, videoUrl, type Chapter } from '../../../../lib/catalog';
+
+export function getStaticPaths() {
+  return chapters.flatMap((c) => c.videos.map((v, i) => ({ params: { chapter: c.path, video: v.slug }, props: { c, i } })));
+}
+const { c, i } = Astro.props as { c: Chapter; i: number };
+const v = c.videos[i];
+const prev = c.videos[i - 1];
+const next = c.videos[i + 1];
+const h = hue(c.n);
+const tbl = (html?: string | null) => (html || '').replace(/<table>/g, '<div class="tbl"><table>').replace(/<\/table>/g, '</table></div>');
+const tabs = [
+  v.practiceHtml && { id: 'practice', label: 'Practice & answers' },
+  v.notesHtml && { id: 'notes', label: 'Lesson notes & sources' },
+  v.transcript.length && { id: 'transcript', label: 'Transcript' },
+].filter(Boolean) as { id: string; label: string }[];
+---
+<Base title={v.title} active="maths" description={`${v.title}: Chapter ${c.n} ${c.title}, video ${v.n}. Free ACE lesson for Karnataka SSLC Class 10 Maths with board questions solved.`}
+  search={`A video lesson page of ACE, a Karnataka SSLC Class 10 Maths course: chapter ${c.n} ${c.title}, video ${v.n}. It plays the animated lesson and shows the practice answers, lesson notes with sources, and the chapter's other videos.`}>
+  <section class="wrap watch" style={`--h:${h}`}>
+    <nav class="crumbs"><a href="/">ACE</a><a href="/maths/">Maths</a><a href={chapterUrl(c)}>Ch {c.n} {c.short}</a></nav>
+
+    <div class="layout">
+      <div class="main">
+        <div class="frame glass" data-liquid data-bezel="22" data-blur="8">
+          <div class="player" data-player data-id={v.id} data-duration={v.duration}>
+            <video controls playsinline preload="metadata" poster={`/${v.poster}`} transition:name={`poster-${v.id}`} data-src={v.src} data-hd={v.srcHd}>
+              <source src={v.src} type="video/mp4" />
+              {v.srcHd !== v.src && <source src={v.srcHd} type="video/mp4" />}
+              Your browser can't play this video. <a href={v.srcHd}>Open the video file</a>.
+            </video>
+            <button class="bigplay" type="button" aria-label="Play video"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+          </div>
+        </div>
+
+        <div class="bar">
+          <div class="speed" role="group" aria-label="Playback speed">
+            {[0.75, 1, 1.25, 1.5, 2].map((r) => <button type="button" data-rate={r} aria-pressed={r === 1 ? 'true' : 'false'}>{r}×</button>)}
+          </div>
+          {v.srcHd !== v.src && <div class="qual" role="group" aria-label="Quality">
+            <button type="button" data-q="sd" aria-pressed="true">720p</button>
+            <button type="button" data-q="hd" aria-pressed="false">1080p HD</button>
+          </div>}
+          <span class="hint muted">Space play · ← → 10 s · F full screen</span>
+        </div>
+
+        <header class="vhead">
+          <span class="vk">Chapter {c.n} · Video {v.n} of {c.videos.length}{v.duration ? ` · ${clock(v.duration)}` : ''}</span>
+          <h1>{v.title}</h1>
+        </header>
+
+        {tabs.length > 0 && (
+          <div class="tabs" data-tabs>
+            <div class="tablist glass" role="tablist" aria-label="About this lesson">
+              {tabs.map((t, k) => <button role="tab" type="button" id={`tab-${t.id}`} aria-controls={`panel-${t.id}`} aria-selected={k === 0 ? 'true' : 'false'} tabindex={k === 0 ? 0 : -1}>{t.label}</button>)}
+              <span class="ink" aria-hidden="true"></span>
+            </div>
+            {v.practiceHtml && <div class="panel glass prose" role="tabpanel" id="panel-practice" aria-labelledby="tab-practice" set:html={tbl(v.practiceHtml)} />}
+            {v.notesHtml && <div class="panel glass prose" role="tabpanel" id="panel-notes" aria-labelledby="tab-notes" hidden>
+              <Fragment set:html={tbl(v.notesHtml)} />
+              <p class="src"><a href={v.notesUrl}>Notes file on GitHub</a> · <a href={v.codeUrl}>Animation source code</a></p>
+            </div>}
+            {v.transcript.length > 0 && <div class="panel glass prose transcript" role="tabpanel" id="panel-transcript" aria-labelledby="tab-transcript" hidden>
+              {v.transcript.map((p) => <p>{p}</p>)}
+            </div>}
+          </div>
+        )}
+      </div>
+
+      <aside class="side">
+        <div class="playlist glass" data-liquid data-bezel="18">
+          <div class="pl-head"><b>{c.title}</b><span class="muted">{c.videos.length} videos</span></div>
+          <ol>
+            {c.videos.map((x) => (
+              <li><a href={videoUrl(c, x)} aria-current={x.id === v.id ? 'page' : undefined} data-watch={x.id}>
+                <span class="pl-thumb"><img src={`/${x.poster}`} alt="" loading="lazy" width="160" height="90" /><span class="wtrack"><span class="wbar"></span></span></span>
+                <span class="pl-t"><small>Video {x.n}{x.duration ? ` · ${clock(x.duration)}` : ''}</small>{x.title}</span>
+                <span class="pl-tick" aria-label="Watched">✓</span>
+              </a></li>
+            ))}
+            {c.upcoming.map((u) => <li class="pl-up"><span>Video {u.n} · {u.title}</span><em>{u.status === 'in-progress' ? 'being made' : 'planned'}</em></li>)}
+          </ol>
+        </div>
+        <div class="pn">
+          {prev && <a class="glass pn-a" href={videoUrl(c, prev)}><small>← Previous</small>{prev.title}</a>}
+          {next ? <a class="glass pn-a nx" href={videoUrl(c, next)}><small>Up next →</small>{next.title}</a>
+                : (() => { const nc = chapters.find((x) => x.n > c.n && x.videos.length); return nc ? <a class="glass pn-a nx" href={chapterUrl(nc)}><small>Next chapter →</small>Ch {nc.n} {nc.title}</a> : null; })()}
+        </div>
+      </aside>
+    </div>
+  </section>
+</Base>
+
+<script>
+  function initPlayer() {
+    const root = document.querySelector<HTMLElement>('[data-player]');
+    if (!root || root.dataset.ready) return;
+    root.dataset.ready = '1';
+    const video = root.querySelector('video')!;
+    const big = root.querySelector<HTMLButtonElement>('.bigplay')!;
+    const id = root.dataset.id!;
+    const store = (window as any).aceStore;
+    const saved = store?.get()[id];
+
+    const save = (extra: Record<string, unknown> = {}) => {
+      if (!store) return;
+      const all = store.get();
+      const prevDone = all[id]?.done;
+      all[id] = { t: Math.floor(video.currentTime), d: Math.floor(video.duration || Number(root.dataset.duration) || 0), at: Date.now(), done: prevDone, ...extra };
+      store.set(all);
+    };
+    video.addEventListener('loadedmetadata', () => {
+      if (saved && !saved.done && saved.t > 15 && saved.t < video.duration - 20) video.currentTime = saved.t;
+    }, { once: true });
+    let last = 0;
+    video.addEventListener('timeupdate', () => {
+      if (Math.abs(video.currentTime - last) < 5) return;
+      last = video.currentTime;
+      save(video.duration && video.currentTime / video.duration > 0.9 ? { done: true } : {});
+    });
+    video.addEventListener('ended', () => save({ done: true }));
+    video.addEventListener('play', () => root.classList.add('playing'));
+    video.addEventListener('pause', () => root.classList.remove('playing'));
+    big.addEventListener('click', () => video.play().catch(() => {}));
+
+    document.querySelectorAll<HTMLButtonElement>('[data-rate]').forEach((b) => b.addEventListener('click', () => {
+      video.playbackRate = Number(b.dataset.rate);
+      document.querySelectorAll('[data-rate]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    }));
+    document.querySelectorAll<HTMLButtonElement>('[data-q]').forEach((b) => b.addEventListener('click', () => {
+      const hd = b.dataset.q === 'hd';
+      const t = video.currentTime, playing = !video.paused, rate = video.playbackRate;
+      video.src = hd ? video.dataset.hd! : video.dataset.src!;
+      video.addEventListener('loadedmetadata', () => { video.currentTime = t; video.playbackRate = rate; if (playing) video.play().catch(() => {}); }, { once: true });
+      document.querySelectorAll('[data-q]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    }));
+    // If the 720p copy isn't on the release yet, the <source> fallback plays the original.
+
+    const onKey = (e: KeyboardEvent) => {
+      if (!document.contains(video)) { document.removeEventListener('keydown', onKey); return; }
+      const t = e.target as HTMLElement;
+      if (/INPUT|TEXTAREA|SELECT|BUTTON/.test(t.tagName) || document.querySelector('dialog[open]')) return;
+      if (e.key === ' ' || e.key === 'k') { e.preventDefault(); video.paused ? video.play().catch(() => {}) : video.pause(); }
+      else if (e.key === 'ArrowRight' || e.key === 'l') { video.currentTime = Math.min(video.duration, video.currentTime + 10); }
+      else if (e.key === 'ArrowLeft' || e.key === 'j') { video.currentTime = Math.max(0, video.currentTime - 10); }
+      else if (e.key === 'f') { document.fullscreenElement ? document.exitFullscreen() : video.requestFullscreen?.().catch(() => {}); }
+    };
+    document.addEventListener('keydown', onKey);
+
+    // Tabs with a sliding glass indicator.
+    const tabs = document.querySelector<HTMLElement>('[data-tabs]');
+    if (tabs) {
+      const btns = [...tabs.querySelectorAll<HTMLButtonElement>('[role=tab]')];
+      const ink = tabs.querySelector<HTMLElement>('.ink')!;
+      const place = (b: HTMLElement) => { ink.style.width = `${b.offsetWidth}px`; ink.style.transform = `translateX(${b.offsetLeft}px)`; };
+      const select = (b: HTMLButtonElement) => {
+        btns.forEach((x) => { const on = x === b; x.setAttribute('aria-selected', String(on)); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')!)!.hidden = !on; });
+        place(b);
+      };
+      btns.forEach((b, k) => {
+        b.addEventListener('click', () => select(b));
+        b.addEventListener('keydown', (e) => {
+          const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (d) { const n = btns[(k + d + btns.length) % btns.length]; n.focus(); select(n); }
+        });
+      });
+      requestAnimationFrame(() => place(btns[0]));
+      addEventListener('resize', () => { const s = btns.find((x) => x.getAttribute('aria-selected') === 'true'); if (s) place(s); });
+    }
+  }
+  document.addEventListener('astro:page-load', initPlayer);
+</script>
+
+<style>
+  .watch { padding-top: 112px; padding-bottom: 80px; }
+  .crumbs { display: flex; flex-wrap: wrap; gap: 8px; color: var(--muted); font-weight: 600; margin-bottom: 16px; font-size: 15px; }
+  .crumbs a::after { content: ' /'; color: var(--dim); }
+  .crumbs a:last-child::after { content: ''; }
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 26px; align-items: start; }
+  @media (max-width: 1040px) { .layout { grid-template-columns: 1fr; } }
+
+  .frame { padding: 10px; border-radius: 28px; box-shadow: 0 40px 100px -30px hsl(var(--h) 90% 45% / .55), inset 0 1px 0 rgb(255 255 255 / .3); }
+  .player { position: relative; border-radius: 19px; overflow: hidden; background: #000; aspect-ratio: 16 / 9; }
+  .player video { width: 100%; height: 100%; background: #000; }
+  .bigplay { position: absolute; inset: 0; margin: auto; width: 88px; height: 88px; border-radius: 50%; border: 0; display: grid; place-items: center; color: #fff; padding-left: 6px;
+    background: rgb(255 255 255 / .16); backdrop-filter: blur(12px) saturate(170%); -webkit-backdrop-filter: blur(12px) saturate(170%);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / .55), inset 0 0 0 1px rgb(255 255 255 / .18), 0 20px 50px rgb(0 0 0 / .45); transition: transform .4s var(--spring), opacity .3s; }
+  .bigplay:hover { transform: scale(1.08); }
+  :global(.player.playing) .bigplay, :global(.player[data-started]) .bigplay { opacity: 0; pointer-events: none; }
+
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 16px 0 6px; }
+  .speed, .qual { display: flex; gap: 2px; padding: 4px; border-radius: 999px; background: rgb(255 255 255 / .05); border: 1px solid var(--line); }
+  .bar button { border: 0; background: none; padding: 8px 12px; min-height: 40px; border-radius: 999px; font-weight: 600; font-size: 14px; color: var(--muted); transition: background .25s, color .25s; }
+  .bar button[aria-pressed='true'] { background: rgb(255 255 255 / .14); color: var(--text); box-shadow: inset 0 1px 0 rgb(255 255 255 / .25); }
+  .hint { font-size: 13px; margin-left: auto; }
+  @media (max-width: 700px) { .hint { display: none; } }
+
+  .vhead { display: grid; gap: 8px; margin: 22px 0 26px; }
+  .vk { font-weight: 600; color: hsl(var(--h) 90% 72%); font-size: 15px; }
+  .vhead h1 { font-size: clamp(30px, 4vw, 48px); }
+
+  .tablist { position: relative; display: flex; gap: 2px; padding: 5px; border-radius: 999px; width: max-content; max-width: 100%; overflow-x: auto; margin-bottom: 14px; }
+  .tablist button { flex: none; position: relative; z-index: 1; border: 0; background: none; padding: 10px 18px; min-height: 44px; border-radius: 999px; font-weight: 600; color: var(--muted); white-space: nowrap; transition: color .3s; }
+  .tablist button[aria-selected='true'] { color: var(--text); }
+  .ink { position: absolute; left: 0; top: 5px; bottom: 5px; border-radius: 999px; background: rgb(255 255 255 / .13); box-shadow: inset 0 1px 0 rgb(255 255 255 / .3); transition: transform .5s var(--spring), width .5s var(--spring); }
+  .panel { padding: clamp(18px, 3vw, 30px); border-radius: 24px; animation: fadeUp .5s var(--ease); }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } }
+  .src { font-size: 14px; margin-top: 18px; }
+  .transcript p { max-width: 70ch; }
+
+  .side { display: grid; gap: 14px; position: sticky; top: 96px; }
+  @media (max-width: 1040px) { .side { position: static; } }
+  .playlist { padding: 10px; border-radius: 24px; }
+  .pl-head { display: flex; justify-content: space-between; gap: 10px; padding: 10px 10px 12px; font-size: 15px; }
+  .playlist ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; max-height: 60vh; overflow-y: auto; }
+  .playlist a { display: grid; grid-template-columns: 112px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 8px; border-radius: 16px; transition: background .25s; }
+  .playlist a:hover { background: rgb(255 255 255 / .06); }
+  .playlist a[aria-current] { background: hsl(var(--h) 80% 55% / .16); box-shadow: inset 0 0 0 1px hsl(var(--h) 90% 65% / .4); }
+  .pl-thumb { position: relative; border-radius: 10px; overflow: hidden; aspect-ratio: 16/9; background: var(--ink-2); }
+  .pl-thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .pl-t { display: grid; font-weight: 600; font-size: 14.5px; line-height: 1.3; }
+  .pl-t small { color: var(--dim); font-weight: 500; font-size: 12.5px; }
+  .pl-tick { color: var(--teal); font-weight: 800; visibility: hidden; }
+  :global(a.done) .pl-tick { visibility: visible; }
+  .wtrack { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgb(255 255 255 / .1); }
+  .wbar { display: block; height: 100%; width: 0; background: var(--teal); }
+  .pl-up { display: flex; justify-content: space-between; gap: 8px; padding: 12px; border-radius: 14px; border: 1px dashed rgb(255 255 255 / .14); color: var(--muted); font-size: 14px; }
+  .pl-up em { font-style: normal; color: var(--dim); white-space: nowrap; }
+  .pn { display: grid; gap: 10px; }
+  .pn-a { display: grid; gap: 2px; padding: 14px 18px; border-radius: 20px; font-weight: 700; transition: transform .4s var(--spring); }
+  .pn-a small { font-weight: 600; color: var(--muted); }
+  .pn-a.nx small { color: var(--teal); }
+  .pn-a:hover { transform: translateY(-3px); }
+</style>

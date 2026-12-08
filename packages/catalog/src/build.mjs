@@ -135,7 +135,8 @@ for (const root of roots) {
         folder: `videos/${chDir.name}/${vDir.name}`,
         duration: probeDuration(path.join(dir, mp4.name)) ?? notes.runtime ?? null,
         src: `${MEDIA_BASE}/${id}_720p.mp4`,
-        srcHd: `https://raw.githubusercontent.com/${REPO}/main/${repoPath}`,
+        // ACE_PREVIEW=1: a self-contained preview that ships only the 720p copies.
+        srcHd: process.env.ACE_PREVIEW ? `${MEDIA_BASE}/${id}_720p.mp4` : `https://raw.githubusercontent.com/${REPO}/main/${repoPath}`,
         poster: `posters/${id}.webp`,
         sourceFile: mp4.name,
         notesHtml: notes.html,

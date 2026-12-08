@@ -8,7 +8,7 @@ Blueprint weight: 8 marks (two 1-mark, one 2-mark and one 4-mark question). Appe
 | 02 | Find the Unknown from the Ratios (5:35) | done |
 | 03 | The Graphical Method (5:54) | done |
 | 04 | Elimination and Substitution (6:05) | done |
-| 05 | Word Problems | planned |
+| 05 | Word Problems (8:58) | done |
 
 Not in the 2026-27 book (so not covered): cross-multiplication and equations reducible to a pair of linear equations.
 Render toolkit: see `../ch01-real-numbers/README.md`. Set `ACE_TAG="Class 10 Maths  ·  Ch 3  Pair of Linear Equations"`.

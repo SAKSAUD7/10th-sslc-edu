@@ -1,0 +1,347 @@
+{
+ "s1": {
+  "dur": 23.6,
+  "marks": [
+   [
+    "Meena goes to a bank to withdraw two thousand rupees, only in fifty and hundred rupee notes. She gets twenty-five notes in all. How many of each?",
+    0.0,
+    9.45
+   ],
+   [
+    "A question like this is just a pair of linear equations hiding inside a story. Once you can translate the story, you already know how to solve it.",
+    9.75,
+    8.9
+   ],
+   [
+    "Chapter three, Pair of Linear Equations. Video five: word problems.",
+    18.95,
+    4.35
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 36.34,
+  "marks": [
+   [
+    "Every word problem goes in four steps.",
+    0.0,
+    2.35
+   ],
+   [
+    "One. Name the two unknowns. Let x be this, and let y be that.",
+    2.65,
+    3.86
+   ],
+   [
+    "Two. Turn each sentence into one equation.",
+    6.81,
+    2.62
+   ],
+   [
+    "Three. Solve the pair, by elimination or substitution.",
+    9.73,
+    3.67
+   ],
+   [
+    "Four. Check the answer in the story, and write it in words.",
+    13.7,
+    3.39
+   ],
+   [
+    "A note on the exam. Since twenty nineteen, the board papers have asked this chapter as plain equations, not stories. But the official question bank for twenty twenty-six twenty-seven has one-mark questions where you write the equation from a sentence, and three-mark word problems. So learn this well.",
+    17.39,
+    18.65
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 40.52,
+  "marks": [
+   [
+    "Let's learn to translate. Here is a small dictionary.",
+    0.0,
+    3.07
+   ],
+   [
+    "Is, or will be, becomes equals. More than means add. Less than means subtract.",
+    3.37,
+    4.93
+   ],
+   [
+    "Twice means two times. Thrice means three times. And years ago means subtract the same number from every age.",
+    8.6,
+    7.1
+   ],
+   [
+    "Now a one-mark question from the question bank. Five years ago, Noori's age, x, was thrice the age of Sonu, y. Write the equation.",
+    16.0,
+    9.02
+   ],
+   [
+    "Five years ago, both were five years younger. So x minus five equals three times, y minus five. Open the bracket: x minus five equals three y minus fifteen. So x minus three y plus ten equals zero.",
+    25.33,
+    14.89
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 43.83,
+  "marks": [
+   [
+    "Back to Meena, from textbook Exercise three point three. Let x be the number of fifty rupee notes, and y the number of hundred rupee notes.",
+    0.0,
+    8.96
+   ],
+   [
+    "Twenty-five notes in all. So x plus y equals twenty-five.",
+    9.26,
+    4.01
+   ],
+   [
+    "The notes are worth two thousand rupees. So fifty x plus one hundred y equals two thousand. Divide by fifty: x plus two y equals forty.",
+    13.57,
+    10.01
+   ],
+   [
+    "Both have x with the same sign, so subtract. y equals fifteen. Then x equals twenty-five minus fifteen, which is ten.",
+    23.88,
+    8.28
+   ],
+   [
+    "Check. Ten fifties make five hundred, fifteen hundreds make fifteen hundred, and together that is two thousand. So Meena got ten fifty rupee notes and fifteen hundred rupee notes.",
+    32.45,
+    11.07
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 69.13,
+  "marks": [
+   [
+    "Ages next. Textbook Example five. Aftab tells his daughter: seven years ago, I was seven times as old as you were then. Also, three years from now, I shall be three times as old as you will be.",
+    0.0,
+    12.93
+   ],
+   [
+    "Let Aftab be s years old, and his daughter t. Draw a timeline. Seven years ago, they were s minus seven and t minus seven. So s minus seven equals seven times, t minus seven. That simplifies to s minus seven t plus forty-two equals zero.",
+    13.23,
+    17.11
+   ],
+   [
+    "Three years from now, they will be s plus three and t plus three. So s plus three equals three times, t plus three, which gives s minus three t equals six.",
+    30.64,
+    10.43
+   ],
+   [
+    "From the second equation, s equals three t plus six. Put that into the first. Three t plus six, minus seven t, plus forty-two equals zero. So four t equals forty-eight, and t equals twelve.",
+    41.37,
+    13.63
+   ],
+   [
+    "Then s equals three times twelve plus six, which is forty-two. Aftab is forty-two and his daughter is twelve. Check: seven years ago they were thirty-five and five, and thirty-five is seven times five.",
+    55.3,
+    13.53
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 34.84,
+  "marks": [
+   [
+    "Try the same idea on Exercise three point three. Five years ago, Nuri was thrice as old as Sonu. Ten years later, Nuri will be twice as old as Sonu.",
+    0.0,
+    10.62
+   ],
+   [
+    "Let Nuri be x and Sonu be y. x minus five equals three times, y minus five, so x minus three y equals minus ten. And x plus ten equals two times, y plus ten, so x minus two y equals ten.",
+    10.92,
+    15.68
+   ],
+   [
+    "Subtract the first from the second. y equals twenty. Then x equals fifty. Nuri is fifty, and Sonu is twenty.",
+    26.9,
+    7.64
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 54.9,
+  "marks": [
+   [
+    "Two-digit numbers. Textbook Example ten. The sum of a two-digit number and the number with its digits reversed is sixty-six. The digits differ by two. Find the number.",
+    0.0,
+    10.84
+   ],
+   [
+    "Here is the trick. Let the tens digit be x and the units digit be y. The number is ten x plus y, not x times y. For example, fifty-six is ten times five, plus six. Reversed, the number is ten y plus x.",
+    11.14,
+    15.4
+   ],
+   [
+    "Add them. Eleven x plus eleven y equals sixty-six. Divide by eleven: x plus y equals six.",
+    26.84,
+    7.34
+   ],
+   [
+    "The digits differ by two. That could be x minus y equals two, which gives x equals four and y equals two, the number forty-two. Or it could be y minus x equals two, which gives twenty-four.",
+    34.48,
+    12.93
+   ],
+   [
+    "So there are two such numbers, forty-two and twenty-four. Always ask yourself if a question can have two answers.",
+    47.71,
+    6.89
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 45.68,
+  "marks": [
+   [
+    "Fractions. Exercise three point three. If we add one to the numerator and subtract one from the denominator, a fraction becomes one. If we only add one to the denominator, it becomes one half.",
+    0.0,
+    12.67
+   ],
+   [
+    "Let the fraction be x over y. x plus one, over y minus one, equals one. Cross multiply: x plus one equals y minus one, so x minus y equals minus two.",
+    12.97,
+    12.52
+   ],
+   [
+    "And x over y plus one equals one half. So two x equals y plus one, and two x minus y equals one.",
+    25.79,
+    7.98
+   ],
+   [
+    "Subtract the first from the second. x equals three. Then y equals five. The fraction is three fifths. Check: four over four is one, and three over six is one half.",
+    34.07,
+    11.31
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 60.93,
+  "marks": [
+   [
+    "Ratios. Textbook Example eight, which is also a three-mark question in the question bank. The incomes of two people are in the ratio nine to seven, and their expenditures in the ratio four to three. Each saves two thousand rupees a month. Find their incomes.",
+    0.0,
+    17.02
+   ],
+   [
+    "With ratios, use one multiplier. Let the incomes be nine x and seven x, and the expenditures four y and three y.",
+    17.32,
+    8.26
+   ],
+   [
+    "Income minus expenditure is saving. So nine x minus four y equals two thousand, and seven x minus three y equals two thousand.",
+    25.88,
+    9.71
+   ],
+   [
+    "Make the y terms equal. Multiply the first by three and the second by four. Twenty-seven x minus twelve y equals six thousand, and twenty-eight x minus twelve y equals eight thousand. Subtract: x equals two thousand.",
+    35.89,
+    15.47
+   ],
+   [
+    "So the incomes are nine times two thousand, which is eighteen thousand rupees, and seven times two thousand, which is fourteen thousand rupees.",
+    51.65,
+    8.98
+   ]
+  ]
+ },
+ "s10": {
+  "dur": 45.21,
+  "marks": [
+   [
+    "One more from everyday life. Exercise three point two. A taxi charges a fixed amount, plus a charge for each kilometre. Ten kilometres cost one hundred and five rupees. Fifteen kilometres cost one hundred and fifty-five rupees.",
+    0.0,
+    15.66
+   ],
+   [
+    "Let the fixed charge be x and the charge per kilometre be y. Then x plus ten y equals one hundred and five, and x plus fifteen y equals one hundred and fifty-five.",
+    15.96,
+    11.35
+   ],
+   [
+    "Subtract. Five y equals fifty, so y equals ten. Then x equals five.",
+    27.61,
+    5.29
+   ],
+   [
+    "So the fixed charge is five rupees, and each kilometre costs ten rupees. For twenty-five kilometres, you pay five plus two hundred and fifty, which is two hundred and fifty-five rupees.",
+    33.2,
+    11.71
+   ]
+  ]
+ },
+ "s11": {
+  "dur": 48.01,
+  "marks": [
+   [
+    "Your turn. Pause the video and try these.",
+    0.0,
+    2.47
+   ],
+   [
+    "One. Ten students took a quiz, and there were four more girls than boys. How many of each?",
+    2.77,
+    5.35
+   ],
+   [
+    "Two. Seven bats and six balls cost three thousand eight hundred rupees. Three bats and five balls cost one thousand seven hundred and fifty. Find the cost of each.",
+    8.43,
+    10.41
+   ],
+   [
+    "Three. Five years from now, Jacob will be three times as old as his son. Five years ago, he was seven times as old. Find their ages.",
+    19.14,
+    8.77
+   ],
+   [
+    "Four. A fraction becomes nine elevenths when two is added to both parts, and five sixths when three is added to both parts. Find it.",
+    28.21,
+    8.83
+   ],
+   [
+    "Five. Ritu rows twenty kilometres downstream in two hours, and four kilometres upstream in two hours. Find her speed in still water, and the speed of the stream.",
+    37.34,
+    10.37
+   ]
+  ]
+ },
+ "s12": {
+  "dur": 24.54,
+  "marks": [
+   [
+    "Let's recap.",
+    0.0,
+    1.0
+   ],
+   [
+    "Name the two unknowns first. For a two-digit number, write ten x plus y. For ratios, write nine x and seven x.",
+    1.3,
+    7.89
+   ],
+   [
+    "For ages, move both ages by the same number of years.",
+    9.5,
+    3.43
+   ],
+   [
+    "Turn each sentence into one equation, solve, and check the answer in the story.",
+    13.23,
+    4.76
+   ],
+   [
+    "That completes chapter three. Next, chapter four: quadratic equations.",
+    18.29,
+    4.69
+   ],
+   [
+    "See you there.",
+    23.28,
+    0.96
+   ]
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+[
+{"id":"s1","segments":[
+"Meena goes to a bank to withdraw two thousand rupees, only in fifty and hundred rupee notes. She gets twenty-five notes in all. How many of each?",
+"A question like this is just a pair of linear equations hiding inside a story. Once you can translate the story, you already know how to solve it.",
+"Chapter three, Pair of Linear Equations. Video five: word problems."]},
+{"id":"s2","segments":[
+"Every word problem goes in four steps.",
+"One. Name the two unknowns. Let x be this, and let y be that.",
+"Two. Turn each sentence into one equation.",
+"Three. Solve the pair, by elimination or substitution.",
+"Four. Check the answer in the story, and write it in words.",
+"A note on the exam. Since twenty nineteen, the board papers have asked this chapter as plain equations, not stories. But the official question bank for twenty twenty-six twenty-seven has one-mark questions where you write the equation from a sentence, and three-mark word problems. So learn this well."]},
+{"id":"s3","segments":[
+"Let's learn to translate. Here is a small dictionary.",
+"Is, or will be, becomes equals. More than means add. Less than means subtract.",
+"Twice means two times. Thrice means three times. And years ago means subtract the same number from every age.",
+"Now a one-mark question from the question bank. Five years ago, Noori's age, x, was thrice the age of Sonu, y. Write the equation.",
+"Five years ago, both were five years younger. So x minus five equals three times, y minus five. Open the bracket: x minus five equals three y minus fifteen. So x minus three y plus ten equals zero."]},
+{"id":"s4","segments":[
+"Back to Meena, from textbook Exercise three point three. Let x be the number of fifty rupee notes, and y the number of hundred rupee notes.",
+"Twenty-five notes in all. So x plus y equals twenty-five.",
+"The notes are worth two thousand rupees. So fifty x plus one hundred y equals two thousand. Divide by fifty: x plus two y equals forty.",
+"Both have x with the same sign, so subtract. y equals fifteen. Then x equals twenty-five minus fifteen, which is ten.",
+"Check. Ten fifties make five hundred, fifteen hundreds make fifteen hundred, and together that is two thousand. So Meena got ten fifty rupee notes and fifteen hundred rupee notes."]},
+{"id":"s5","segments":[
+"Ages next. Textbook Example five. Aftab tells his daughter: seven years ago, I was seven times as old as you were then. Also, three years from now, I shall be three times as old as you will be.",
+"Let Aftab be s years old, and his daughter t. Draw a timeline. Seven years ago, they were s minus seven and t minus seven. So s minus seven equals seven times, t minus seven. That simplifies to s minus seven t plus forty-two equals zero.",
+"Three years from now, they will be s plus three and t plus three. So s plus three equals three times, t plus three, which gives s minus three t equals six.",
+"From the second equation, s equals three t plus six. Put that into the first. Three t plus six, minus seven t, plus forty-two equals zero. So four t equals forty-eight, and t equals twelve.",
+"Then s equals three times twelve plus six, which is forty-two. Aftab is forty-two and his daughter is twelve. Check: seven years ago they were thirty-five and five, and thirty-five is seven times five."]},
+{"id":"s6","segments":[
+"Try the same idea on Exercise three point three. Five years ago, Nuri was thrice as old as Sonu. Ten years later, Nuri will be twice as old as Sonu.",
+"Let Nuri be x and Sonu be y. x minus five equals three times, y minus five, so x minus three y equals minus ten. And x plus ten equals two times, y plus ten, so x minus two y equals ten.",
+"Subtract the first from the second. y equals twenty. Then x equals fifty. Nuri is fifty, and Sonu is twenty."]},
+{"id":"s7","segments":[
+"Two-digit numbers. Textbook Example ten. The sum of a two-digit number and the number with its digits reversed is sixty-six. The digits differ by two. Find the number.",
+"Here is the trick. Let the tens digit be x and the units digit be y. The number is ten x plus y, not x times y. For example, fifty-six is ten times five, plus six. Reversed, the number is ten y plus x.",
+"Add them. Eleven x plus eleven y equals sixty-six. Divide by eleven: x plus y equals six.",
+"The digits differ by two. That could be x minus y equals two, which gives x equals four and y equals two, the number forty-two. Or it could be y minus x equals two, which gives twenty-four.",
+"So there are two such numbers, forty-two and twenty-four. Always ask yourself if a question can have two answers."]},
+{"id":"s8","segments":[
+"Fractions. Exercise three point three. If we add one to the numerator and subtract one from the denominator, a fraction becomes one. If we only add one to the denominator, it becomes one half.",
+"Let the fraction be x over y. x plus one, over y minus one, equals one. Cross multiply: x plus one equals y minus one, so x minus y equals minus two.",
+"And x over y plus one equals one half. So two x equals y plus one, and two x minus y equals one.",
+"Subtract the first from the second. x equals three. Then y equals five. The fraction is three fifths. Check: four over four is one, and three over six is one half."]},
+{"id":"s9","segments":[
+"Ratios. Textbook Example eight, which is also a three-mark question in the question bank. The incomes of two people are in the ratio nine to seven, and their expenditures in the ratio four to three. Each saves two thousand rupees a month. Find their incomes.",
+"With ratios, use one multiplier. Let the incomes be nine x and seven x, and the expenditures four y and three y.",
+"Income minus expenditure is saving. So nine x minus four y equals two thousand, and seven x minus three y equals two thousand.",
+"Make the y terms equal. Multiply the first by three and the second by four. Twenty-seven x minus twelve y equals six thousand, and twenty-eight x minus twelve y equals eight thousand. Subtract: x equals two thousand.",
+"So the incomes are nine times two thousand, which is eighteen thousand rupees, and seven times two thousand, which is fourteen thousand rupees."]},
+{"id":"s10","segments":[
+"One more from everyday life. Exercise three point two. A taxi charges a fixed amount, plus a charge for each kilometre. Ten kilometres cost one hundred and five rupees. Fifteen kilometres cost one hundred and fifty-five rupees.",
+"Let the fixed charge be x and the charge per kilometre be y. Then x plus ten y equals one hundred and five, and x plus fifteen y equals one hundred and fifty-five.",
+"Subtract. Five y equals fifty, so y equals ten. Then x equals five.",
+"So the fixed charge is five rupees, and each kilometre costs ten rupees. For twenty-five kilometres, you pay five plus two hundred and fifty, which is two hundred and fifty-five rupees."]},
+{"id":"s11","segments":[
+"Your turn. Pause the video and try these.",
+"One. Ten students took a quiz, and there were four more girls than boys. How many of each?",
+"Two. Seven bats and six balls cost three thousand eight hundred rupees. Three bats and five balls cost one thousand seven hundred and fifty. Find the cost of each.",
+"Three. Five years from now, Jacob will be three times as old as his son. Five years ago, he was seven times as old. Find their ages.",
+"Four. A fraction becomes nine elevenths when two is added to both parts, and five sixths when three is added to both parts. Find it.",
+"Five. Ritu rows twenty kilometres downstream in two hours, and four kilometres upstream in two hours. Find her speed in still water, and the speed of the stream."]},
+{"id":"s12","segments":[
+"Let's recap.",
+"Name the two unknowns first. For a two-digit number, write ten x plus y. For ratios, write nine x and seven x.",
+"For ages, move both ages by the same number of years.",
+"Turn each sentence into one equation, solve, and check the answer in the story.",
+"That completes chapter three. Next, chapter four: quadratic equations.",
+"See you there."]}
+]

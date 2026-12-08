@@ -5,7 +5,7 @@ Karnataka SSLC 2027, Mathematics 81-E, 2026-27 textbook Part 1, Chapter 7. Appea
 | # | Video | Status |
 |---|---|---|
 | 01 | The Distance Formula (5:32) | done |
-| 02 | Using the Distance Formula: Collinear Points, Triangles, Squares | planned |
+| 02 | Using the Distance Formula: Collinear Points, Triangles, Squares (5:14) | done |
 | 03 | The Section Formula | planned |
 | 04 | The Mid-point Formula and Mixed Problems | planned |
 

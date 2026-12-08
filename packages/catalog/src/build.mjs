@@ -131,7 +131,7 @@ for (const root of roots) {
         chapter: +vm[1],
         n: +vm[2],
         title,
-        slug: `${vm[2]}-${slugify(title)}`,
+        slug: `${vm[2]}-${slugify(vm[3])}`,
         folder: `videos/${chDir.name}/${vDir.name}`,
         duration: probeDuration(path.join(dir, mp4.name)) ?? notes.runtime ?? null,
         src: `${MEDIA_BASE}/${id}_720p.mp4`,

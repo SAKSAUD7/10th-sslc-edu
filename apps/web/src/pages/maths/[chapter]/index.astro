@@ -39,7 +39,7 @@ const kinds = Object.entries(c.blueprint as Record<string, number>).map(([m, n])
       <h2>{c.videos.length ? `${c.videos.length} video lesson${c.videos.length > 1 ? 's' : ''}` : 'Videos coming soon'}</h2>
       {c.videos.length > 0 && <p class="lede">About {c.minutes} minutes in all. Watch in order: each video builds on the one before.</p>}
     </div>
-    {c.videos.length > 0 && <div class="vgrid">{c.videos.map((v, i) => <VideoCard v={v} chapterPath={c.path} i={i} large />)}</div>}
+    {c.videos.length > 0 && <div class="vgrid">{c.videos.map((v, i) => <VideoCard v={v} chapterPath={c.path} i={i} large morph />)}</div>}
     {c.upcoming.length > 0 && (
       <div class="upcoming">
         {c.upcoming.map((u, i) => (

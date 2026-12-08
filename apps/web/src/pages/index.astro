@@ -28,11 +28,10 @@ const rows = [formulas.slice(0, half), formulas.slice(half)];
     <div class="fan" aria-label="Newest lessons">
       {fan.map((v, i) => (
         <a class={`fan-card glass f${i}`} data-liquid data-bezel="20" href={videoUrl({ path: v.chapterPath }, v)} style={`--h:${hue(v.chapter)}`}>
-          <img src={`/${v.poster}`} alt="" width="960" height="540" transition:name={`poster-${v.id}`} />
+          <img src={`/${v.poster}`} alt="" width="960" height="540" />
           <span class="fan-cap"><b>Ch {v.chapter} · Video {v.n}</b>{v.title}<i>{clock(v.duration)}</i></span>
         </a>
       ))}
-      <div class="lens glass" data-liquid data-bezel="40" data-blur="0" data-strength="1.4" aria-hidden="true"></div>
     </div>
   </section>
 
@@ -123,8 +122,6 @@ const rows = [formulas.slice(0, half), formulas.slice(half)];
   .f2 { right: 8%; bottom: 0; transform: rotate(2deg); z-index: 1; animation: bob 9s ease-in-out -4s infinite; }
   .fan-card:hover { transform: rotate(0) scale(1.04); z-index: 5; animation-play-state: paused; }
   @keyframes bob { 50% { translate: 0 -12px; } }
-  .lens { position: absolute; width: 34%; aspect-ratio: 1; border-radius: 50%; left: 30%; top: 8%; z-index: 4; pointer-events: none; background: rgb(255 255 255 / .02); animation: lens 14s ease-in-out infinite alternate; }
-  @keyframes lens { 0% { transform: translate(-30%, 10%); } 50% { transform: translate(40%, 80%); } 100% { transform: translate(-10%, 150%); } }
   @media (max-width: 880px) {
     .hero { grid-template-columns: 1fr; padding-top: 110px; min-height: 0; }
     .fan { max-width: 560px; width: 100%; justify-self: center; }
@@ -135,7 +132,7 @@ const rows = [formulas.slice(0, half), formulas.slice(half)];
   .stats > div + div { border-left: 1px solid var(--line); }
   .stats b { font: 800 clamp(34px, 4.6vw, 56px)/1 var(--display); background: linear-gradient(180deg, #fff, #b9c7ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .stats small { font-size: .5em; color: var(--muted); -webkit-text-fill-color: var(--muted); }
-  .stats span { color: var(--muted); font-size: 14.5px; }
+  .stats > div > span { color: var(--muted); font-size: 14.5px; }
   @media (max-width: 640px) { .stats { grid-template-columns: 1fr 1fr; row-gap: 18px; } .stats > div:nth-child(3) { border-left: 0; } }
 
   .subjects { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); grid-template-rows: auto auto; gap: 18px; }

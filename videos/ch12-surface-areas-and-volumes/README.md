@@ -5,7 +5,7 @@ Karnataka SSLC Class 10 Maths (81E, 2026–27 book). Each folder holds the mp4, 
 | # | Video | Status |
 |---|---|---|
 | 01 | Surface Area and Volume Formulas | done |
-| 02 | Single-Solid Board Questions | in progress |
+| 02 | Single-Solid Board Questions | done |
 | 03 | Surface Area of Combined Solids | in progress |
 | 04 | Volume of Combined Solids | in progress |
 | 05 | Cut-outs, Depressions and Water | in progress |

@@ -10,6 +10,8 @@ const v = c.videos[i];
 const prev = c.videos[i - 1];
 const next = c.videos[i + 1];
 const h = hue(c.n);
+const nextChapter = chapters.find((x) => x.n > c.n && x.videos.length);
+const upNext = next ? { url: videoUrl(c, next), title: next.title, label: `Video ${next.n}` } : nextChapter ? { url: videoUrl(nextChapter, nextChapter.videos[0]), title: nextChapter.videos[0].title, label: `Chapter ${nextChapter.n} · Video 1` } : null;
 const tbl = (html?: string | null) => (html || '').replace(/<table>/g, '<div class="tbl"><table>').replace(/<\/table>/g, '</table></div>');
 const tabs = [
   v.practiceHtml && { id: 'practice', label: 'Practice & answers' },
@@ -31,6 +33,10 @@ const tabs = [
               {v.srcHd !== v.src && <source src={v.srcHd} type="video/mp4" />}
               Your browser can't play this video. <a href={v.srcHd}>Open the video file</a>.
             </video>
+            {upNext && <div class="upnext glass" data-liquid data-bezel="18" hidden>
+              <small>Up next · {upNext.label}</small><b>{upNext.title}</b>
+              <div class="un-row"><a class="btn primary un-go" href={upNext.url}>▶ Play now <span data-count-down></span></a><button type="button" class="btn ghost un-x">Stay here</button></div>
+            </div>}
             <button class="bigplay" type="button" aria-label="Play video"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
           </div>
         </div>
@@ -43,6 +49,7 @@ const tabs = [
             <button type="button" data-q="sd" aria-pressed="true">720p</button>
             <button type="button" data-q="hd" aria-pressed="false">1080p HD</button>
           </div>}
+          <button type="button" class="mark" data-mark aria-pressed="false">✓ Mark as watched</button>
           <span class="hint muted">Space play · ← → 10 s · F full screen</span>
         </div>
 
@@ -120,7 +127,23 @@ const tabs = [
       last = video.currentTime;
       save(video.duration && video.currentTime / video.duration > 0.9 ? { done: true } : {});
     });
-    video.addEventListener('ended', () => save({ done: true }));
+    const markBtn = document.querySelector<HTMLButtonElement>('[data-mark]');
+    const setMark = (on: boolean) => { if (markBtn) { markBtn.setAttribute('aria-pressed', String(on)); markBtn.textContent = on ? '✓ Watched' : '✓ Mark as watched'; } };
+    setMark(!!saved?.done);
+    markBtn?.addEventListener('click', () => { const on = markBtn.getAttribute('aria-pressed') !== 'true'; save({ done: on }); setMark(on); });
+    const up = root.querySelector<HTMLElement>('.upnext');
+    let timer = 0;
+    video.addEventListener('ended', () => {
+      save({ done: true }); setMark(true);
+      if (!up) return;
+      up.hidden = false;
+      const cd = up.querySelector<HTMLElement>('[data-count-down]')!;
+      let n = 8;
+      const tick = () => { cd.textContent = `in ${n}`; if (n-- <= 0) { up.querySelector<HTMLAnchorElement>('.un-go')!.click(); return; } timer = window.setTimeout(tick, 1000); };
+      tick();
+    });
+    up?.querySelector('.un-x')?.addEventListener('click', () => { clearTimeout(timer); up.hidden = true; });
+    video.addEventListener('play', () => { clearTimeout(timer); if (up) up.hidden = true; });
     video.addEventListener('play', () => root.classList.add('playing'));
     video.addEventListener('pause', () => root.classList.remove('playing'));
     big.addEventListener('click', () => video.play().catch(() => {}));
@@ -148,6 +171,41 @@ const tabs = [
       else if (e.key === 'f') { document.fullscreenElement ? document.exitFullscreen() : video.requestFullscreen?.().catch(() => {}); }
     };
     document.addEventListener('keydown', onKey);
+
+    // Practice answers start hidden: tap one to check it, or reveal them all.
+    const prac = document.getElementById('panel-practice');
+    if (prac && !prac.dataset.spoiled) {
+      prac.dataset.spoiled = '1';
+      const wrapAfter = (parent: Node, start: Node | null) => {
+        const sp = document.createElement('span'); sp.className = 'spoiler';
+        let n = start; while (n) { const nx = n.nextSibling; sp.appendChild(n); n = nx; }
+        if (sp.textContent!.trim()) parent.appendChild(sp);
+      };
+      prac.querySelectorAll('table').forEach((t) => {
+        const cols = [...t.querySelectorAll('thead th')].map((th, i) => (/answer/i.test(th.textContent || '') ? i : -1)).filter((i) => i >= 0);
+        t.querySelectorAll('tbody tr').forEach((tr) => cols.forEach((i) => { const td = tr.children[i]; if (td) wrapAfter(td, td.firstChild); }));
+      });
+      prac.querySelectorAll('li').forEach((li) => {
+        const strong = [...li.querySelectorAll(':scope > strong')].find((x) => /answer/i.test(x.textContent || ''));
+        if (strong) { wrapAfter(li, strong.nextSibling); return; }
+        const tn = [...li.childNodes].find((x) => x.nodeType === 3 && (x.textContent || '').includes(': '));
+        if (!tn) return;
+        const k = tn.textContent!.indexOf(': ') + 2;
+        const rest = (tn as Text).splitText(k);
+        wrapAfter(li, rest);
+      });
+      const spoilers = [...prac.querySelectorAll<HTMLElement>('.spoiler')];
+      spoilers.forEach((sp) => { sp.tabIndex = 0; sp.setAttribute('role', 'button'); sp.setAttribute('aria-label', 'Show answer'); });
+      prac.addEventListener('click', (e) => { const sp = (e.target as HTMLElement).closest('.spoiler'); if (sp) { sp.classList.add('shown'); sp.removeAttribute('role'); sp.removeAttribute('aria-label'); } });
+      prac.addEventListener('keydown', (e) => { const sp = (e.target as HTMLElement).closest('.spoiler'); if (sp && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); sp.classList.add('shown'); } });
+      if (spoilers.length) {
+        const bar = document.createElement('div'); bar.className = 'spbar';
+        const note = document.createElement('span'); note.className = 'muted'; note.textContent = 'Try each one first, then tap an answer to check it.';
+        const all = document.createElement('button'); all.type = 'button'; all.className = 'btn ghost glass'; all.textContent = 'Show all answers';
+        all.addEventListener('click', () => { const show = all.textContent === 'Show all answers'; spoilers.forEach((x) => x.classList.toggle('shown', show)); all.textContent = show ? 'Hide answers' : 'Show all answers'; });
+        bar.append(note, all); prac.prepend(bar);
+      }
+    }
 
     // Tabs with a sliding glass indicator.
     const tabs = document.querySelector<HTMLElement>('[data-tabs]');
@@ -190,6 +248,14 @@ const tabs = [
   .bigplay:hover { transform: scale(1.08); }
   :global(.player.playing) .bigplay, :global(.player[data-started]) .bigplay { opacity: 0; pointer-events: none; }
 
+  .upnext { position: absolute; z-index: 4; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(440px, 86%); padding: 22px; display: grid; gap: 6px; background: rgb(10 17 36 / .55); animation: fadeUp .5s var(--spring); }
+  .upnext[hidden] { display: none; }
+  .upnext small { color: var(--amber); font-weight: 700; }
+  .upnext b { font: 700 20px/1.25 var(--display); }
+  .un-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+  .un-row .btn { min-height: 44px; padding: 0 18px; font-size: 15px; }
+  .mark { border: 1px solid var(--line) !important; }
+  .mark[aria-pressed='true'] { color: #03201a !important; background: var(--teal) !important; border-color: transparent !important; }
   .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 16px 0 6px; }
   .speed, .qual { display: flex; gap: 2px; padding: 4px; border-radius: 999px; background: rgb(255 255 255 / .05); border: 1px solid var(--line); }
   .bar button { border: 0; background: none; padding: 8px 12px; min-height: 40px; border-radius: 999px; font-weight: 600; font-size: 14px; color: var(--muted); transition: background .25s, color .25s; }
@@ -207,6 +273,11 @@ const tabs = [
   .ink { position: absolute; left: 0; top: 5px; bottom: 5px; border-radius: 999px; background: rgb(255 255 255 / .13); box-shadow: inset 0 1px 0 rgb(255 255 255 / .3); transition: transform .5s var(--spring), width .5s var(--spring); }
   .panel { padding: clamp(18px, 3vw, 30px); border-radius: 24px; animation: fadeUp .5s var(--ease); }
   @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } }
+  :global(.spoiler) { filter: blur(6px); background: rgb(255 255 255 / .08); border-radius: 6px; cursor: pointer; transition: filter .35s var(--ease), background .3s; user-select: none; }
+  :global(.spoiler:hover) { filter: blur(4px); background: rgb(47 230 200 / .16); }
+  :global(.spoiler.shown) { filter: none; background: rgb(47 230 200 / .1); cursor: auto; user-select: auto; }
+  :global(.spbar) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; }
+  :global(.spbar .btn) { min-height: 42px; padding: 0 18px; font-size: 14px; }
   .src { font-size: 14px; margin-top: 18px; }
   .transcript p { max-width: 70ch; }
 

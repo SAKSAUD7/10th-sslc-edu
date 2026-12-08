@@ -4,27 +4,35 @@ import ChapterCard from '../../components/ChapterCard.astro';
 import { catalog, chapters, hue, chapterUrl } from '../../lib/catalog';
 const years = catalog.subject.years;
 const max = 9;
-const p1 = chapters.filter((c) => c.part === 1);
-const p2 = chapters.filter((c) => c.part === 2);
+const rank = new Map([...chapters].sort((a, b) => b.marks - a.marks || a.n - b.n).map((c, i) => [c.n, i + 1]));
+const order = (c: { n: number; part: number }) => c.n + (c.part === 2 ? 1 : 0);
 const top = [...chapters].sort((a, b) => b.marks - a.marks).slice(0, 3);
 ---
 <Base title="Mathematics" active="maths" search="The Mathematics subject page of ACE, a free Karnataka SSLC Class 10 video course. It lists all 14 chapters of the 81-E textbook as glass cards with animated diagrams, and a heatmap of marks per chapter in board papers from 2015 to 2026.">
   <section class="wrap head">
     <a class="crumb rv" href="/">ACE</a>
     <h1 class="rv" style="--d:.05s">Mathematics</h1>
-    <p class="lede rv" style="--d:.1s">The 2026–27 Karnataka SSLC textbook (81-E), all 14 chapters in order. The paper is 80 marks. {catalog.stats.videos} lessons are ready, and chapters without videos are marked as coming soon.</p>
+    <p class="lede rv" style="--d:.1s">The 2026–27 Karnataka SSLC textbook (81-E), all 14 chapters in order. The paper is 80 marks. {catalog.stats.videos} video lessons, about {Math.round(catalog.stats.minutes / 60)} hours, with every board question solved in full. Sort by marks to see where to focus first.</p>
     <div class="facts rv" style="--d:.15s">
       <span class="chip">Part 1 · Chapters 1–7</span><span class="chip">Part 2 · Chapters 8–14</span><span class="chip amber">Biggest: {top.map((c) => `${c.short} ${c.marks}`).join(' · ')} marks</span>
     </div>
   </section>
 
   <section class="wrap part">
-    <h2 class="rv">Part 1</h2>
-    <div class="grid">{p1.map((c, i) => <ChapterCard c={c} i={i} />)}</div>
-  </section>
-  <section class="wrap part">
-    <h2 class="rv">Part 2</h2>
-    <div class="grid">{p2.map((c, i) => <ChapterCard c={c} i={i} />)}</div>
+    <div class="sortbar rv">
+      <span class="muted">Show chapters</span>
+      <div class="seg glass" role="group" aria-label="Order of chapters">
+        <button type="button" data-sort="book" aria-pressed="true">In textbook order</button>
+        <button type="button" data-sort="marks" aria-pressed="false">Most marks first</button>
+      </div>
+    </div>
+    <div class="grid" data-sort-grid data-mode="book">
+      <h2 class="phead rv" data-order="0" data-rank="99">Part 1</h2>
+      {chapters.map((c, i) => [
+        c.n === 8 && <h2 class="phead rv" data-order="8" data-rank="99" style="order:8">Part 2</h2>,
+        <div class="slot" data-order={order(c)} data-rank={rank.get(c.n)} style={`order:${order(c)}`}><span class="rank" aria-hidden="true">#{rank.get(c.n)}</span><ChapterCard c={c} i={i} /></div>,
+      ])}
+    </div>
   </section>
 
   <section class="band">
@@ -62,8 +70,17 @@ const top = [...chapters].sort((a, b) => b.marks - a.marks).slice(0, 3);
   .crumb { color: var(--muted); font-weight: 600; }
   .crumb::after { content: ' /'; color: var(--dim); }
   .facts { display: flex; flex-wrap: wrap; gap: 8px; }
-  .part { padding-top: 56px; }
-  .part h2 { font-size: 26px; margin-bottom: 18px; color: var(--muted); }
+  .part { padding-top: 48px; }
+  .phead { grid-column: 1 / -1; font-size: 26px; color: var(--muted); margin-top: 14px; }
+  .phead:first-child { order: 0; }
+  [data-mode='marks'] .phead { display: none; }
+  .slot { position: relative; display: grid; }
+  .rank { position: absolute; z-index: 3; top: -10px; right: 14px; font: 800 13px var(--display); padding: 4px 10px; border-radius: 999px; background: var(--amber); color: #1d1500; opacity: 0; transform: scale(.6); transition: opacity .3s, transform .45s var(--spring); pointer-events: none; }
+  [data-mode='marks'] .rank { opacity: 1; transform: none; }
+  .sortbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 10px; }
+  .seg { display: flex; gap: 2px; padding: 5px; border-radius: 999px; }
+  .seg button { border: 0; background: none; padding: 10px 16px; min-height: 44px; border-radius: 999px; font-weight: 600; color: var(--muted); transition: background .3s, color .3s; }
+  .seg button[aria-pressed='true'] { background: rgb(255 255 255 / .14); color: var(--text); box-shadow: inset 0 1px 0 rgb(255 255 255 / .3); }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 18px; }
 
   .heat { padding: 8px; }

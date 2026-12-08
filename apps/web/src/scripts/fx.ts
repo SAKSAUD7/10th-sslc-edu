@@ -68,11 +68,28 @@ function progressBadges() {
     const done = ids.filter((id) => w[id]?.done).length;
     if (done) { el.textContent = `${done}/${ids.length} watched`; el.hidden = false; }
   });
+  document.querySelectorAll<SVGCircleElement>('[data-ring]').forEach((c) => {
+    const ids = (c.dataset.ring || '').split(',').filter(Boolean);
+    const done = ids.filter((id) => w[id]?.done).length;
+    if (done) { c.style.strokeDashoffset = String(1 - done / ids.length); c.closest('svg')?.classList.add('on'); }
+  });
   const cont = document.querySelector<HTMLElement>('[data-continue]');
-  if (cont) {
-    const items = Object.entries(w).filter(([, s]) => !s.done && s.t > 20).sort((a, b) => (b[1] as any).at - (a[1] as any).at);
-    const first = items[0] && cont.querySelector<HTMLElement>(`[data-cid="${items[0][0]}"]`);
-    if (first) { cont.hidden = false; first.hidden = false; }
+  const lookupEl = document.getElementById('vlookup');
+  if (cont && lookupEl) {
+    let lookup: Record<string, { t: string; u: string; p: string; c: string }> = {};
+    try { lookup = JSON.parse(lookupEl.textContent || '{}'); } catch {}
+    const [id, st] = Object.entries(w).filter(([k, v]) => !v.done && v.t > 15 && lookup[k]).sort((a: any, b: any) => (b[1].at || 0) - (a[1].at || 0))[0] || [];
+    if (id && st) {
+      const v = lookup[id];
+      cont.querySelector<HTMLAnchorElement>('a')!.href = v.u;
+      cont.querySelector<HTMLImageElement>('img')!.src = v.p;
+      cont.querySelector('b')!.textContent = v.t;
+      const left = st.d ? Math.max(1, Math.round((st.d - st.t) / 60)) : 0;
+      cont.querySelector('em')!.textContent = v.c + (left ? ` · ${left} min left` : '');
+      if (st.d) cont.querySelector<HTMLElement>('.wbar')!.style.width = `${Math.min(100, (st.t / st.d) * 100)}%`;
+      cont.hidden = false;
+      initLiquidGlass();
+    }
   }
 }
 
@@ -113,7 +130,90 @@ function palette() {
   }
 }
 
+function rails() {
+  document.querySelectorAll<HTMLElement>('[data-rail]').forEach((rail) => {
+    const wrap = rail.parentElement!;
+    const step = (d: number) => rail.scrollBy({ left: d * rail.clientWidth * 0.8, behavior: reduce() ? 'auto' : 'smooth' });
+    wrap.querySelector('[data-rail-prev]')?.addEventListener('click', () => step(-1));
+    wrap.querySelector('[data-rail-next]')?.addEventListener('click', () => step(1));
+    rail.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+  });
+}
+
+// Reorder chapter cards (textbook order vs most marks first) with a FLIP animation.
+function sorter() {
+  const grid = document.querySelector<HTMLElement>('[data-sort-grid]');
+  if (!grid) return;
+  const btns = document.querySelectorAll<HTMLButtonElement>('[data-sort]');
+  const apply = (mode: string, animate = true) => {
+    const items = [...grid.children] as HTMLElement[];
+    const before = new Map(items.map((el) => [el, el.getBoundingClientRect()]));
+    grid.dataset.mode = mode;
+    items.forEach((el) => {
+      const key = mode === 'marks' ? Number(el.dataset.rank ?? 99) : Number(el.dataset.order ?? 0);
+      el.style.order = String(key);
+    });
+    btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.sort === mode)));
+    try { localStorage.setItem('ace:sort', mode); } catch {}
+    if (!animate || reduce()) return;
+    items.forEach((el) => {
+      const a = before.get(el)!, b = el.getBoundingClientRect();
+      const dx = a.left - b.left, dy = a.top - b.top;
+      if (!dx && !dy) return;
+      el.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'none' }], { duration: 650, easing: 'cubic-bezier(.2,.8,.2,1)' });
+    });
+  };
+  btns.forEach((b) => b.addEventListener('click', () => apply(b.dataset.sort!)));
+  let saved = 'book';
+  try { saved = localStorage.getItem('ace:sort') || 'book'; } catch {}
+  if (saved !== 'book') apply(saved, false);
+}
+
+// The hero's living graph: curves from the syllabus drawn on canvas, slowly morphing.
+function heroGraph() {
+  const cv = document.querySelector<HTMLCanvasElement>('[data-graph]');
+  if (!cv) return;
+  const ctx = cv.getContext('2d')!;
+  let w = 0, h = 0, raf = 0, visible = true, t0 = performance.now();
+  const size = () => { const r = cv.getBoundingClientRect(); const dpr = Math.min(2, devicePixelRatio || 1); w = r.width; h = r.height; cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+  const curves = [
+    { c: '47,230,200', f: (x: number, t: number) => Math.sin(x * 1.3 + t) * 0.28 },
+    { c: '76,195,255', f: (x: number, t: number) => 0.32 - (x - Math.sin(t * 0.5) * 0.8) ** 2 * 0.12 },
+    { c: '143,125,255', f: (x: number, t: number) => Math.cos(x * 0.8 - t * 0.7) * 0.18 + Math.sin(x * 2.1 + t) * 0.06 },
+  ];
+  const draw = (now: number) => {
+    const t = reduce() ? 0 : (now - t0) / 2400;
+    ctx.clearRect(0, 0, w, h);
+    const mid = h * 0.55, sx = w / 8;
+    curves.forEach(({ c, f }, k) => {
+      ctx.beginPath();
+      for (let px = 0; px <= w; px += 4) { const x = px / sx - 4; const y = mid - f(x, t + k) * h; px ? ctx.lineTo(px, y) : ctx.moveTo(px, y); }
+      ctx.strokeStyle = `rgba(${c},.55)`; ctx.lineWidth = 2.2; ctx.shadowColor = `rgba(${c},.8)`; ctx.shadowBlur = 14; ctx.stroke();
+      const px = ((t * 0.12 + k * 0.33) % 1) * w, x = px / sx - 4, y = mid - f(x, t + k) * h;
+      ctx.beginPath(); ctx.arc(px, y, 4, 0, Math.PI * 2); ctx.fillStyle = '#fff'; ctx.fill();
+    });
+    ctx.shadowBlur = 0;
+    if (visible && !reduce()) raf = requestAnimationFrame(draw);
+  };
+  new ResizeObserver(() => { size(); if (reduce()) draw(0); }).observe(cv);
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; cancelAnimationFrame(raf); if (visible) raf = requestAnimationFrame(draw); }).observe(cv);
+  document.addEventListener('visibilitychange', () => { cancelAnimationFrame(raf); if (!document.hidden && visible) raf = requestAnimationFrame(draw); });
+}
+
+// Buttons that lean towards the cursor.
+function magnets() {
+  if (reduce() || !matchMedia('(pointer: fine)').matches) return;
+  document.querySelectorAll<HTMLElement>('.btn').forEach((b) => {
+    b.addEventListener('pointermove', (e) => { const r = b.getBoundingClientRect(); b.style.translate = `${(e.clientX - r.left - r.width / 2) * 0.18}px ${(e.clientY - r.top - r.height / 2) * 0.25}px`; });
+    b.addEventListener('pointerleave', () => { b.style.translate = ''; });
+  });
+}
+
 function init() {
+  rails();
+  sorter();
+  heroGraph();
+  magnets();
   reveals();
   spotlights();
   tickers();

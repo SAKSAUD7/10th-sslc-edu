@@ -23,6 +23,8 @@ for (const file of walk(dist)) {
   if (file.endsWith('.html')) {
     s = s.replace(/(\s(?:href|src|poster|data-src|data-hd|content)=")(\/(?!\/)[^"]*)"/g, (m, a, u) => (a.includes('content') && !u.startsWith('/assets') ? m : `${a}${fix(u)}"`));
     s = s.replace(/url\((\/(?!\/)[^)]*)\)/g, (m, u) => `url(${fix(u)})`);
+    // URLs inside embedded JSON data ("u" = page, "p" = poster).
+    s = s.replace(/"([up])":"(\/(?!\/)[^"]*)"/g, (m, k, u) => `"${k}":"${fix(u)}"`);
   } else if (file.endsWith('.css')) {
     s = s.replace(/url\((\/assets\/[^)]*)\)/g, (m, u) => `url(./${path.basename(u)})`);
   } else {

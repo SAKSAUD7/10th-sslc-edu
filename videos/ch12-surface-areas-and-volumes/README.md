@@ -9,6 +9,6 @@ Karnataka SSLC Class 10 Maths (81E, 2026–27 book). Each folder holds the mp4, 
 | 03 | Surface Area of Combined Solids | done |
 | 04 | Volume of Combined Solids | done |
 | 05 | Cut-outs, Depressions and Water | done |
-| 06 | Board 4- and 5-Markers Solved | in progress |
+| 06 | Board 4- and 5-Markers Solved | done |
 
 Board data comes from 12 verified main papers (2015–2026). It is past evidence, not a prediction.

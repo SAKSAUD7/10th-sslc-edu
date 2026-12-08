@@ -6,7 +6,7 @@ const { v, chapterPath, i = 0, showChapter = false, large = false, morph = false
 <a href={videoUrl({ path: chapterPath }, v)} class={`vc glass spot rv ${large ? 'large' : ''}`} data-watch={v.id} style={`--h:${hue(v.chapter)};--d:${(i % 4) * 0.06}s`}>
   <span class="shine"></span>
   <div class="vc-thumb">
-    {morph ? <img src={`/${v.poster}`} alt="" loading="lazy" decoding="async" width="960" height="540" transition:name={`poster-${v.id}`} /> : <img src={`/${v.poster}`} alt="" loading="lazy" decoding="async" width="960" height="540" />}
+    {morph ? <img src={`/${v.poster}`} alt="" loading="lazy" decoding="async" width="960" height="540" style={`view-transition-name:poster-${v.id}`} /> : <img src={`/${v.poster}`} alt="" loading="lazy" decoding="async" width="960" height="540" />}
     <span class="vc-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
     {v.duration && <span class="vc-dur">{clock(v.duration)}</span>}
     <span class="vc-done" aria-label="Watched">✓ Watched</span>

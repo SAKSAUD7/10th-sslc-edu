@@ -26,7 +26,7 @@ const tabs = [
       <div class="main">
         <div class="frame glass" data-liquid data-bezel="22" data-blur="8">
           <div class="player" data-player data-id={v.id} data-duration={v.duration}>
-            <video controls playsinline preload="metadata" poster={`/${v.poster}`} transition:name={`poster-${v.id}`} data-src={v.src} data-hd={v.srcHd}>
+            <video controls playsinline preload="metadata" poster={`/${v.poster}`} style={`view-transition-name:poster-${v.id}`} data-src={v.src} data-hd={v.srcHd}>
               <source src={v.src} type="video/mp4" />
               {v.srcHd !== v.src && <source src={v.srcHd} type="video/mp4" />}
               Your browser can't play this video. <a href={v.srcHd}>Open the video file</a>.
@@ -170,7 +170,7 @@ const tabs = [
       addEventListener('resize', () => { const s = btns.find((x) => x.getAttribute('aria-selected') === 'true'); if (s) place(s); });
     }
   }
-  document.addEventListener('astro:page-load', initPlayer);
+  initPlayer();
 </script>
 
 <style>

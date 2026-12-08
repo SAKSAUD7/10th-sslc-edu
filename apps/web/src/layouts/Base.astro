@@ -2,7 +2,6 @@
 import '@fontsource-variable/inter';
 import '@fontsource-variable/plus-jakarta-sans';
 import '../styles/global.css';
-import { ClientRouter } from 'astro:transitions';
 import { chapters, allVideos, chapterUrl, videoUrl, clock } from '../lib/catalog';
 
 interface Props { title: string; description?: string; search?: string; active?: 'home' | 'maths'; }
@@ -24,16 +23,15 @@ const glyphs = [['π', 8, 18], ['√', 82, 12], ['Σ', 70, 62], ['θ', 14, 70], 
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <ClientRouter fallback="swap" />
 </head>
 <body>
-  <div class="sky" aria-hidden="true" transition:persist="sky">
+  <div class="sky" aria-hidden="true">
     <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
     <div class="paper"></div>
     <div class="glyphs">{glyphs.map(([g, x, y], i) => <span style={`left:${x}%;top:${y}%;animation-delay:-${i * 2.3}s`}>{g}</span>)}</div>
   </div>
 
-  <header class="nav glass" data-liquid data-bezel="16" data-blur="10" transition:persist="nav">
+  <header class="nav glass" data-liquid data-bezel="16" data-blur="10">
     <a href="/" class="logo" aria-label="ACE home"><b>ACE</b><small>Karnataka SSLC<br />Class 10</small></a>
     <nav class="links" aria-label="Main">
       <a class="l hide-sm" href="/" aria-current={active === 'home' ? 'page' : undefined}>Home</a>

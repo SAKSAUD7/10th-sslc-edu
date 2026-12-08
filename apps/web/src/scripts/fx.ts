@@ -125,4 +125,4 @@ function init() {
   document.fonts?.ready.then(() => initLiquidGlass());
 }
 
-document.addEventListener('astro:page-load', init);
+init();

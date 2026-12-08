@@ -1,0 +1,54 @@
+[
+{"id":"s1","segments":[
+"Here's the one idea that makes factorisation work. If two numbers multiply to give zero, at least one of them must be zero.",
+"So if x minus three, times x plus two, equals zero, then either x minus three is zero, or x plus two is zero. That gives x equals three, or x equals minus two.",
+"This exact question came in SSLC twenty twenty-one. The roots of x minus three times x plus two equals zero are three and minus two. Option B.",
+"SSLC twenty twenty-five asked the roots of x times x plus two equals zero. Either x is zero, or x plus two is zero. The roots are zero and minus two. Model Paper three asks the same about x minus one times x plus three. The roots are one and minus three.",
+"Chapter four, Quadratic Equations. Video two: solving by factorisation."]},
+{"id":"s2","segments":[
+"To factorise a x squared plus b x plus c, we split the middle term. Find two numbers that multiply to a times c, and add up to b.",
+"Then write b x as the sum of two terms, group them in pairs, and take out the common factor.",
+"Finally, set each factor equal to zero. Each factor gives one root."]},
+{"id":"s3","segments":[
+"SSLC twenty twenty-six, two marks. Find the roots of x squared plus four x minus sixty equals zero, by factorisation.",
+"Here a times c is minus sixty, and b is four. We need two numbers that multiply to minus sixty and add to four. Ten and minus six. Ten times minus six is minus sixty, and ten minus six is four.",
+"So x squared plus ten x minus six x minus sixty. Group them. x times x plus ten, minus six times x plus ten. That's x plus ten, times x minus six.",
+"x plus ten equals zero gives x equals minus ten. x minus six equals zero gives x equals six. The roots are six and minus ten."]},
+{"id":"s4","segments":[
+"SSLC twenty twenty-five, two marks. Find the roots of x squared plus eight x plus twelve equals zero.",
+"Multiply to twelve, add to eight. Six and two.",
+"x squared plus six x plus two x plus twelve becomes x plus six, times x plus two. The roots are minus six and minus two. When all the signs are plus, both roots come out negative."]},
+{"id":"s5","segments":[
+"When a is not one, multiply a and c first. Textbook Example three: two x squared minus five x plus three equals zero.",
+"a times c is six. We need two numbers that multiply to six and add to minus five. Minus two and minus three.",
+"Two x squared minus two x minus three x plus three. That's two x times x minus one, minus three times x minus one, which is two x minus three, times x minus one.",
+"So x equals three by two, or x equals one. This same equation was asked with the formula in twenty nineteen and twenty twenty-three, and you'll see that method in video four.",
+"Model Paper one asks almost the same thing: three x squared minus five x plus two. a c is six again, and the pair is minus three and minus two. Three x times x minus one, minus two times x minus one. The roots are two thirds and one."]},
+{"id":"s6","segments":[
+"Textbook Example four. Six x squared minus x minus two equals zero.",
+"a c is minus twelve. Multiply to minus twelve, add to minus one. Three and minus four.",
+"Six x squared plus three x minus four x minus two. That's three x times two x plus one, minus two times two x plus one. So three x minus two, times two x plus one.",
+"The roots are two thirds and minus one half."]},
+{"id":"s7","segments":[
+"Now let's finish the prayer hall from video one. Textbook Example six. Two x squared plus x minus three hundred equals zero.",
+"a c is minus six hundred. Multiply to minus six hundred, add to one. Twenty-five and minus twenty-four.",
+"Two x squared minus twenty-four x plus twenty-five x minus three hundred. That's two x times x minus twelve, plus twenty-five times x minus twelve. So x minus twelve, times two x plus twenty-five.",
+"x equals twelve, or x equals minus twelve point five. A breadth can't be negative, so we reject it. The breadth is twelve metres, and the length is two times twelve plus one, twenty-five metres. In word problems, always check which root makes sense."]},
+{"id":"s8","segments":[
+"Sometimes both factors are the same. Exercise four point two: one hundred x squared minus twenty x plus one equals zero.",
+"a c is one hundred, and we need a sum of minus twenty. Minus ten and minus ten. It factorises as ten x minus one, the whole squared.",
+"So the root is one tenth, repeated. We say the roots are one tenth and one tenth. Two equal roots. You'll meet this idea again in the next video."]},
+{"id":"s9","segments":[
+"Your turn. Pause and try these.",
+"One. x squared minus three x minus ten equals zero.",
+"Two. Two x squared plus x minus six equals zero.",
+"Three. Find two numbers whose sum is twenty-seven and product is one hundred and eighty-two.",
+"Four. Find two consecutive positive integers, the sum of whose squares is three hundred and sixty-five.",
+"Five. Two x squared minus x plus one eighth equals zero. Hint: multiply everything by eight first."]},
+{"id":"s10","segments":[
+"Let's recap.",
+"If a product is zero, one of the factors is zero.",
+"Split the middle term. Find two numbers that multiply to a c and add to b.",
+"Group, take the common factor, and set each factor to zero. In word problems, reject roots that don't make sense.",
+"Next video: the discriminant, and the nature of roots."]}
+]

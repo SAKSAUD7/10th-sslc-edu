@@ -5,7 +5,7 @@ Karnataka SSLC Class 10 Maths (81E, 2026–27 book). Each folder holds the mp4, 
 | # | Video | Status |
 |---|---|---|
 | 01 | Tangents and Theorem 10.1 | done |
-| 02 | Tangents From an External Point | in progress |
+| 02 | Tangents From an External Point | done |
 | 03 | Tangent Problems Solved | in progress |
 | 04 | Tangent Proofs: Board Questions Solved | in progress |
 

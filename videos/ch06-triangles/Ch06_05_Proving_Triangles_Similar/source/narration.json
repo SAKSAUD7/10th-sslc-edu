@@ -1,0 +1,40 @@
+[
+{"id":"s1","segments":[
+"Prove that these two triangles are similar. This kind of question has appeared in twenty nineteen, twice in twenty twenty-four, and in twenty twenty-five, for two or three marks each.",
+"Almost every one is solved with the A A criterion: find two pairs of equal angles, and you are done. This video shows you where those angles hide.",
+"Chapter six, Triangles. Video five: proving triangles similar."]},
+{"id":"s2","segments":[
+"Here is the recipe. Step one: name the two triangles, and match the vertices in order.",
+"Step two: find two pairs of equal angles. They come from five places. A common angle shared by both triangles. Vertically opposite angles where two lines cross. Alternate angles from parallel lines. Right angles. Or angles that are given equal in the question.",
+"Step three: write the criterion, A A. Step four: if the question asks for a ratio or a product, write the ratio of corresponding sides and rearrange."]},
+{"id":"s3","segments":[
+"SSLC twenty nineteen, two marks. This is textbook example four. In the given figure, if P Q is parallel to R S, prove that triangle P O Q is similar to triangle S O R.",
+"P Q is parallel to R S, and P S is a transversal. So angle P equals angle S, alternate angles. In the same way, Q R is a transversal, so angle Q equals angle R.",
+"And angle P O Q equals angle S O R, vertically opposite angles. So by the A A A criterion, triangle P O Q is similar to triangle S O R."]},
+{"id":"s4","segments":[
+"SSLC twenty twenty-five, three marks. Two line segments A B and C D intersect each other at a point O. Join A C and B D such that A C is parallel to B D, and prove that triangle A O C is similar to triangle B O D.",
+"Draw it first. A B and C D cross at O. A C is on one side, B D on the other, and they are parallel.",
+"A C is parallel to B D, and A B is a transversal, so angle C A O equals angle D B O, alternate angles. With C D as the transversal, angle A C O equals angle B D O.",
+"Angle A O C equals angle B O D, vertically opposite. Three angle pairs, so triangle A O C is similar to triangle B O D. Notice the same pattern as twenty nineteen. Parallel lines and a crossing point always give similar triangles."]},
+{"id":"s5","segments":[
+"SSLC twenty twenty-four, the OR question, three marks. It is exercise six point three, question nine. Triangles A B C and A M P are right angled at B and M. Prove that C A over P A equals B C over M P.",
+"Find two angles. Angle A is common to both triangles. Angle A B C and angle A M P are both ninety degrees.",
+"So triangle A B C is similar to triangle A M P, by A A. A matches A, B matches M, and C matches P.",
+"Corresponding sides are in the same ratio. C A over P A equals B C over M P. Hence proved."]},
+{"id":"s6","segments":[
+"SSLC twenty twenty-four, three marks. It is exercise six point three, question thirteen. D is a point on side B C of triangle A B C such that angle A D C equals angle B A C. Prove that C A squared equals C B times C D.",
+"The product C B times C D tells us which triangles to use. We need C A, C B and C D in one ratio, so look at triangles A D C and B A C. Both contain angle C.",
+"Angle A D C equals angle B A C, given. Angle C is common. So triangle A D C is similar to triangle B A C, by A A. A matches B, D matches A, and C matches C.",
+"So C A over C B equals C D over C A. Cross multiply: C A squared equals C B times C D. Hence proved."]},
+{"id":"s7","segments":[
+"Sometimes the angles are not enough and we need S A S. Textbook example six. A B and C D meet at O, and O A times O B equals O C times O D. Show that angle A equals angle C, and angle B equals angle D.",
+"Turn the product into a ratio. O A over O C equals O D over O B. And angle A O D equals angle C O B, vertically opposite.",
+"Two sides in the same ratio with the included angle equal. So triangle A O D is similar to triangle C O B, by S A S. Corresponding angles are equal: angle A equals angle C, and angle D equals angle B."]},
+{"id":"s8","segments":[
+"One more from the exercise, question seven. Altitudes A D and C E of triangle A B C meet at P. Show that triangle A E P is similar to triangle C D P.",
+"Angle A E P and angle C D P are both ninety degrees, because A D and C E are altitudes. And angle A P E equals angle C P D, vertically opposite. So by A A, triangle A E P is similar to triangle C D P."]},
+{"id":"s9","segments":[
+"That completes chapter six. The board blueprint gives this chapter nine marks, and every paper from twenty fifteen to twenty twenty-six has asked it. The statement of B P T, a ratio question, a similarity proof, and one big theorem proof.",
+"Practise the questions on screen. Every one is solved with A A or S A S. Answers are in the source sheet.",
+"See you in chapter seven."]}
+]

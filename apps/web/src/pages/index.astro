@@ -13,6 +13,7 @@ const formulas = [
   'a₁⁄a₂ ≠ b₁⁄b₂', 'sin²θ + cos²θ = 1', 'd = √((x₂−x₁)² + (y₂−y₁)²)', 'P(E) + P(Ē) = 1', 'Area of sector = θ⁄360 × πr²',
   'Mode = l + (f₁−f₀)⁄(2f₁−f₀−f₂) × h', 'V = ⅓πr²h', 'tan θ = opposite⁄adjacent', 'Median = l + (n⁄2 − cf)⁄f × h', '√2 is irrational',
 ];
+const boardCount = new Set(chapters.flatMap((c) => c.videos.flatMap((v: any) => v.board.map((b: any) => `${b.year}-${b.q}-${c.n}`)))).size;
 const half = Math.ceil(formulas.length / 2);
 const rows = [formulas.slice(0, half), formulas.slice(half)];
 ---
@@ -107,6 +108,21 @@ const rows = [formulas.slice(0, half), formulas.slice(half)];
 
   <section class="band">
     <div class="wrap">
+      <a href="/maths/board-questions/" class="papers glass spot rv" data-liquid data-bezel="24" style="--h:42">
+        <span class="shine"></span>
+        <div class="pp-copy">
+          <span class="kicker">Past papers</span>
+          <h2>{boardCount} board questions, solved on video</h2>
+          <p class="lede">Every SSLC paper from 2015 to 2026. Filter by year, marks or chapter, try it yourself, then check the answer.</p>
+          <span class="btn primary">Open past papers →</span>
+        </div>
+        <div class="pp-years" aria-hidden="true">{catalog.subject.years.slice().reverse().map((y, i) => <span style={`--i:${i}`}>{y}</span>)}</div>
+      </a>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
       <div class="section-head rv"><span class="kicker">The whole book</span><h2>All 14 chapters, in textbook order</h2></div>
       <div class="mini">
         {chapters.map((c, i) => (
@@ -195,6 +211,12 @@ const rows = [formulas.slice(0, half), formulas.slice(half)];
   .step-art { margin-top: 10px; max-width: 240px; }
   @media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
 
+  .papers { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 30px; align-items: center; padding: clamp(24px, 4vw, 48px); border-radius: 34px; }
+  .pp-copy { display: grid; gap: 16px; justify-items: start; }
+  .pp-years { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .pp-years span { text-align: center; padding: 14px 6px; border-radius: 16px; font: 800 clamp(16px, 2vw, 22px) var(--display); background: rgb(255 255 255 / .05); border: 1px solid var(--line); color: #dfe7ff; transition: transform .5s var(--spring), background .3s, color .3s; transition-delay: calc(var(--i) * 25ms); }
+  .papers:hover .pp-years span { transform: translateY(-4px); background: rgb(255 200 61 / .14); color: var(--amber); }
+  @media (max-width: 760px) { .papers { grid-template-columns: 1fr; } .pp-years { grid-template-columns: repeat(4, 1fr); } }
   .mini { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
   .mini-c { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 18px; border: 1px solid var(--line); background: rgb(255 255 255 / .025); transition: background .3s, border-color .3s, transform .4s var(--spring); min-height: 60px; }
   .mini-c:hover { background: hsl(var(--h) 80% 50% / .12); border-color: hsl(var(--h) 90% 60% / .4); transform: translateY(-3px); }

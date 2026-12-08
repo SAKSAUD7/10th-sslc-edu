@@ -1,0 +1,14 @@
+{
+  "name": "@ace/catalog",
+  "private": true,
+  "type": "module",
+  "description": "Scans videos/ and writes the site's catalog.json. New video folders appear on the site automatically.",
+  "main": "dist/catalog.json",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "media": "node src/media.mjs"
+  },
+  "dependencies": {
+    "marked": "^15.0.0"
+  }
+}

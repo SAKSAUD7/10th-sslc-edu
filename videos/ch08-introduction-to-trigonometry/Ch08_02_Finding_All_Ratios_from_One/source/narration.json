@@ -1,0 +1,66 @@
+[
+{
+"id": "s1",
+"segments": [
+"If you know just one trigonometric ratio of an angle, you can find all the other five. One ratio is enough to draw the whole triangle.",
+"This question type appears almost every year, for one or two marks. Chapter eight, video two: finding all the ratios from one."
+]
+},
+{
+"id": "s2",
+"segments": [
+"Textbook example one. Given tan A equals four by three, find the other ratios.",
+"Draw a right triangle A B C, right-angled at B. tan A is B C over A B, so take B C as four k and A B as three k, where k is positive.",
+"By Pythagoras, A C squared is sixteen k squared plus nine k squared, twenty-five k squared. So A C is five k.",
+"Now read off every ratio. sin A is four by five, cos A is three by five. Flip them for the rest: cot A is three by four, cosec A is five by four and sec A is five by three. The k always cancels."
+]
+},
+{
+"id": "s3",
+"segments": [
+"SSLC twenty fifteen, two marks. If twenty-four tan theta equals seven, find sin theta and cos theta.",
+"First, tan theta is seven by twenty-four. So the opposite side is seven and the adjacent side is twenty-four.",
+"The hypotenuse is the root of forty-nine plus five hundred seventy-six, which is root six twenty-five, twenty-five. So sin theta is seven by twenty-five and cos theta is twenty-four by twenty-five."
+]
+},
+{
+"id": "s4",
+"segments": [
+"SSLC twenty nineteen, two marks. If sin theta is twelve by thirteen, find cos theta and tan theta.",
+"Opposite twelve, hypotenuse thirteen. The adjacent side is the root of one sixty-nine minus one forty-four, root twenty-five, five.",
+"So cos theta is five by thirteen, and tan theta is twelve by five. Remember the common triples: three four five, five twelve thirteen, seven twenty-four twenty-five, eight fifteen seventeen."
+]
+},
+{
+"id": "s5",
+"segments": [
+"Textbook example four. In triangle A B C, right-angled at B, tan A equals one. Verify that two sin A cos A equals one.",
+"tan A is one, so B C equals A B. Call both k. Then A C is k root two.",
+"sin A and cos A are both one by root two. Two times one by root two times one by root two is two by two, which is one. Verified."
+]
+},
+{
+"id": "s6",
+"segments": [
+"Textbook example five needs one extra step. In triangle O P Q, right-angled at P, O P is seven centimetres and O Q minus P Q is one centimetre. Find sin Q and cos Q.",
+"Write O Q as one plus P Q. Pythagoras gives one plus P Q, the whole squared, equals forty-nine plus P Q squared. The P Q squared terms cancel, leaving one plus two P Q equals forty-nine.",
+"So P Q is twenty-four and O Q is twenty-five. For angle Q, the opposite side is O P. sin Q is seven by twenty-five and cos Q is twenty-four by twenty-five."
+]
+},
+{
+"id": "s7",
+"segments": [
+"Textbook example three. In triangle A C B, right-angled at C, A B is twenty-nine and B C is twenty-one, with angle theta at B. Find cos squared theta plus sin squared theta.",
+"A C is the root of twenty-nine squared minus twenty-one squared, root four hundred, twenty. sin theta is twenty by twenty-nine and cos theta is twenty-one by twenty-nine.",
+"Squaring and adding gives four hundred plus four forty-one, over eight forty-one, which is exactly one. That is no accident. It is the first trigonometric identity, and we prove it in video five."
+]
+},
+{
+"id": "s8",
+"segments": [
+"The method every time: write the given ratio as a fraction of two sides, find the third side by Pythagoras, then read off what you need.",
+"Practise these four from exercise eight point one. The answers are in the source sheet.",
+"Next video: the ratios of the special angles zero, thirty, forty-five, sixty and ninety degrees."
+]
+}
+]

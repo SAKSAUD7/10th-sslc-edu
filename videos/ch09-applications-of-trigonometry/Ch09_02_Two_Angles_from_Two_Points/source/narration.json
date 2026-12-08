@@ -1,0 +1,57 @@
+[
+{
+"id": "s1",
+"segments": [
+"When the observer moves, or the sun moves, we get two angles and two right triangles that share one height. Two triangles give two equations, and that is enough to find two unknowns.",
+"Chapter nine, video two: two angles from two points."
+]
+},
+{
+"id": "s2",
+"segments": [
+"Textbook example five. The shadow of a tower is forty metres longer when the sun's altitude is thirty degrees than when it is sixty degrees. Find the height of the tower.",
+"Let the height be h and the shorter shadow x. In the sixty degree triangle, tan sixty equals h over x, so h equals x root three.",
+"In the thirty degree triangle, tan thirty equals h over x plus forty. Substitute h: x root three over x plus forty equals one by root three. So three x equals x plus forty, x is twenty, and h is twenty root three metres."
+]
+},
+{
+"id": "s3",
+"segments": [
+"SSLC twenty seventeen, three marks. The angle of elevation of the top of a flag post from a point C is thirty degrees. After walking six metres towards the post, to X, it is sixty degrees. Find the height.",
+"Let the height be h. From the sixty degree triangle, B X is h by root three. From the thirty degree triangle, B C is h root three.",
+"B C minus B X is the six metres walked. h root three minus h by root three is two h by root three, so two h by root three equals six, and h is three root three, about five point two metres."
+]
+},
+{
+"id": "s4",
+"segments": [
+"SSLC twenty eighteen, three marks. An aircraft flies horizontally at a height of three thousand six hundred root three metres. Its angle of elevation changes from thirty to sixty degrees in twenty-four seconds. Find its speed.",
+"At thirty degrees, the horizontal distance is the height times root three, which is ten thousand eight hundred metres. At sixty degrees, it is the height divided by root three, which is three thousand six hundred metres.",
+"The plane flew the difference, seven thousand two hundred metres, in twenty-four seconds. That is three hundred metres per second, or one thousand and eighty kilometres per hour."
+]
+},
+{
+"id": "s5",
+"segments": [
+"SSLC twenty twenty-two, four marks, and it is exercise nine point one, question thirteen. From the top of a seventy-five metre lighthouse, the angles of depression of two ships are thirty and forty-five degrees. One ship is behind the other. Find the distance between them.",
+"The angle of depression equals the angle of elevation from each ship. For forty-five degrees, tan forty-five is one, so the nearer ship is seventy-five metres away. For thirty degrees, the farther ship is seventy-five root three metres away.",
+"The gap is seventy-five root three minus seventy-five, which is seventy-five times root three minus one, about fifty-four point nine metres."
+]
+},
+{
+"id": "s6",
+"segments": [
+"SSLC twenty nineteen, four marks. The angles of elevation of the top of a tower from two points four metres and nine metres from its base, on the same line, are complementary. Find the height.",
+"Complementary means they add up to ninety degrees. Call them theta and ninety minus theta. From the nearer point, tan theta is h by four.",
+"In the farther triangle, the angle at the top of the tower is theta, because the angles of a right triangle add to one eighty. From that top angle, tan theta is nine over h. So h by four equals nine by h, h squared is thirty-six, and the height is six metres."
+]
+},
+{
+"id": "s7",
+"segments": [
+"The pattern: write one equation from each triangle, connect them through the shared height or the known difference in distances, then solve.",
+"Try these four from exercise nine point one. The answers are in the source sheet.",
+"Next video: two objects, such as a tower and a building."
+]
+}
+]

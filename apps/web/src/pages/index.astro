@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import VideoCard from '../components/VideoCard.astro';
 import Motif from '../components/Motif.astro';
 import { catalog, chapters, latest, allVideos, hue, chapterUrl, videoUrl, clock } from '../lib/catalog';
+import { deck } from '../lib/board';
 const lookup = Object.fromEntries(allVideos.map((v) => [v.id, { t: v.title, u: videoUrl({ path: v.chapterPath }, v), p: `/${v.poster}`, c: `Chapter ${v.chapter} · ${v.chapterShort} · Video ${v.n}` }]));
 
 const s = catalog.stats;
@@ -101,7 +102,7 @@ const rows = [formulas.slice(0, half), formulas.slice(half)];
       <div class="steps">
         <div class="step glass rv"><span class="step-n">1</span><h3>See the idea move</h3><p class="muted">Diagrams build themselves on screen: factor trees branch, parabolas cross the axis, tangents touch the circle.</p><div class="step-art"><Motif motif="tree" hue={168} /></div></div>
         <div class="step glass rv" style="--d:.08s"><span class="step-n">2</span><h3>Solve real board questions</h3><p class="muted">Every lesson works through questions from verified SSLC papers, with the paper, year and marks shown.</p><div class="step-art"><Motif motif="lines" hue={200} /></div></div>
-        <div class="step glass rv" style="--d:.16s"><span class="step-n">3</span><h3>Practise with answers</h3><p class="muted">Each video ends with a practice list and hints. The answers are on the lesson page, under the video.</p><div class="step-art"><Motif motif="steps" hue={150} /></div></div>
+        <div class="step glass rv" style="--d:.16s"><span class="step-n">3</span><h3>Practise with answers</h3><p class="muted">Each video ends with a practice list and hints. The answers are under the video, and the board questions become flashcards on the Practice page.</p><div class="step-art"><Motif motif="steps" hue={150} /></div></div>
       </div>
     </div>
   </section>
@@ -117,6 +118,30 @@ const rows = [formulas.slice(0, half), formulas.slice(half)];
           <span class="btn primary">Open past papers →</span>
         </div>
         <div class="pp-years" aria-hidden="true">{catalog.subject.years.slice().reverse().map((y, i) => <span style={`--i:${i}`}>{y}</span>)}</div>
+      </a>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap tools">
+      <a href="/maths/practice/" class="tool glass spot rv" data-liquid data-bezel="22" style="--h:168">
+        <div class="stack" aria-hidden="true"><div class="sk">
+          <span class="fc f3"></span><span class="fc f2"></span>
+          <span class="fc f1"><em>2025 · Q31 · 3 marks</em><b>Probability of a perfect square from cards 1–20?</b><i>Show answer</i></span>
+        </div></div>
+        <span class="kicker">Practice</span>
+        <h2>{deck.length} flashcards from real papers</h2>
+        <p class="muted">Pick chapters and marks, try each question, then check. Anything you miss comes back first next time.</p>
+        <span class="btn primary">Start practising →</span>
+      </a>
+      <a href="/me/" class="tool glass spot rv" data-liquid data-bezel="22" style="--h:258;--d:.08s">
+        <div class="rings" aria-hidden="true">
+          {[[0.72, 168], [0.48, 200], [0.3, 258]].map(([p, h], i) => <svg viewBox="0 0 100 100" style={`--s:${1 - i * 0.24}`}><circle cx="50" cy="50" r="44" class="rt" /><circle cx="50" cy="50" r="44" class="rf" pathLength="1" style={`stroke:hsl(${h} 90% 62%);--p:${1 - p}`} /></svg>)}
+        </div>
+        <span class="kicker">My study</span>
+        <h2>Your progress, saved lessons and notes</h2>
+        <p class="muted">See what you've watched in every chapter, keep a streak, save lessons for later and write time-stamped notes under any video.</p>
+        <span class="btn ghost">Open my study →</span>
       </a>
     </div>
   </section>
@@ -211,6 +236,28 @@ const rows = [formulas.slice(0, half), formulas.slice(half)];
   .step-art { margin-top: 10px; max-width: 240px; }
   @media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
 
+  .tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 18px; }
+  .tool { display: grid; gap: 12px; align-content: start; justify-items: start; padding: clamp(22px, 3.4vw, 36px); border-radius: 32px; }
+  .tool h2 { font-size: clamp(24px, 2.8vw, 32px); }
+  .tool .btn.ghost { border: 1px solid rgb(255 255 255 / .18); }
+  .stack, .rings { position: relative; height: 170px; width: 100%; margin-bottom: 8px; }
+  .sk { position: relative; width: min(320px, 88%); height: 140px; margin: 12px auto 0; }
+  .fc { position: absolute; inset: 0; border-radius: 20px; background: rgb(255 255 255 / .06); border: 1px solid rgb(255 255 255 / .12); transition: transform .6s var(--spring); }
+  .fc.f3 { transform: rotate(-7deg) translateY(8px); }
+  .fc.f2 { transform: rotate(5deg) translateY(4px); background: rgb(255 255 255 / .08); }
+  .fc.f1 { display: grid; align-content: center; gap: 8px; padding: 16px 20px; background: linear-gradient(160deg, rgb(26 70 80), rgb(20 36 70)); box-shadow: 0 20px 50px -20px rgb(47 230 200 / .5); }
+  .fc em { font: 600 12px var(--body); color: var(--amber); font-style: normal; }
+  .fc b { font: 700 16px/1.3 var(--display); }
+  .fc i { font-style: normal; font-size: 13px; color: var(--teal); font-weight: 700; }
+  .tool:hover .fc.f3 { transform: rotate(-12deg) translate(-26px, 6px); }
+  .tool:hover .fc.f2 { transform: rotate(10deg) translate(26px, 2px); }
+  .tool:hover .fc.f1 { transform: translateY(-6px); }
+  .rings svg { position: absolute; left: 50%; top: 50%; width: 160px; height: 160px; translate: -50% -50%; scale: var(--s); transform: rotate(-90deg); }
+  .rings circle { fill: none; stroke-width: 9; }
+  .rings .rt { stroke: rgb(255 255 255 / .07); }
+  .rings .rf { stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.4s var(--spring); }
+  .tool.in .rings .rf { stroke-dashoffset: var(--p); }
+  @media (prefers-reduced-motion: reduce) { .rings .rf { transition: none; } }
   .papers { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 30px; align-items: center; padding: clamp(24px, 4vw, 48px); border-radius: 34px; }
   .pp-copy { display: grid; gap: 16px; justify-items: start; }
   .pp-years { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }

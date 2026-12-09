@@ -4,7 +4,7 @@ import '@fontsource-variable/plus-jakarta-sans';
 import '../styles/global.css';
 import { chapters, allVideos, chapterUrl, videoUrl, clock } from '../lib/catalog';
 
-interface Props { title: string; description?: string; search?: string; active?: 'home' | 'maths' | 'papers'; }
+interface Props { title: string; description?: string; search?: string; active?: 'home' | 'maths' | 'papers' | 'practice' | 'me'; }
 const { title, active,
   description = 'Free animated video lessons for Karnataka SSLC Class 10 Maths (81-E, 2026-27 book), chapter by chapter, with past board questions solved in full.',
   search = 'ACE is a free video course for Karnataka SSLC Class 10 Mathematics. Students pick a chapter and watch animated lessons that solve real board-exam questions, with notes and practice answers. Dark, glassy, animated design.' } = Astro.props;
@@ -36,7 +36,11 @@ const glyphs = [['π', 8, 18], ['√', 82, 12], ['Σ', 70, 62], ['θ', 14, 70], 
     <nav class="links" aria-label="Main">
       <a class="l hide-sm" href="/" aria-current={active === 'home' ? 'page' : undefined}>Home</a>
       <a class="l" href="/maths/" aria-current={active === 'maths' ? 'page' : undefined}>Maths</a>
-      <a class="l" href="/maths/board-questions/" aria-current={active === 'papers' ? 'page' : undefined}>Past papers</a>
+      <a class="l" href="/maths/practice/" aria-current={active === 'practice' ? 'page' : undefined}>Practice</a>
+      <a class="l hide-sm" href="/maths/board-questions/" aria-current={active === 'papers' ? 'page' : undefined}>Past papers</a>
+      <a class="l" href="/me/" aria-current={active === 'me' ? 'page' : undefined} aria-label="My study">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+        <span class="hide-md">My study</span></a>
       <button class="l" type="button" data-open-palette aria-label="Search videos">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <span class="hide-sm">Search</span><span class="kbd">/</span>
@@ -55,6 +59,8 @@ const glyphs = [['π', 8, 18], ['√', 82, 12], ['Σ', 70, 62], ['θ', 14, 70], 
       <div style="display:grid;gap:8px;align-content:start">
         <a href="/maths/">All Maths chapters</a>
         <a href="/maths/board-questions/">Past board questions, solved</a>
+        <a href="/maths/practice/">Practise with flashcards</a>
+        <a href="/me/">My study: progress, saved lessons, notes</a>
         <a href="https://github.com/SAKSAUD7/10th-sslc-edu">Source and research on GitHub</a>
         <span class="muted">Textbook: KTBS 81-E, 2026–27 edition</span>
       </div>

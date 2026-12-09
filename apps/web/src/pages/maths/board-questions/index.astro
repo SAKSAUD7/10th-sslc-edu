@@ -1,18 +1,8 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { chapters, hue, videoUrl, catalog } from '../../../lib/catalog';
+import { chapters, hue, catalog } from '../../../lib/catalog';
+import { boardItems as items } from '../../../lib/board';
 
-type Item = { key: string; year: number; paper: string; q: string; marks: number; question: string; answer: string; ch: number; chShort: string; vids: { url: string; title: string; n: number }[] };
-const map = new Map<string, Item>();
-for (const c of chapters) for (const v of c.videos) for (const b of (v as any).board as any[]) {
-  const key = `${b.year}-${b.q}-${c.n}`;
-  const it = map.get(key) ?? { key, year: b.year, paper: b.paper, q: b.q, marks: b.marks, question: b.question, answer: b.answer, ch: c.n, chShort: c.short, vids: [] };
-  if (!it.question && b.question) it.question = b.question;
-  if (!it.answer && b.answer) it.answer = b.answer;
-  if (!it.vids.some((x) => x.url === videoUrl(c, v))) it.vids.push({ url: videoUrl(c, v), title: v.title, n: v.n });
-  map.set(key, it);
-}
-const items = [...map.values()].sort((a, b) => b.year - a.year || parseFloat(a.q) - parseFloat(b.q));
 const years = [...new Set(items.map((i) => i.year))].sort((a, b) => b - a);
 const marks = [...new Set(items.map((i) => i.marks).filter(Boolean))].sort();
 ---
@@ -22,6 +12,7 @@ const marks = [...new Set(items.map((i) => i.marks).filter(Boolean))].sort();
     <nav class="crumbs rv"><a href="/">ACE</a><a href="/maths/">Maths</a></nav>
     <h1 class="rv" style="--d:.05s">Past board questions, solved</h1>
     <p class="lede rv" style="--d:.1s">{items.length} questions from {catalog.subject.years.length} SSLC papers (2015–2026) are worked through in full in the videos. Filter by year, marks or chapter, try the question, then check the answer or watch the solution.</p>
+    <a class="btn primary rv" style="--d:.15s" href="/maths/practice/">Practise them as flashcards →</a>
   </section>
 
   <section class="wrap">

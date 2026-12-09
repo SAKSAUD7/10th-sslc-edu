@@ -17,6 +17,7 @@ const tabs = [
   v.practiceHtml && { id: 'practice', label: 'Practice & answers' },
   v.notesHtml && { id: 'notes', label: 'Lesson notes & sources' },
   v.transcript.length && { id: 'transcript', label: 'Transcript' },
+  { id: 'mine', label: 'My notes' },
 ].filter(Boolean) as { id: string; label: string }[];
 ---
 <Base title={v.title} active="maths" description={`${v.title}: Chapter ${c.n} ${c.title}, video ${v.n}. Free ACE lesson for Karnataka SSLC Class 10 Maths with board questions solved.`}
@@ -50,15 +51,17 @@ const tabs = [
             <button type="button" data-q="hd" aria-pressed="false">1080p HD</button>
           </div>}
           <button type="button" class="mark" data-mark aria-pressed="false">✓ Mark as watched</button>
+          <button type="button" class="mark save" data-save aria-pressed="false">☆ Save</button>
           <span class="hint muted">Space play · ← → 10 s · F full screen</span>
         </div>
 
         <header class="vhead">
           <span class="vk">Chapter {c.n} · Video {v.n} of {c.videos.length}{v.duration ? ` · ${clock(v.duration)}` : ''}</span>
           <h1>{v.title}</h1>
+          {(v as any).board.length > 0 && <p class="solves">Solves {(v as any).board.length} past board question{(v as any).board.length > 1 ? 's' : ''} in full · <a href={`/maths/practice/#ch${c.n}`}>Practise Chapter {c.n} board questions →</a></p>}
         </header>
 
-        {tabs.length > 0 && (
+        {(
           <div class="tabs" data-tabs>
             <div class="tablist glass" role="tablist" aria-label="About this lesson">
               {tabs.map((t, k) => <button role="tab" type="button" id={`tab-${t.id}`} aria-controls={`panel-${t.id}`} aria-selected={k === 0 ? 'true' : 'false'} tabindex={k === 0 ? 0 : -1}>{t.label}</button>)}
@@ -72,6 +75,13 @@ const tabs = [
             {v.transcript.length > 0 && <div class="panel glass prose transcript" role="tabpanel" id="panel-transcript" aria-labelledby="tab-transcript" hidden>
               {v.transcript.map((p) => <p>{p}</p>)}
             </div>}
+            <div class="panel glass mine" role="tabpanel" id="panel-mine" aria-labelledby="tab-mine" hidden>
+              <span id="my-notes"></span>
+              <div class="mn-top"><span class="muted">Your own notes for this lesson. They save as you type, in this browser only.</span>
+                <button type="button" class="btn ghost glass mn-stamp" data-stamp>+ Add the time <b data-stamp-t>0:00</b></button></div>
+              <textarea data-note rows="8" placeholder="e.g. 3:40 Why the class mark is (upper + lower) ÷ 2. Remember to write units in the final answer."></textarea>
+              <div class="mn-foot"><span class="muted" data-note-state></span><a href="/me/">All my notes →</a></div>
+            </div>
           </div>
         )}
       </div>
@@ -101,6 +111,7 @@ const tabs = [
 </Base>
 
 <script>
+  import { study } from '../../../../scripts/study';
   function initPlayer() {
     const root = document.querySelector<HTMLElement>('[data-player]');
     if (!root || root.dataset.ready) return;
@@ -131,6 +142,29 @@ const tabs = [
     const setMark = (on: boolean) => { if (markBtn) { markBtn.setAttribute('aria-pressed', String(on)); markBtn.textContent = on ? '✓ Watched' : '✓ Mark as watched'; } };
     setMark(!!saved?.done);
     markBtn?.addEventListener('click', () => { const on = markBtn.getAttribute('aria-pressed') !== 'true'; save({ done: on }); setMark(on); });
+    // Save for later, and personal notes with a time-stamp button. Kept in this browser (scripts/study.ts).
+    const saveBtn = document.querySelector<HTMLButtonElement>('[data-save]');
+    const setSave = (on: boolean) => { if (saveBtn) { saveBtn.setAttribute('aria-pressed', String(on)); saveBtn.textContent = on ? '★ Saved' : '☆ Save'; } };
+    setSave(!!study.saved()[id]);
+    saveBtn?.addEventListener('click', () => setSave(study.toggleSaved(id)));
+    const note = document.querySelector<HTMLTextAreaElement>('[data-note]');
+    const noteState = document.querySelector<HTMLElement>('[data-note-state]');
+    const stampT = document.querySelector<HTMLElement>('[data-stamp-t]');
+    const fmt = (t: number) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+    if (note) {
+      const mine = study.notes()[id];
+      note.value = mine?.text || '';
+      if (mine) noteState!.textContent = 'Saved';
+      let nt = 0;
+      note.addEventListener('input', () => { noteState!.textContent = 'Saving…'; clearTimeout(nt); nt = window.setTimeout(() => { study.setNote(id, note.value); noteState!.textContent = note.value.trim() ? 'Saved' : ''; }, 400); });
+      video.addEventListener('timeupdate', () => { if (stampT) stampT.textContent = fmt(video.currentTime); });
+      document.querySelector('[data-stamp]')?.addEventListener('click', () => {
+        const at = note.selectionStart ?? note.value.length;
+        const pre = note.value.slice(0, at), ins = `${pre && !pre.endsWith('\n') ? '\n' : ''}${fmt(video.currentTime)} `;
+        note.setRangeText(ins, at, note.selectionEnd ?? at, 'end');
+        note.focus(); note.dispatchEvent(new Event('input'));
+      });
+    }
     const up = root.querySelector<HTMLElement>('.upnext');
     let timer = 0;
     video.addEventListener('ended', () => {
@@ -224,7 +258,9 @@ const tabs = [
           if (d) { const n = btns[(k + d + btns.length) % btns.length]; n.focus(); select(n); }
         });
       });
-      requestAnimationFrame(() => place(btns[0]));
+      const mineBtn = btns.find((b) => b.id === 'tab-mine');
+      if (location.hash === '#my-notes' && mineBtn) { select(mineBtn); requestAnimationFrame(() => tabs.scrollIntoView({ block: 'start' })); }
+      requestAnimationFrame(() => place(btns.find((x) => x.getAttribute('aria-selected') === 'true') || btns[0]));
       addEventListener('resize', () => { const s = btns.find((x) => x.getAttribute('aria-selected') === 'true'); if (s) place(s); });
     }
   }
@@ -280,6 +316,19 @@ const tabs = [
   :global(.spbar .btn) { min-height: 42px; padding: 0 18px; font-size: 14px; }
   .src { font-size: 14px; margin-top: 18px; }
   .transcript p { max-width: 70ch; }
+  .mark.save[aria-pressed='true'] { color: #1d1500 !important; background: var(--amber) !important; }
+  .solves { color: var(--muted); font-size: 15px; margin-top: 8px; }
+  .solves a { color: var(--sky); font-weight: 600; }
+  .mine { display: grid; gap: 12px; }
+  .mine[hidden] { display: none; }
+  #my-notes { position: absolute; scroll-margin-top: 100px; }
+  .mn-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+  .mn-stamp { min-height: 42px; padding: 0 16px; font-size: 14.5px; border: 1px solid rgb(255 255 255 / .16); }
+  .mn-stamp b { font-variant-numeric: tabular-nums; color: var(--teal); }
+  .mine textarea { width: 100%; resize: vertical; min-height: 180px; padding: 14px 16px; border-radius: 16px; border: 1px solid var(--line); background: rgb(5 9 21 / .55); color: var(--text); font: 16px/1.6 var(--body); outline: none; }
+  .mine textarea:focus { border-color: rgb(47 230 200 / .5); box-shadow: 0 0 0 3px rgb(47 230 200 / .15); }
+  .mn-foot { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; }
+  .mn-foot a { color: var(--sky); font-weight: 600; }
 
   .side { display: grid; gap: 14px; position: sticky; top: 96px; }
   @media (max-width: 1040px) { .side { position: static; } }

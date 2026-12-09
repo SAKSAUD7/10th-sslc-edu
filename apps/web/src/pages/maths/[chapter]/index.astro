@@ -71,6 +71,7 @@ const kinds = Object.entries(c.blueprint as Record<string, number>).map(([m, n])
       </div>
       <p class="muted small">Past evidence, not a prediction. 2021 was a 40-mark paper.</p>
       {c.videos.some((v: any) => v.board.length) && <a class="blink" href={`/maths/board-questions/#ch${c.n}`}>See the {new Set(c.videos.flatMap((v: any) => v.board.map((b: any) => `${b.year}-${b.q}`))).size} board questions from this chapter, solved →</a>}
+      {c.videos.some((v: any) => v.board.length) && <a class="blink" href={`/maths/practice/#ch${c.n}`}>Practise them as flashcards →</a>}
     </div>
   </section>
 

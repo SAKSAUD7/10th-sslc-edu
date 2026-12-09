@@ -34,6 +34,9 @@ const ls = (d) => { try { return fs.readdirSync(d, { withFileTypes: true }); } c
 const read = (f) => { try { return fs.readFileSync(f, 'utf8'); } catch { return null; } };
 // Narration read out of the Manim sources by transcripts/build_all.py (for videos whose lines live in variables).
 const extracted = JSON.parse(read(path.join(pkg, 'data/transcripts.json')) || '{}');
+// Site text and switches edited in the admin portal (/admin/).
+const site = JSON.parse(read(path.join(pkg, 'data/site.json')) || '{}');
+const hidden = new Set(site.hiddenVideos || []);
 const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 function probeDuration(file) {
@@ -99,6 +102,7 @@ function notesFor(dir, id) {
   const f = ls(dir).find((e) => e.isFile() && /(_notes|_source_sheet)\.md$/i.test(e.name));
   if (!f) return { title: null, html: null, file: null, board: [] };
   let md = read(path.join(dir, f.name));
+  const raw = md;
   const h1 = /^#\s+(.+)$/m.exec(md);
   const title = h1 ? h1[1].split('·').pop().trim() : null;
   md = md.replace(/^#\s+.+\n/, '');
@@ -109,7 +113,7 @@ function notesFor(dir, id) {
   const practice = parts.filter(isPractice).join('\n');
   const rest = parts.filter((p) => !isPractice(p)).join('\n');
   return {
-    title, runtime, file: f.name, board: boardQuestions(md),
+    title, runtime, file: f.name, md: raw, board: boardQuestions(md),
     html: marked.parse(rest),
     practiceHtml: practice ? marked.parse(practice) : null,
   };
@@ -147,6 +151,7 @@ for (const root of roots) {
       const mp4 = ls(dir).find((e) => e.isFile() && e.name.endsWith('.mp4'));
       if (!mp4) continue;
       const id = `Ch${vm[1]}_${vm[2]}`;
+      if (hidden.has(id)) continue;
       const notes = notesFor(dir, id);
       const chMeta = meta.chapters.find((c) => c.n === +vm[1]);
       let title = notes.title || vm[3].replace(/_/g, ' ');
@@ -170,6 +175,8 @@ for (const root of roots) {
         sourceFile: mp4.name,
         notesHtml: notes.html,
         practiceHtml: notes.practiceHtml,
+        notesMd: notes.md ?? null,
+        notesFile: notes.file ? `videos/${chDir.name}/${vDir.name}/${notes.file}` : null,
         notesUrl: notes.file ? `https://github.com/${REPO}/blob/main/videos/${chDir.name}/${vDir.name}/${notes.file}` : null,
         codeUrl: `https://github.com/${REPO}/tree/main/videos/${chDir.name}/${vDir.name}/source`,
         transcript: transcript(dir, id),
@@ -197,6 +204,7 @@ const all = chapters.flatMap((c) => c.videos);
 const catalog = {
   generatedAt: new Date().toISOString(),
   subject: meta.subject,
+  site,
   stats: {
     videos: all.length,
     minutes: Math.round(all.reduce((s, v) => s + (v.duration || 0), 0) / 60),

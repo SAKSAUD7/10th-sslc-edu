@@ -37,6 +37,23 @@ Transcripts come from `narration.json` when there is one. Videos whose narration
 - **My study** (`/me/`): lessons watched, day streak, progress per chapter, saved lessons, time-stamped notes written under any video, and questions to revise. All of it stays in the student's browser (localStorage); nothing is sent anywhere.
 - Install it as an app (manifest + `sw.js`): pages already opened, styles and posters work offline. Videos still need a connection.
 
+## Admin portal (`/admin/`)
+
+An admin area at `https://saksaud7.github.io/10th-sslc-edu/admin/` for managing the site without touching code. It has no server: it talks to GitHub straight from the browser, and every save is one commit. The Site workflow then republishes the website in about 3–5 minutes.
+
+**Sign in, once per device.** Create a fine-grained personal access token at GitHub → Settings → Developer settings → Fine-grained tokens: repository access *Only select repositories* → `10th-sslc-edu`, permissions **Contents**, **Actions** and **Pull requests** set to *Read and write*. Paste it on the admin's sign-in page. It is kept in that browser only. Without a token, "Look around in demo mode" shows everything but saves nothing.
+
+| Screen | What you can do |
+|---|---|
+| Dashboard | Counts, things that need attention (missing notes, no board questions), last publishes, recent changes, quick actions. |
+| Chapters | Edit each chapter's name, card text, textbook part and pages, card picture, blueprint (total marks worked out) and marks per year (`packages/catalog/data/chapters.json`). |
+| Videos | Search and filter all videos. Per video: edit the title and notes in Markdown with a live preview, see and add board questions, edit the transcript, hide or show it on the site, replace the MP4 (up to 95 MB). |
+| Add a video | Pick chapter and number, give a title, upload the MP4 and notes: creates `videos/chNN-…/ChNN_NN_<Title>/` in one commit. |
+| Board questions | All past-paper questions in one table, filtered by year, chapter or wording; add one to any video. They feed Past papers and the Practice flashcards. |
+| Site content | The announcement pop-up, the home page headline and the footer note (`packages/catalog/data/site.json`), with live previews. |
+| Publishing | How publishing works, the last runs, Pages and media status, and "Publish now". |
+| Settings | Save straight to `main` (live in minutes), or send changes to a `cms-edits` branch and pull request for review first. |
+
 ## Run the site locally
 
 ```

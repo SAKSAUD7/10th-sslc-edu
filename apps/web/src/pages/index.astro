@@ -14,6 +14,7 @@ const formulas = [
   'a₁⁄a₂ ≠ b₁⁄b₂', 'sin²θ + cos²θ = 1', 'd = √((x₂−x₁)² + (y₂−y₁)²)', 'P(E) + P(Ē) = 1', 'Area of sector = θ⁄360 × πr²',
   'Mode = l + (f₁−f₀)⁄(2f₁−f₀−f₂) × h', 'V = ⅓πr²h', 'tan θ = opposite⁄adjacent', 'Median = l + (n⁄2 − cf)⁄f × h', '√2 is irrational',
 ];
+const site = (catalog as any).site || {};
 const boardCount = new Set(chapters.flatMap((c) => c.videos.flatMap((v: any) => v.board.map((b: any) => `${b.year}-${b.q}-${c.n}`)))).size;
 const half = Math.ceil(formulas.length / 2);
 const rows = [formulas.slice(0, half), formulas.slice(half)];
@@ -23,8 +24,8 @@ const rows = [formulas.slice(0, half), formulas.slice(half)];
     <canvas class="graph" data-graph aria-hidden="true"></canvas>
     <div class="hero-copy">
       <span class="chip live rv">{s.chaptersStarted === s.chapters ? `All ${s.chapters} chapters · ${s.videos} lessons` : `${s.videos} lessons and counting`} · 2026–27 book</span>
-      <h1 class="rv" style="--d:.06s">SSLC Maths,<br /><span class="grad">made visible.</span></h1>
-      <p class="lede rv" style="--d:.12s">Animated lessons for every chapter of the Karnataka Class 10 Maths textbook (81-E). Each one builds the idea step by step, then solves real board questions from 2015 to 2026 in full.</p>
+      <h1 class="rv" style="--d:.06s">{site.hero?.title ?? 'SSLC Maths,'}<br /><span class="grad">{site.hero?.highlight ?? 'made visible.'}</span></h1>
+      <p class="lede rv" style="--d:.12s">{site.hero?.lede}</p>
       <div class="hero-cta rv" style="--d:.18s">
         <a class="btn primary" href="/maths/">Start learning <span aria-hidden="true">→</span></a>
         {latest[0] && <a class="btn ghost glass" data-liquid data-bezel="14" href={videoUrl({ path: latest[0].chapterPath }, latest[0])}>▶ Watch the newest</a>}

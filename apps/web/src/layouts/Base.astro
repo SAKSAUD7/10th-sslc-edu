@@ -2,7 +2,9 @@
 import '@fontsource-variable/inter';
 import '@fontsource-variable/plus-jakarta-sans';
 import '../styles/global.css';
-import { chapters, allVideos, chapterUrl, videoUrl, clock } from '../lib/catalog';
+import { chapters, allVideos, chapterUrl, videoUrl, clock, catalog } from '../lib/catalog';
+const site = (catalog as any).site || {};
+const ann = site.announcement;
 
 interface Props { title: string; description?: string; search?: string; active?: 'home' | 'maths' | 'papers' | 'practice' | 'me'; }
 const { title, active,
@@ -50,13 +52,14 @@ const glyphs = [['π', 8, 18], ['√', 82, 12], ['Σ', 70, 62], ['θ', 14, 70], 
     </nav>
   </header>
 
+  {ann?.on && ann.text && <div class="ann" role="note" hidden data-key={ann.text}><span class="ann-dot" aria-hidden="true"></span><span>{ann.text}</span>{ann.link && <a href={ann.link}>{ann.linkText || 'Open'} →</a>}<button type="button" class="ann-x" aria-label="Close">×</button></div>}
   <main id="main"><slot /></main>
 
   <footer>
     <div class="wrap">
       <div>
         <div class="logo"><b>ACE</b></div>
-        <p style="margin-top:10px;max-width:44ch">Free lessons for Karnataka SSLC Class 10. Every board question is from a verified past paper (2015–2026). Past papers show what was asked before; they don't predict the next exam.</p>
+        <p style="margin-top:10px;max-width:44ch">{site.footerNote}</p>
       </div>
       <div style="display:grid;gap:8px;align-content:start">
         <a href="/maths/">All Maths chapters</a>
@@ -92,6 +95,15 @@ const glyphs = [['π', 8, 18], ['√', 82, 12], ['Σ', 70, 62], ['θ', 14, 70], 
 
   <script>import '../scripts/fx.ts';</script>
   <script>
+    // Announcement: shown until the student closes it; a new message shows again.
+    const ann = document.querySelector<HTMLElement>('.ann');
+    if (ann) {
+      const k = 'ace:ann', key = ann.dataset.key || '';
+      try { if (localStorage.getItem(k) !== key) ann.hidden = false; } catch { ann.hidden = false; }
+      ann.querySelector('.ann-x')?.addEventListener('click', () => { ann.hidden = true; try { localStorage.setItem(k, key); } catch {} });
+    }
+  </script>
+  <script>
     // Installable app with offline pages, on the real site only (not inside an embedded preview).
     try {
       const m = document.querySelector<HTMLLinkElement>('link[rel=manifest]');
@@ -103,6 +115,13 @@ const glyphs = [['π', 8, 18], ['√', 82, 12], ['Σ', 70, 62], ['θ', 14, 70], 
 </html>
 
 <style is:global>
+  .ann { position: fixed; z-index: 49; bottom: 18px; left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 24px); display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 12px; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; color: #1d1500; background: linear-gradient(100deg, #ffd25e, var(--amber)); box-shadow: 0 10px 30px -12px rgb(255 200 61 / .7); animation: annIn .6s var(--spring) .3s both; }
+  .ann a { text-decoration: underline; text-underline-offset: 3px; }
+  .ann-dot { width: 8px; height: 8px; border-radius: 50%; background: #1d1500; animation: pulse 1.6s ease-in-out infinite; }
+  @keyframes annIn { from { opacity: 0; transform: translate(-50%, 16px); } }
+  .ann-x { border: 0; background: rgb(29 21 0 / .12); color: inherit; width: 24px; height: 24px; border-radius: 50%; font-size: 16px; line-height: 1; cursor: pointer; }
+  @keyframes pulse { 50% { opacity: .3; } }
+  @media (max-width: 640px) { .ann { bottom: 12px; font-size: 13px; border-radius: 16px; } .ann-dot { display: none; } }
   #palette { width: min(640px, calc(100% - 24px)); max-height: min(560px, 80vh); padding: 0; border: 0; color: var(--text); margin: 12vh auto auto; background: rgb(12 18 38 / .72); overflow: hidden; display: none; }
   #palette[open] { display: flex; flex-direction: column; animation: palIn .35s var(--spring); }
   #palette::backdrop { background: rgb(3 6 15 / .55); backdrop-filter: blur(4px); }

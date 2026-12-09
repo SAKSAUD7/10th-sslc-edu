@@ -32,6 +32,8 @@ const meta = JSON.parse(fs.readFileSync(path.join(pkg, 'data/chapters.json'), 'u
 
 const ls = (d) => { try { return fs.readdirSync(d, { withFileTypes: true }); } catch { return []; } };
 const read = (f) => { try { return fs.readFileSync(f, 'utf8'); } catch { return null; } };
+// Narration read out of the Manim sources by transcripts/build_all.py (for videos whose lines live in variables).
+const extracted = JSON.parse(read(path.join(pkg, 'data/transcripts.json')) || '{}');
 const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 function probeDuration(file) {
@@ -57,9 +59,13 @@ function transcript(dir, id) {
     const t = (m[1] ?? m[2]).replace(/\\(.)/g, '$1').replace(/\{([^|{}]+)\|[^{}]*\}/g, '$1');
     if (!/\{[^}]*\}/.test(t)) lines.push(t);
   }
-  // Narration kept in variables can't be read here: skip a transcript that would have gaps.
+  // Narration kept in variables can't be read here: use the extracted copy, or skip a transcript with gaps.
   const total = (src.match(/\.say\(/g) || []).length;
-  if (!lines.length || lines.length < total * 0.9) return [];
+  if (!lines.length || lines.length < total * 0.9) {
+    if (!extracted[id]?.length) return [];
+    lines.length = 0;
+    lines.push(...extracted[id]);
+  }
   // Group sentences into paragraphs of ~4 lines so the transcript reads well.
   const paras = [];
   for (let i = 0; i < lines.length; i += 4) paras.push(lines.slice(i, i + 4).join(' '));

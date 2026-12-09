@@ -1,0 +1,19 @@
+{
+  "name": "ACE · SSLC Maths",
+  "short_name": "ACE Maths",
+  "description": "Animated lessons for Karnataka SSLC Class 10 Maths, with past board questions solved and flashcard practice.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050915",
+  "theme_color": "#050915",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Practice", "url": "maths/practice/" },
+    { "name": "My study", "url": "me/" }
+  ]
+}

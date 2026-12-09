@@ -27,6 +27,16 @@ videos/chNN-<slug>/ChNN_NN_<Topic>/
 
 The **Site** workflow then rebuilds the catalog, makes a 720p web copy and uploads it to the `media` release, makes the poster, and deploys GitHub Pages. In the notes, a `## Practice ...` or `## ... answers` section becomes the "Practice & answers" tab. A row in the chapter `README.md` table such as `| 05 | Word Problems | planned |` shows as an upcoming video until its folder lands.
 
+Transcripts come from `narration.json` when there is one. Videos whose narration is written inside the Manim source (Ch5, Ch10–14 style, `with self.say(...)`) get theirs from `packages/catalog/data/transcripts.json`. After adding such videos, refresh it with `python3 packages/catalog/transcripts/build_all.py videos` (needs numpy; it runs each scene against a stand-in manim, so nothing renders) and commit the file.
+
+## What students can do on the site
+
+- Watch every lesson, with resume, speed, HD, up-next, keyboard shortcuts and a transcript.
+- **Practice** (`/maths/practice/`): flashcards from the past board questions that have a known answer. Pick chapters and marks; cards marked "revise again" come back first.
+- **Past papers** (`/maths/board-questions/`): every board question solved in a video, filtered by year, marks, chapter or wording.
+- **My study** (`/me/`): lessons watched, day streak, progress per chapter, saved lessons, time-stamped notes written under any video, and questions to revise. All of it stays in the student's browser (localStorage); nothing is sent anywhere.
+- Install it as an app (manifest + `sw.js`): pages already opened, styles and posters work offline. Videos still need a connection.
+
 ## Run the site locally
 
 ```

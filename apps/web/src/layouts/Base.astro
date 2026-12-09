@@ -23,6 +23,8 @@ const glyphs = [['π', 8, 18], ['√', 82, 12], ['Σ', 70, 62], ['θ', 14, 70], 
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/icon-192.png" />
 </head>
 <body>
   <div class="sky" aria-hidden="true">
@@ -89,6 +91,14 @@ const glyphs = [['π', 8, 18], ['√', 82, 12], ['Σ', 70, 62], ['θ', 14, 70], 
   </dialog>
 
   <script>import '../scripts/fx.ts';</script>
+  <script>
+    // Installable app with offline pages, on the real site only (not inside an embedded preview).
+    try {
+      const m = document.querySelector<HTMLLinkElement>('link[rel=manifest]');
+      if (m && 'serviceWorker' in navigator && location.protocol === 'https:' && window.top === window && /github\.io$|^localhost$/.test(location.hostname))
+        addEventListener('load', () => navigator.serviceWorker.register(new URL('sw.js', m.href)).catch(() => {}));
+    } catch {}
+  </script>
 </body>
 </html>
 

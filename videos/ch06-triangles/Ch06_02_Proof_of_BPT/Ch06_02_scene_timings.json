@@ -1,0 +1,222 @@
+{
+ "s1": {
+  "dur": 29.68,
+  "marks": [
+   [
+    "State and prove the Basic Proportionality Theorem. That four-mark question was asked in twenty seventeen, twenty eighteen, twenty twenty-four and twenty twenty-five. The twenty seventeen and twenty eighteen papers used almost the same words.",
+    0.0,
+    15.68
+   ],
+   [
+    "It is one of the most reliable four marks in the whole paper, if you can write the proof cleanly. By the end of this video, you will.",
+    15.98,
+    7.47
+   ],
+   [
+    "Chapter six, Triangles. Video two: the proof of the Basic Proportionality Theorem.",
+    23.75,
+    5.63
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 24.2,
+  "marks": [
+   [
+    "A theorem answer in Karnataka is written in a fixed layout. Statement. Figure. Data. To prove. Construction. Proof.",
+    0.0,
+    7.87
+   ],
+   [
+    "Examiners look for each part, so never skip one, even when it feels obvious. A neat figure with every letter marked is part of the answer.",
+    8.17,
+    8.62
+   ],
+   [
+    "Here is the plan. First we learn the one idea that drives this proof. Then we build the answer, line by line.",
+    17.09,
+    6.81
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 34.14,
+  "marks": [
+   [
+    "The idea is about areas. The area of a triangle is half times base times height.",
+    0.0,
+    5.29
+   ],
+   [
+    "Take two triangles that share the same height. Their areas are in the same ratio as their bases. The halves cancel, the heights cancel, and only the bases are left.",
+    5.59,
+    10.58
+   ],
+   [
+    "And one more fact from class nine. Two triangles on the same base and between the same parallels have equal areas. Slide the top vertex along the parallel line, and the height never changes, so the area never changes.",
+    16.47,
+    13.91
+   ],
+   [
+    "Those two facts are the whole proof. Keep them in mind.",
+    30.68,
+    3.16
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 27.38,
+  "marks": [
+   [
+    "Statement. If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio.",
+    0.0,
+    10.94
+   ],
+   [
+    "Draw triangle A B C, and a line parallel to B C cutting A B at D and A C at E.",
+    11.24,
+    5.7
+   ],
+   [
+    "Data: in triangle A B C, D E is parallel to B C, with D on A B and E on A C.",
+    17.24,
+    6.02
+   ],
+   [
+    "To prove: A D over D B equals A E over E C.",
+    23.56,
+    3.52
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 10.14,
+  "marks": [
+   [
+    "Construction. Join B E and C D.",
+    0.0,
+    2.56
+   ],
+   [
+    "Draw D M perpendicular to A C, and E N perpendicular to A B. These two lines are the heights we need.",
+    2.86,
+    6.98
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 26.73,
+  "marks": [
+   [
+    "Proof. Look at triangles A D E and B D E. Their bases A D and D B lie on the same line, and E N is the height of both.",
+    0.0,
+    8.7
+   ],
+   [
+    "So area of A D E is half times A D times E N. And area of B D E is half times D B times E N.",
+    9.0,
+    7.68
+   ],
+   [
+    "Divide. The half and E N cancel. Area of A D E over area of B D E equals A D over D B. Call this equation one.",
+    16.98,
+    9.45
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 23.66,
+  "marks": [
+   [
+    "Now look at triangles A D E and D E C. Their bases A E and E C lie on A C, and D M is the height of both.",
+    0.0,
+    8.28
+   ],
+   [
+    "Area of A D E is half times A E times D M. Area of D E C is half times E C times D M.",
+    8.58,
+    7.36
+   ],
+   [
+    "Divide again. Area of A D E over area of D E C equals A E over E C. Equation two.",
+    16.24,
+    7.13
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 23.0,
+  "marks": [
+   [
+    "Now the key step. Triangles B D E and D E C stand on the same base D E, and they lie between the same parallels, D E and B C.",
+    0.0,
+    9.9
+   ],
+   [
+    "So their areas are equal. Area of B D E equals area of D E C. Equation three. Always write the reason, same base and same parallels, because that reason carries a mark.",
+    10.2,
+    12.5
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 27.16,
+  "marks": [
+   [
+    "From equations one, two and three, the left-hand sides are the same fraction: area of A D E over equal areas. So the right-hand sides are equal too.",
+    0.0,
+    10.15
+   ],
+   [
+    "A D over D B equals A E over E C. That is what we had to prove.",
+    10.45,
+    4.69
+   ],
+   [
+    "Here is the whole answer as it should look on your paper. Statement, figure, data, to prove, construction, and the proof with three numbered equations. Pause the video and copy it once.",
+    15.45,
+    11.41
+   ]
+  ]
+ },
+ "s10": {
+  "dur": 39.6,
+  "marks": [
+   [
+    "Three mistakes cost students marks. One: drawing the figure without the construction lines. Two: writing area of B D E equals area of D E C with no reason. Three: mixing up the heights. E N goes with bases on A B, and D M goes with bases on A C.",
+    0.0,
+    18.54
+   ],
+   [
+    "Textbook exercise six point two, question seven, shows the theorem at work. A line through the mid-point D of A B, parallel to B C, meets A C at E.",
+    18.84,
+    10.39
+   ],
+   [
+    "A D over D B is one, so A E over E C is one. A E equals E C, so E is the mid-point of A C. The line bisects the third side.",
+    29.53,
+    9.77
+   ]
+  ]
+ },
+ "s11": {
+  "dur": 31.17,
+  "marks": [
+   [
+    "To sum up. Equal heights give area ratio equals base ratio. Same base and same parallels give equal areas. Put the two together and the Basic Proportionality Theorem follows.",
+    0.0,
+    12.01
+   ],
+   [
+    "For practice: write the full proof from memory in under six minutes. Then try exercise six point two, questions three, five and seven. Hints are on screen, and full answers are in the source sheet.",
+    12.31,
+    12.54
+   ],
+   [
+    "Next video: the criteria for similar triangles, A A, S S S and S A S.",
+    25.15,
+    5.72
+   ]
+  ]
+ }
+}

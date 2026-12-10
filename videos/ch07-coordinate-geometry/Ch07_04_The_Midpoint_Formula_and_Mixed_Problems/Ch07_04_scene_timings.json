@@ -1,0 +1,187 @@
+{
+ "s1": {
+  "dur": 23.04,
+  "marks": [
+   [
+    "Two friends live at four, one and ten, seven on a city map. They want to meet exactly halfway. Where should they meet?",
+    0.0,
+    6.83
+   ],
+   [
+    "The answer is the mid-point formula. Mid-point questions appeared in ten of the last twelve board papers, more than any other topic in this chapter.",
+    7.13,
+    9.22
+   ],
+   [
+    "Chapter seven, Coordinate Geometry. Video four: the mid-point formula and mixed problems.",
+    16.64,
+    6.1
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 38.51,
+  "marks": [
+   [
+    "The mid-point divides a segment in the ratio one to one. Put m one equals m two equals one in the section formula.",
+    0.0,
+    7.83
+   ],
+   [
+    "Each coordinate becomes the sum over two. The mid-point is x one plus x two over two, y one plus y two over two. Simply, the average of the x's and the average of the y's.",
+    8.13,
+    12.37
+   ],
+   [
+    "SSLC twenty twenty asked for this formula as a one mark question. SSLC twenty twenty-one gave it as a multiple choice question. The answer is option A, with a plus sign and a two in the denominator. Option B has a minus sign, and that is a trap.",
+    20.8,
+    17.41
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 38.45,
+  "marks": [
+   [
+    "The friends: four plus ten over two is seven, one plus seven over two is four. They meet at seven, four.",
+    0.0,
+    6.55
+   ],
+   [
+    "SSLC twenty sixteen, twenty seventeen and twenty twenty-six all asked the same question: the mid-point of two, three and four, seven. Two plus four over two is three. Three plus seven over two is five. The answer is three, five, option A.",
+    6.85,
+    16.58
+   ],
+   [
+    "SSLC twenty twenty-two: P three, four and Q five, six give four, five. SSLC twenty twenty-three: six, three and four, seven give five, five. These are one or two easy marks. Do not lose them.",
+    23.73,
+    14.42
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 32.73,
+  "marks": [
+   [
+    "Now the mixed problems. The key fact: the diagonals of a parallelogram bisect each other. So the mid-point of A C is the same point as the mid-point of B D.",
+    0.0,
+    11.03
+   ],
+   [
+    "Textbook example ten. A six, one, B eight, two, C nine, four and D p, three are the vertices of a parallelogram, in order. Find p.",
+    11.33,
+    9.73
+   ],
+   [
+    "Mid-point of A C is fifteen by two, five by two. Mid-point of B D is eight plus p by two, five by two. So eight plus p is fifteen, and p is seven.",
+    21.36,
+    11.07
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 24.84,
+  "marks": [
+   [
+    "SSLC twenty twenty-five, two marks. A one, y, B four, three, C x, six and D three, five form a parallelogram, in order. Find x and y.",
+    0.0,
+    10.71
+   ],
+   [
+    "Mid-point of B D is seven by two, four. Mid-point of A C is one plus x by two, y plus six by two.",
+    11.01,
+    7.45
+   ],
+   [
+    "One plus x equals seven, so x is six. y plus six equals eight, so y is two.",
+    18.75,
+    5.78
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 30.66,
+  "marks": [
+   [
+    "SSLC twenty twenty-six, two marks. A x, five and B two, y are the ends of a diameter of a circle with centre P four, three. Find x, y and the diameter.",
+    0.0,
+    11.65
+   ],
+   [
+    "The centre is the mid-point of any diameter. x plus two over two is four, so x is six. Five plus y over two is three, so y is one.",
+    11.95,
+    9.58
+   ],
+   [
+    "Now use the distance formula. A B is the square root of four squared plus four squared, root thirty-two, which is four root two units.",
+    21.83,
+    8.53
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 41.84,
+  "marks": [
+   [
+    "SSLC twenty nineteen, three marks. Triangle A B C has vertices minus three, two, minus one, minus four, and five, two. M and N are the mid-points of A B and A C. Show that two M N equals B C.",
+    0.0,
+    14.85
+   ],
+   [
+    "M is minus three minus one over two, two minus four over two, which is minus two, minus one. N is minus three plus five over two, two plus two over two, which is one, two.",
+    15.15,
+    11.97
+   ],
+   [
+    "M N is root of three squared plus three squared, three root two. B C is root of six squared plus six squared, six root two. So B C is twice M N. This is the mid-point theorem, checked with coordinates.",
+    27.42,
+    14.12
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 44.04,
+  "marks": [
+   [
+    "SSLC twenty twenty-four, three marks. A is x, ten, B two, two and C twelve, two. Q nine, six is the mid-point of A C, and the area of triangle A P Q is twelve square centimetres. Find the area of quadrilateral P B C Q.",
+    0.0,
+    16.98
+   ],
+   [
+    "First, x. The mid-point of A C has x-coordinate x plus twelve over two, which equals nine. So x is six.",
+    17.28,
+    7.51
+   ],
+   [
+    "B C lies on the line y equals two, so the base B C is ten and the height from A is ten minus two, eight. Area of A B C is half of ten times eight, forty.",
+    25.09,
+    11.18
+   ],
+   [
+    "The quadrilateral is the big triangle minus the small one. Forty minus twelve is twenty-eight square centimetres.",
+    36.57,
+    7.17
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 26.8,
+  "marks": [
+   [
+    "To sum up. The mid-point is the average of the coordinates. For a parallelogram, the diagonals share a mid-point. For a circle, the centre is the mid-point of a diameter. Many three mark questions mix the mid-point with the distance formula.",
+    0.0,
+    15.62
+   ],
+   [
+    "Try these four from exercise seven point two. The answers are in the source sheet.",
+    15.92,
+    4.84
+   ],
+   [
+    "That completes chapter seven. Next comes chapter eight, introduction to trigonometry.",
+    21.06,
+    5.44
+   ]
+  ]
+ }
+}

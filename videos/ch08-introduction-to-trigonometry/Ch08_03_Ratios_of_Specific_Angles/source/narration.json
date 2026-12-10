@@ -1,0 +1,74 @@
+[
+{
+"id": "s1",
+"segments": [
+"Five angles: zero, thirty, forty-five, sixty and ninety degrees. Their ratios fill one small table, and that table is used in nine of the last twelve board papers.",
+"Chapter eight, video three: the ratios of the specific angles. We will build the table, not just memorise it."
+]
+},
+{
+"id": "s2",
+"segments": [
+"Start with forty-five degrees. In a right triangle with one angle forty-five degrees, the other angle is also forty-five. So the two legs are equal. Call each one a.",
+"By Pythagoras, the hypotenuse is a root two.",
+"So sin forty-five is a over a root two, one by root two. cos forty-five is also one by root two. tan forty-five is a over a, which is one."
+]
+},
+{
+"id": "s3",
+"segments": [
+"For thirty and sixty degrees, take an equilateral triangle A B C with side two a. Every angle is sixty degrees. Drop the perpendicular A D to B C.",
+"The two halves are congruent, so B D is a, and angle B A D is thirty degrees. By Pythagoras, A D is the root of four a squared minus a squared, a root three.",
+"In triangle A B D, from the thirty degree angle: sin thirty is a over two a, one half. cos thirty is root three by two. tan thirty is one by root three.",
+"From the sixty degree angle at B: sin sixty is root three by two, cos sixty is one half, and tan sixty is root three."
+]
+},
+{
+"id": "s4",
+"segments": [
+"Now make angle A smaller and smaller. The opposite side B C shrinks towards zero, and the hypotenuse becomes almost equal to A B. So we define sin zero as zero and cos zero as one.",
+"Make angle A larger, towards ninety degrees. Now the adjacent side shrinks to zero and the hypotenuse lies along B C. So sin ninety is one and cos ninety is zero.",
+"That makes tan ninety, and cot zero, not defined, because we cannot divide by zero."
+]
+},
+{
+"id": "s5",
+"segments": [
+"Here is the whole table. A quick way to remember the sine row: root zero, root one, root two, root three, root four, each over two. That gives zero, one half, one by root two, root three by two, and one.",
+"The cosine row is the same values in reverse order. And tan is sin divided by cos.",
+"The bottom three rows are just reciprocals. As the angle grows from zero to ninety, sin increases from zero to one, and cos decreases from one to zero."
+]
+},
+{
+"id": "s6",
+"segments": [
+"Use the table backwards to find angles. SSLC twenty twenty-four, one mark: find theta. A B is one, B C is root three, A C is two, theta at C.",
+"sin theta is A B over A C, one half. And sin thirty is one half, so theta is thirty degrees.",
+"Textbook example seven. In triangle P Q R, right-angled at Q, P Q is three and P R is six. sin R is three by six, one half, so angle R is thirty degrees and angle P is sixty degrees."
+]
+},
+{
+"id": "s7",
+"segments": [
+"Or use the table to find sides. Textbook example six. Triangle A B C is right-angled at B, A B is five centimetres and angle C is thirty degrees. Find B C and A C.",
+"tan thirty is A B over B C. One by root three equals five over B C, so B C is five root three. sin thirty is A B over A C. One half equals five over A C, so A C is ten centimetres.",
+"SSLC twenty fifteen used the same idea. Angle C is thirty degrees and B C is root three hundred metres. A B is B C times tan thirty, root three hundred over root three, root hundred, ten metres. Option A."
+]
+},
+{
+"id": "s8",
+"segments": [
+"SSLC twenty sixteen. Root three tan theta equals one, and theta is acute. Find sin three theta. tan theta is one by root three, so theta is thirty degrees. Then sin three theta is sin ninety, which is one.",
+"SSLC twenty nineteen extended it: find sin three theta plus cos two theta. That is sin ninety plus cos sixty, one plus one half, three by two.",
+"Textbook example eight. sin of A minus B is one half and cos of A plus B is one half. So A minus B is thirty and A plus B is sixty. Adding, two A is ninety, so A is forty-five degrees and B is fifteen degrees."
+]
+},
+{
+"id": "s9",
+"segments": [
+"Remember: forty-five comes from the half square, thirty and sixty from the half equilateral triangle, and the table can be read in both directions.",
+"Try these four. The answers are in the source sheet.",
+"Next video: evaluating expressions with these values, the two and three mark questions."
+]
+}
+]

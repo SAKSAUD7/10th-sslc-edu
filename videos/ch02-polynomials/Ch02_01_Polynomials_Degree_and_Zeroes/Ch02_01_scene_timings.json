@@ -1,0 +1,362 @@
+{
+ "s1": {
+  "dur": 25.54,
+  "marks": [
+   [
+    "A ball is thrown up into the air. Its height after t seconds can be described by an expression like twenty t minus five t squared.",
+    0.0,
+    8.6
+   ],
+   [
+    "A company's profit, the area of a garden, the path of a rocket. All of these are described by polynomials.",
+    8.9,
+    6.95
+   ],
+   [
+    "Polynomials are the language of curves. And in this chapter, you'll learn to read them.",
+    16.15,
+    5.1
+   ],
+   [
+    "Chapter two, Polynomials. Video one: degree and zeroes.",
+    21.55,
+    3.69
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 34.67,
+  "marks": [
+   [
+    "First, what is a polynomial?",
+    0.0,
+    1.83
+   ],
+   [
+    "A polynomial in x is a sum of terms, where each term is a number times a whole-number power of x. Like four x plus two, or two y squared minus three y plus four.",
+    2.13,
+    11.33
+   ],
+   [
+    "The powers must be zero, one, two, three, and so on. No negative powers, no fractional powers, and no x in the denominator.",
+    13.76,
+    8.58
+   ],
+   [
+    "So one over x minus one is not a polynomial. Root x plus two is not a polynomial. And one over x squared plus two x plus three is not a polynomial either.",
+    22.64,
+    11.73
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 40.71,
+  "marks": [
+   [
+    "The highest power of x in a polynomial is called its degree.",
+    0.0,
+    3.69
+   ],
+   [
+    "Four x plus two has degree one. Two y squared minus three y plus four has degree two.",
+    3.99,
+    5.97
+   ],
+   [
+    "Five x cubed minus four x squared plus x minus root two has degree three.",
+    10.26,
+    5.21
+   ],
+   [
+    "Polynomials of degree one, two and three have special names. Degree one is linear, like two x minus three.",
+    15.77,
+    6.89
+   ],
+   [
+    "Degree two is quadratic, from the word quadrate, meaning square. Its general form is a x squared plus b x plus c, where a is not zero.",
+    22.96,
+    9.15
+   ],
+   [
+    "Degree three is cubic. Its general form is a x cubed plus b x squared plus c x plus d, where a is not zero.",
+    32.41,
+    8.0
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 17.45,
+  "marks": [
+   [
+    "Now, the most repeated one-mark question in this chapter. Find the degree.",
+    0.0,
+    4.39
+   ],
+   [
+    "Here's the trap. The board loves to write the terms out of order, so the first term is not always the highest power.",
+    4.69,
+    6.31
+   ],
+   [
+    "Rule: scan every term, and pick the highest power. Ignore the order. Ignore the coefficients.",
+    11.31,
+    5.85
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 27.87,
+  "marks": [
+   [
+    "SSLC twenty sixteen. The degree of the polynomial two x squared minus four x cubed plus three x plus five is",
+    0.0,
+    8.34
+   ],
+   [
+    "The powers are two, three, one and zero. The highest is three. So the degree is three, option D.",
+    8.64,
+    6.04
+   ],
+   [
+    "SSLC twenty eighteen and twenty nineteen asked almost the same thing: x squared minus three x cubed plus two, and two x squared minus x cubed plus five. Both have degree three.",
+    14.98,
+    12.59
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 26.61,
+  "marks": [
+   [
+    "SSLC twenty twenty-three. Write the degree of the polynomial three x cubed minus x to the power four plus two x squared plus five x plus two.",
+    0.0,
+    10.43
+   ],
+   [
+    "The x to the power four is hiding in the middle. So the degree is four, not three.",
+    10.73,
+    4.78
+   ],
+   [
+    "The twenty twenty-six, twenty-seven model paper one asks the same trick: x cubed plus two x squared minus five x to the four, minus six. Degree four.",
+    15.81,
+    10.5
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 22.66,
+  "marks": [
+   [
+    "SSLC twenty twenty-four had a smarter version. Write the degree of p of x equals x times x squared plus three, plus five x squared plus seven.",
+    0.0,
+    10.13
+   ],
+   [
+    "Expand first. x times x squared is x cubed, and x times three is three x.",
+    10.43,
+    5.67
+   ],
+   [
+    "So p of x is x cubed plus five x squared plus three x plus seven. The degree is three.",
+    16.41,
+    5.95
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 19.25,
+  "marks": [
+   [
+    "And the simplest versions. SSLC twenty twenty and twenty twenty-five both asked: write the degree of a linear polynomial. The answer is one.",
+    0.0,
+    9.47
+   ],
+   [
+    "SSLC twenty twenty-six asked: write the degree of a cubic polynomial. The answer is three.",
+    9.77,
+    6.25
+   ],
+   [
+    "Easy marks, as long as you remember the names.",
+    16.32,
+    2.62
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 24.92,
+  "marks": [
+   [
+    "Now the second big idea. The value of a polynomial.",
+    0.0,
+    3.46
+   ],
+   [
+    "Take p of x equals x squared minus three x minus four. Replace x by two.",
+    3.76,
+    5.38
+   ],
+   [
+    "p of two is two squared minus three times two minus four, which is four minus six minus four, minus six.",
+    9.43,
+    6.66
+   ],
+   [
+    "In the same way, p of zero is minus four. We call these the values of p of x at x equals two, and at x equals zero.",
+    16.39,
+    8.23
+   ]
+  ]
+ },
+ "s10": {
+  "dur": 24.07,
+  "marks": [
+   [
+    "Now try x equals minus one. p of minus one is one plus three minus four, which is zero!",
+    0.0,
+    6.34
+   ],
+   [
+    "And x equals four. p of four is sixteen minus twelve minus four, also zero!",
+    6.64,
+    5.23
+   ],
+   [
+    "When a polynomial becomes zero at some number k, that number k is called a zero of the polynomial.",
+    12.16,
+    6.25
+   ],
+   [
+    "So minus one and four are the zeroes of x squared minus three x minus four.",
+    18.71,
+    5.06
+   ]
+  ]
+ },
+ "s11": {
+  "dur": 28.44,
+  "marks": [
+   [
+    "For a linear polynomial, finding the zero is quick. Take two x plus three. Set it equal to zero.",
+    0.0,
+    6.61
+   ],
+   [
+    "Two k plus three equals zero, so k equals minus three by two.",
+    6.91,
+    4.2
+   ],
+   [
+    "In general, the zero of a x plus b is minus b by a. That's minus the constant term, divided by the coefficient of x.",
+    11.42,
+    8.62
+   ],
+   [
+    "Remember this pattern. In video three, you'll see that quadratic polynomials have a similar link between zeroes and coefficients.",
+    20.33,
+    7.81
+   ]
+  ]
+ },
+ "s12": {
+  "dur": 35.23,
+  "marks": [
+   [
+    "Let's solve exam questions on zeroes.",
+    0.0,
+    2.37
+   ],
+   [
+    "SSLC twenty nineteen. Find the zeroes of the polynomial p of x equals x squared minus three.",
+    2.67,
+    7.1
+   ],
+   [
+    "Use the identity a squared minus b squared. x squared minus three is x minus root three, times x plus root three.",
+    10.07,
+    8.04
+   ],
+   [
+    "So the zeroes are root three and minus root three. This is also the textbook's Example 3.",
+    18.41,
+    5.93
+   ],
+   [
+    "From the K S E A B question bank: in the polynomial p of x equals x squared minus one, find p of two. Two squared minus one is three.",
+    24.65,
+    10.28
+   ]
+  ]
+ },
+ "s13": {
+  "dur": 33.8,
+  "marks": [
+   [
+    "Your turn. Pause and try these.",
+    0.0,
+    1.98
+   ],
+   [
+    "Write the degree of five x to the four, minus x to the six, plus two. Hint: look for the highest power anywhere.",
+    2.28,
+    7.1
+   ],
+   [
+    "Write the degree of x squared times x plus one. Hint: expand first.",
+    9.69,
+    4.84
+   ],
+   [
+    "Find the zero of the linear polynomial three x minus six. Hint: minus b by a.",
+    14.83,
+    5.97
+   ],
+   [
+    "For p of x equals x squared minus nine x plus twenty, find p of zero. Hint: put x equals zero.",
+    21.1,
+    7.42
+   ],
+   [
+    "Check whether two and three are zeroes of x squared minus five x plus six.",
+    28.83,
+    4.67
+   ]
+  ]
+ },
+ "s14": {
+  "dur": 24.73,
+  "marks": [
+   [
+    "Let's recap.",
+    0.0,
+    1.0
+   ],
+   [
+    "The degree is the highest power of x, wherever it is written.",
+    1.3,
+    3.52
+   ],
+   [
+    "Linear has degree one, quadratic two, cubic three.",
+    5.12,
+    3.09
+   ],
+   [
+    "k is a zero of p of x when p of k equals zero. The zero of a x plus b is minus b by a.",
+    8.52,
+    7.49
+   ],
+   [
+    "In the next video, you'll see what zeroes look like on a graph, and how to count them in a second.",
+    16.3,
+    5.27
+   ],
+   [
+    "This was ACE. See you in the next one.",
+    21.87,
+    2.56
+   ]
+  ]
+ }
+}

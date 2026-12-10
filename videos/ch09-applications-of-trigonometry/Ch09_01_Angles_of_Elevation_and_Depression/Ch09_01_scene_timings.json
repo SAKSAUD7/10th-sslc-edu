@@ -1,0 +1,157 @@
+{
+ "s1": {
+  "dur": 25.69,
+  "marks": [
+   [
+    "How tall is that tower? How wide is that river? With one angle and one distance, trigonometry answers both without a measuring tape.",
+    0.0,
+    8.15
+   ],
+   [
+    "Heights and distances appeared in ten of the last twelve board papers, and in the 2026-27 blueprint it is the four mark question. Chapter nine, Some Applications of Trigonometry. Video one: angles of elevation and depression.",
+    8.45,
+    16.94
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 26.95,
+  "marks": [
+   [
+    "The line of sight is the line from the observer's eye to the point being viewed.",
+    0.0,
+    4.42
+   ],
+   [
+    "When the object is above eye level, we raise our head. The angle between the line of sight and the horizontal is the angle of elevation.",
+    4.72,
+    8.38
+   ],
+   [
+    "When the object is below eye level, we lower our head. The angle between the horizontal and the line of sight is the angle of depression. Both angles are always measured from the horizontal, never from the vertical.",
+    13.4,
+    13.25
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 28.33,
+  "marks": [
+   [
+    "One fact saves many marks. The horizontal at the top is parallel to the ground. So the angle of depression from the top equals the angle of elevation from the bottom. They are alternate angles.",
+    0.0,
+    12.69
+   ],
+   [
+    "The method is always the same. Draw the figure, mark the right angle, and label what you know. If the question involves a height and a ground distance, use tan. If it involves a slanting length, like a rope or a ladder, use sin or cos.",
+    12.99,
+    15.04
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 23.28,
+  "marks": [
+   [
+    "Textbook example one. A tower stands vertically on the ground. From a point fifteen metres from its foot, the angle of elevation of the top is sixty degrees. Find the height.",
+    0.0,
+    11.18
+   ],
+   [
+    "We know the ground distance and want the height, so we use tan. tan sixty equals A B over fifteen. Root three equals A B over fifteen, so the height is fifteen root three metres.",
+    11.48,
+    11.5
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 21.55,
+  "marks": [
+   [
+    "SSLC twenty twenty-one, one mark, and it is exercise nine point one, question four. The angle of elevation of the top of a tower from a point thirty metres away is thirty degrees. Find the height.",
+    0.0,
+    13.48
+   ],
+   [
+    "tan thirty equals h over thirty. So h is thirty by root three, which is ten root three metres. Option C.",
+    13.78,
+    7.47
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 24.98,
+  "marks": [
+   [
+    "Exercise nine point one, question one. A circus artist climbs a twenty metre rope, tied from the top of a pole to the ground at thirty degrees. Find the height of the pole.",
+    0.0,
+    11.03
+   ],
+   [
+    "Now the rope is the hypotenuse, so we use sin. sin thirty equals height over twenty. Half of twenty is ten metres. Keep this one in mind. It grows into a four mark board question in video four.",
+    11.33,
+    13.35
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 41.24,
+  "marks": [
+   [
+    "Textbook example two. An electrician must reach a point one point three metres below the top of a five metre pole, using a ladder inclined at sixty degrees. Find the ladder's length and how far its foot is from the pole.",
+    0.0,
+    14.08
+   ],
+   [
+    "The height to reach is five minus one point three, three point seven metres. The ladder is the hypotenuse, so sin sixty equals three point seven over the ladder. The ladder is three point seven times two by root three, about four point two eight metres.",
+    14.38,
+    16.45
+   ],
+   [
+    "For the foot, cot sixty equals the distance over three point seven. So the distance is three point seven by root three, about two point one four metres.",
+    31.13,
+    9.81
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 37.19,
+  "marks": [
+   [
+    "Textbook example three. An observer one point five metres tall is twenty-eight point five metres from a chimney. The angle of elevation of the top from her eyes is forty-five degrees. Find the height of the chimney.",
+    0.0,
+    13.99
+   ],
+   [
+    "The angle is measured from her eyes, not from the ground. So draw the horizontal at eye level. tan forty-five is one, so the part of the chimney above her eyes is twenty-eight point five metres.",
+    14.29,
+    12.46
+   ],
+   [
+    "Now add her height back. Twenty-eight point five plus one point five is thirty metres. Forgetting the observer's height is the most common mistake in this chapter.",
+    27.05,
+    9.83
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 23.45,
+  "marks": [
+   [
+    "To sum up. Measure angles from the horizontal. Depression from the top equals elevation from the bottom. Use tan for height and ground distance, sin or cos for a slanting length, and add the observer's height when the angle is from the eye.",
+    0.0,
+    15.25
+   ],
+   [
+    "Try these three from exercise nine point one. The answers are in the source sheet.",
+    15.55,
+    4.74
+   ],
+   [
+    "Next video: two angles, from two points.",
+    20.59,
+    2.56
+   ]
+  ]
+ }
+}

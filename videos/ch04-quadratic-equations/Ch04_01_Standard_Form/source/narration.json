@@ -1,0 +1,54 @@
+[
+{"id":"s1","segments":[
+"A charity trust wants to build a prayer hall with a carpet area of three hundred square metres. The length must be one metre more than twice the breadth. What should the breadth be?",
+"Call the breadth x. Then the length is two x plus one. Length times breadth is the area, so x times two x plus one equals three hundred.",
+"Open the bracket and bring everything to one side. Two x squared plus x minus three hundred equals zero. There's an x squared in it. That makes it a quadratic equation.",
+"Chapter four, Quadratic Equations. Video one: what a quadratic equation is, and how to write it in standard form."]},
+{"id":"s2","segments":[
+"A quadratic equation in x has the form a x squared plus b x plus c equals zero, where a, b and c are real numbers, and a is not zero.",
+"If a were zero, the x squared would disappear, and the equation would only be linear.",
+"This is called the standard form. All the terms are on one side, in descending powers of x, and zero is on the other side. SSLC twenty twenty-two asked for exactly this in a one-mark question.",
+"For the prayer hall, a is two, b is one, and c is minus three hundred. Always take the sign along with the number."]},
+{"id":"s3","segments":[
+"A one-mark question that came in twenty twenty-five and again in twenty twenty-six. Which of these is a quadratic equation?",
+"x to the power minus two is not allowed. A quadratic has only whole-number powers. Two x plus three equals zero has no x squared, so it's linear.",
+"Two x cubed plus seven x plus one has degree three, so it's cubic. That leaves x squared minus five x plus six equals zero. Option C.",
+"Twenty twenty-five had the same idea. x cubed minus six x is cubic and has no equals sign. p of x equals x squared plus seven x is a polynomial, not an equation. Three x equals nine is linear. The answer is x squared plus three x plus four equals zero."]},
+{"id":"s4","segments":[
+"Many one-mark questions just ask you to write an equation in standard form. The recipe is simple. Open all brackets, move every term to the left side, and arrange the powers in descending order.",
+"SSLC twenty twenty-two. The standard form of two x squared equals x minus seven. Move x and minus seven to the left. Their signs change. Two x squared minus x plus seven equals zero. Option C.",
+"SSLC twenty twenty-one. Five x squared equals two times, two x plus three. The right side is four x plus six. Moving both across gives five x squared minus four x minus six equals zero. The constant term is minus six.",
+"SSLC twenty twenty-three. x times two plus x equals three. That is two x plus x squared equals three, so x squared plus two x minus three equals zero.",
+"And Model Paper three. Two x plus three, times x, equals x squared plus one. Two x squared plus three x minus x squared minus one equals zero, which gives x squared plus three x minus one equals zero."]},
+{"id":"s5","segments":[
+"SSLC twenty twenty had a fraction. Write x plus one over two equals one over x in standard form.",
+"Cross multiply. x times x plus one equals two times one. So x squared plus x equals two, and x squared plus x minus two equals zero."]},
+{"id":"s6","segments":[
+"Now be careful. An equation can look quadratic and not be one. Textbook Example two. x times x plus one, plus eight, equals x plus two times x minus two.",
+"The left side is x squared plus x plus eight. The right side is x squared minus four. The x squared terms cancel, and we're left with x plus twelve equals zero. That's linear, not quadratic.",
+"And the opposite surprise. x plus two, the whole cubed, equals x cubed minus four. Expanding gives x cubed plus six x squared plus twelve x plus eight. The x cubed terms cancel.",
+"We're left with six x squared plus twelve x plus twelve equals zero, or x squared plus two x plus two equals zero. It looked cubic, but it's quadratic. So always simplify first, then decide."]},
+{"id":"s7","segments":[
+"Exams also ask you to turn a situation into an equation. SSLC twenty nineteen. The product of two consecutive positive integers is thirty.",
+"Consecutive integers are x and x plus one. Their product is x times x plus one, equals thirty. Option D.",
+"Textbook Example one. A cottage industry makes some toys in a day. The cost of each toy, in rupees, is fifty-five minus the number of toys. One day the total cost was seven hundred and fifty rupees.",
+"Let the number of toys be x. Each toy costs fifty-five minus x. The total cost is x times fifty-five minus x, equals seven hundred and fifty. In standard form, x squared minus fifty-five x plus seven hundred fifty equals zero."]},
+{"id":"s8","segments":[
+"Finally, what is a root? A number is a root of the equation if putting it in place of x makes the left side zero.",
+"For example, put x equals one into two x squared minus three x plus one. Two minus three plus one is zero. So one is a root.",
+"SSLC twenty twenty-one, and again in Model Paper four. If one root of two x squared plus a x plus six equals zero is two, find a.",
+"Put x equals two. Two times four, plus two a, plus six equals zero. So fourteen plus two a equals zero, and a equals minus seven. Option C."]},
+{"id":"s9","segments":[
+"Your turn. Pause the video and try these.",
+"One. Is x plus one, the whole squared, equal to two times x minus three, a quadratic equation?",
+"Two. Is x minus two times x plus one, equal to x minus one times x plus three, a quadratic equation?",
+"Three. The product of two consecutive positive integers is three hundred and six. Write the equation.",
+"Four. A plot has area five hundred twenty-eight square metres, and its length is one more than twice its breadth. Write the equation.",
+"Five. Rohan's mother is twenty-six years older than him. In three years, the product of their ages will be three hundred and sixty. Write the equation."]},
+{"id":"s10","segments":[
+"Let's recap.",
+"A quadratic equation is a x squared plus b x plus c equals zero, with a not zero.",
+"For standard form, open the brackets, move everything to one side, and write descending powers.",
+"Simplify before you decide if it's quadratic. A root is a value that makes the equation true.",
+"Next video: finding the roots by factorisation."]}
+]

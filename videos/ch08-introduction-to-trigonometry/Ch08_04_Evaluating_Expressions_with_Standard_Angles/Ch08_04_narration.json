@@ -1,0 +1,64 @@
+[
+{
+"id": "s1",
+"segments": [
+"Evaluate, verify, or prove that. These questions look long, but every one of them is the same three steps: write the value of each ratio, substitute, and simplify carefully.",
+"Specific-angle questions appeared in all three of the last three papers. Chapter eight, video four: evaluating expressions with the standard angles."
+]
+},
+{
+"id": "s2",
+"segments": [
+"Start with the one-markers. SSLC twenty twenty: tan forty-five plus cot forty-five. One plus one is two.",
+"SSLC twenty twenty-one: sin thirty plus cos sixty minus tan forty-five. One half plus one half minus one is zero, option D.",
+"SSLC twenty twenty-two: cos of ninety minus thirty. Do the bracket first. Ninety minus thirty is sixty, and cos sixty is one half, option B."
+]
+},
+{
+"id": "s3",
+"segments": [
+"SSLC twenty twenty-four, two marks. Prove that sin thirty plus cos sixty, over cosec thirty minus cot forty-five, equals sin ninety.",
+"The numerator is one half plus one half, which is one. The denominator is two minus one, which is also one. So the left side is one, and sin ninety is one. Proved."
+]
+},
+{
+"id": "s4",
+"segments": [
+"Textbook exercise eight point two, question one. Part one: sin sixty cos thirty plus sin thirty cos sixty.",
+"Root three by two times root three by two is three quarters. One half times one half is one quarter. Three quarters plus one quarter is one.",
+"Part two: two tan squared forty-five plus cos squared thirty minus sin squared sixty. That is two times one, plus three quarters, minus three quarters, which is two. Square the value, not the angle."
+]
+},
+{
+"id": "s5",
+"segments": [
+"SSLC twenty sixteen, three marks. If A is sixty and B is thirty degrees, verify that cos of A plus B equals cos A cos B minus sin A sin B.",
+"Left side: cos ninety, which is zero.",
+"Right side: one half times root three by two, minus root three by two times one half. The two terms are equal, so the right side is zero too. Verified."
+]
+},
+{
+"id": "s6",
+"segments": [
+"SSLC twenty twenty-five, three marks. It is exercise eight point two, question one part five. Find five cos squared sixty plus four sec squared thirty minus tan squared forty-five, over sin squared thirty plus cos squared thirty.",
+"Five cos squared sixty is five quarters. sec thirty is two by root three, so sec squared is four thirds, and four times that is sixteen thirds. tan squared forty-five is one.",
+"Over twelve: fifteen plus sixty-four minus twelve, which is sixty-seven twelfths. The denominator is one quarter plus three quarters, one. So the answer is sixty-seven by twelve."
+]
+},
+{
+"id": "s7",
+"segments": [
+"SSLC twenty twenty-six, three marks. Prove that sec sixty over cot forty-five, minus two sin ninety over cos zero, plus tan forty-five over cosec thirty, equals sin squared forty-five times cosec squared forty-five minus sec squared zero.",
+"Left side: two over one, minus two over one, plus one over two. That is one half.",
+"Right side: sin squared forty-five is one half. Inside the bracket, two minus one is one. So the right side is one half as well. Proved."
+]
+},
+{
+"id": "s8",
+"segments": [
+"Three habits win these marks. Write every value before you simplify. Square the value, not the angle. Keep the left and right sides separate, and show that both reach the same number.",
+"Try these four from exercise eight point two. The answers are in the source sheet.",
+"Next video: the trigonometric identities."
+]
+}
+]

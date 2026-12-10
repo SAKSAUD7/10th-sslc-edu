@@ -1,0 +1,202 @@
+{
+ "s1": {
+  "dur": 26.91,
+  "marks": [
+   [
+    "A town B is thirty-six kilometres east and fifteen kilometres north of town A. How far apart are they, without measuring on the ground? By the end of this video, you will find it in one line.",
+    0.0,
+    11.88
+   ],
+   [
+    "Coordinate geometry turns shapes into numbers. And it is in every SSLC paper, twelve out of twelve from twenty fifteen to twenty twenty-six.",
+    12.18,
+    9.51
+   ],
+   [
+    "Chapter seven, Coordinate Geometry. Video one: the distance formula.",
+    22.0,
+    4.61
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 37.79,
+  "marks": [
+   [
+    "A quick recap. The x-coordinate of a point is its distance from the y-axis. The y-coordinate is its distance from the x-axis.",
+    0.0,
+    8.62
+   ],
+   [
+    "SSLC twenty twenty-two asked: write the distance of the point four, three from the x-axis. The distance from the x-axis is the y-coordinate. Three units.",
+    8.92,
+    10.97
+   ],
+   [
+    "SSLC twenty twenty-three asked the same idea as an M C Q: the distance of minus eight, three from the x-axis. Again the y-coordinate, three units. Option B. Do not pick minus eight, and do not pick minus three. A distance is never negative.",
+    20.18,
+    17.3
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 29.79,
+  "marks": [
+   [
+    "Two points on the x-axis: A at four, zero and B at six, zero. The distance is just six minus four, which is two units.",
+    0.0,
+    8.13
+   ],
+   [
+    "Two points on the y-axis: C at zero, three and D at zero, eight. The distance is eight minus three, five units.",
+    8.43,
+    7.59
+   ],
+   [
+    "But what about A and C? One is on each axis. They form a right triangle with the origin, with legs four and three. By Pythagoras, A C is the square root of sixteen plus nine, which is five units.",
+    16.32,
+    13.16
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 42.48,
+  "marks": [
+   [
+    "Now any two points. P is x one, y one, and Q is x two, y two. Drop perpendiculars to the x-axis, and draw a horizontal line from P to meet the vertical through Q at T.",
+    0.0,
+    12.67
+   ],
+   [
+    "The horizontal side P T is x two minus x one. The vertical side Q T is y two minus y one. And angle T is a right angle.",
+    12.97,
+    9.92
+   ],
+   [
+    "Pythagoras gives P Q squared equals x two minus x one, squared, plus y two minus y one, squared. Take the positive square root. That is the distance formula.",
+    23.19,
+    11.54
+   ],
+   [
+    "Special case: the distance of P, x, y from the origin is the square root of x squared plus y squared.",
+    35.03,
+    7.15
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 45.68,
+  "marks": [
+   [
+    "These formulas appear as one-mark questions again and again. SSLC twenty twenty-one: the distance between x one, y one and x two, y two. Option A, the square root of x one minus x two squared plus y one minus y two squared. The order inside the bracket does not matter, because we square it.",
+    0.0,
+    20.35
+   ],
+   [
+    "SSLC twenty twenty-two and twenty twenty-five asked the same question: the distance of P, x, y from the origin. The square root of x squared plus y squared. Twenty eighteen asked it with p and q.",
+    20.65,
+    14.23
+   ],
+   [
+    "And SSLC twenty sixteen: the distance between the origin and four, minus three. The square root of sixteen plus nine is five units. Option B.",
+    35.18,
+    10.2
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 26.35,
+  "marks": [
+   [
+    "SSLC twenty twenty, two marks. Find the distance between the points minus five, seven and minus one, three.",
+    0.0,
+    7.51
+   ],
+   [
+    "Take care with the signs. x two minus x one is minus one minus minus five, which is plus four. y two minus y one is three minus seven, which is minus four.",
+    7.81,
+    11.71
+   ],
+   [
+    "Four squared plus minus four squared is thirty-two. The square root of thirty-two is four root two units.",
+    19.82,
+    6.23
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 33.2,
+  "marks": [
+   [
+    "SSLC twenty twenty-two, two marks. Find the distance between A two, six and B five, ten. Five minus two is three, ten minus six is four. Three squared plus four squared is twenty-five. A B is five units.",
+    0.0,
+    15.0
+   ],
+   [
+    "SSLC twenty twenty-four gave the points on a graph. First read the coordinates: P is one, one and Q is five, four.",
+    15.3,
+    8.15
+   ],
+   [
+    "Then P Q is the square root of four squared plus three squared, which is again five units. Notice the three, four, five triangle on the grid.",
+    23.75,
+    9.15
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 31.21,
+  "marks": [
+   [
+    "SSLC twenty fifteen turned it around. The distance between three, one and zero, x is five units. Find x.",
+    0.0,
+    7.96
+   ],
+   [
+    "Square both sides to remove the root. Three minus zero, squared, plus one minus x, squared, equals twenty-five. So one minus x, squared, is sixteen.",
+    8.26,
+    10.3
+   ],
+   [
+    "One minus x is plus four or minus four. So x is minus three or five. Both answers are correct. On the graph, both points on the y-axis are exactly five units away.",
+    18.86,
+    12.05
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 22.47,
+  "marks": [
+   [
+    "Now back to the towns. Put town A at the origin. Then B is thirty-six, fifteen.",
+    0.0,
+    5.38
+   ],
+   [
+    "The distance is the square root of thirty-six squared plus fifteen squared. That is one thousand two hundred ninety-six plus two hundred twenty-five, which is one thousand five hundred twenty-one. The square root is thirty-nine. The towns are thirty-nine kilometres apart.",
+    5.68,
+    16.49
+   ]
+  ]
+ },
+ "s10": {
+  "dur": 28.06,
+  "marks": [
+   [
+    "To sum up. Distance from the x-axis is the y-coordinate. Distance between two points is the square root of the change in x squared plus the change in y squared. From the origin, it is the square root of x squared plus y squared.",
+    0.0,
+    15.62
+   ],
+   [
+    "Practise exercise seven point one with the questions on screen. Answers are in the source sheet.",
+    15.92,
+    5.93
+   ],
+   [
+    "Next video: using the distance formula to test collinear points, triangles and squares.",
+    22.15,
+    5.61
+   ]
+  ]
+ }
+}

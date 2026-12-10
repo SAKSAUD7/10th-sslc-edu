@@ -1,0 +1,14 @@
+# ACE · Chapter 3 Pair of Linear Equations in Two Variables (2026-27 textbook, Part 1, pp. 24–37)
+
+Blueprint weight: 8 marks (two 1-mark, one 2-mark and one 4-mark question). Appears in 8 of 12 board papers 2015–2026.
+
+| # | Video | Status |
+|---|---|---|
+| 01 | Three Cases and the Ratio Test (6:50) | done |
+| 02 | Find the Unknown from the Ratios (5:35) | done |
+| 03 | The Graphical Method (5:54) | done |
+| 04 | Elimination and Substitution (6:05) | done |
+| 05 | Word Problems (8:58) | done |
+
+Not in the 2026-27 book (so not covered): cross-multiplication and equations reducible to a pair of linear equations.
+Render toolkit: see `../ch01-real-numbers/README.md`. Set `ACE_TAG="Class 10 Maths  ·  Ch 3  Pair of Linear Equations"`.

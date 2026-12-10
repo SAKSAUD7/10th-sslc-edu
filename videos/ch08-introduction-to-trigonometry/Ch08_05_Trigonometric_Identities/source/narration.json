@@ -1,0 +1,81 @@
+[
+{
+"id": "s1",
+"segments": [
+"An identity is an equation that is true for every value of the angle. Trigonometry has three of them, and they all come from Pythagoras.",
+"Identities appeared in eleven of the last twelve papers, and with the choice questions they carried about forty marks in total. Chapter eight, video five: the trigonometric identities."
+]
+},
+{
+"id": "s2",
+"segments": [
+"Take triangle A B C, right-angled at B. Pythagoras says A B squared plus B C squared equals A C squared.",
+"Divide every term by A C squared. A B over A C, the whole squared, plus B C over A C, the whole squared, equals one.",
+"But A B over A C is cos A, and B C over A C is sin A. So cos squared A plus sin squared A equals one. This is the first and most important identity."
+]
+},
+{
+"id": "s3",
+"segments": [
+"Now divide the same equation by A B squared. One plus B C over A B squared equals A C over A B squared. That is one plus tan squared A equals sec squared A.",
+"Divide by B C squared instead. A B over B C squared plus one equals A C over B C squared. So cot squared A plus one equals cosec squared A.",
+"Learn each identity in all its forms. sin squared is one minus cos squared. sec squared minus tan squared is one. cosec squared minus cot squared is one. You will rearrange them constantly."
+]
+},
+{
+"id": "s4",
+"segments": [
+"SSLC twenty twenty-one, one mark. Three plus sec squared theta equals what? Replace sec squared with one plus tan squared. Three plus one plus tan squared is four plus tan squared theta, option A.",
+"SSLC twenty twenty-four. If sin theta is four by five, find root of one minus cos squared theta. One minus cos squared is sin squared, so the root is sin theta, four by five, option B. No need to find cos theta.",
+"Textbook exercise eight point three. Nine sec squared A minus nine tan squared A. Take nine out: nine times sec squared minus tan squared, nine times one, nine. Option B."
+]
+},
+{
+"id": "s5",
+"segments": [
+"Textbook example nine. Express cos A, tan A and sec A in terms of sin A.",
+"From sin squared plus cos squared equals one, cos A is the root of one minus sin squared A. It is positive because A is acute.",
+"Then tan A is sin A over that root, and sec A is one over that root."
+]
+},
+{
+"id": "s6",
+"segments": [
+"SSLC twenty eighteen, two marks. Show that cot theta times cos theta plus sin theta equals cosec theta.",
+"Write cot as cos over sin. The left side becomes cos squared over sin, plus sin. Take the common denominator sin theta: cos squared plus sin squared, over sin theta.",
+"The top is one. So the left side is one over sin theta, which is cosec theta."
+]
+},
+{
+"id": "s7",
+"segments": [
+"SSLC twenty seventeen, two marks. Show that one minus tan squared A, over one plus tan squared A, equals two cos squared A minus one.",
+"Write tan as sin over cos and multiply top and bottom by cos squared. We get cos squared minus sin squared, over cos squared plus sin squared. The bottom is one.",
+"So the left side is cos squared minus sin squared. Replace sin squared by one minus cos squared. That gives two cos squared A minus one."
+]
+},
+{
+"id": "s8",
+"segments": [
+"SSLC twenty eighteen, three marks. If seven sin squared theta plus three cos squared theta equals four, and theta is acute, show that cot theta is root three.",
+"Replace cos squared by one minus sin squared. Seven sin squared plus three minus three sin squared equals four. So four sin squared theta equals one.",
+"sin squared theta is one quarter, sin theta is one half, and theta is thirty degrees. So cot theta is cot thirty, root three."
+]
+},
+{
+"id": "s9",
+"segments": [
+"SSLC twenty twenty, three marks. If x equals p tan theta plus q sec theta and y equals p sec theta plus q tan theta, prove that x squared minus y squared equals q squared minus p squared.",
+"Expand both squares. The two p q tan sec terms are the same in each, so they cancel when we subtract.",
+"What is left is p squared times tan squared minus sec squared, plus q squared times sec squared minus tan squared. That is p squared times minus one plus q squared times one, q squared minus p squared."
+]
+},
+{
+"id": "s10",
+"segments": [
+"Three identities, all from Pythagoras. In every proof, look for sin squared plus cos squared, sec squared minus tan squared, or cosec squared minus cot squared, and replace it by one.",
+"Try these four from exercise eight point three. The answers are in the source sheet.",
+"Next video: the three mark identity proofs that keep coming back."
+]
+}
+]

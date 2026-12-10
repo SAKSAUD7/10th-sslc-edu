@@ -1,0 +1,382 @@
+{
+ "s1": {
+  "dur": 34.61,
+  "marks": [
+   [
+    "Draw a square with sides of one metre. How long is its diagonal?",
+    0.0,
+    3.86
+   ],
+   [
+    "By Pythagoras, the diagonal squared is one squared plus one squared, which is two. So the diagonal is the square root of two.",
+    4.16,
+    7.87
+   ],
+   [
+    "Now try to write it as a fraction. Seven by five? Its square is one point nine six. Close, but not two.",
+    12.33,
+    7.0
+   ],
+   [
+    "Seventeen by twelve? Its square is a little more than two. Forty-one by twenty-nine? A little less.",
+    19.63,
+    6.29
+   ],
+   [
+    "No matter how hard you try, no fraction ever squares to exactly two. Today, you'll prove why.",
+    26.22,
+    6.14
+   ],
+   [
+    "Why root two is irrational.",
+    32.67,
+    1.64
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 38.15,
+  "marks": [
+   [
+    "First, a quick reminder from class nine.",
+    0.0,
+    2.43
+   ],
+   [
+    "A number is rational if it can be written in the form p by q, where p and q are integers and q is not zero.",
+    2.73,
+    7.25
+   ],
+   [
+    "Like three, minus two by five, zero point seven five, and zero point three recurring.",
+    10.29,
+    5.8
+   ],
+   [
+    "A number is irrational if it cannot be written in this form. The textbook lists examples like root two, root three, root fifteen, pi, and zero point one zero one one zero one one one...",
+    16.39,
+    12.8
+   ],
+   [
+    "The decimal of root two goes on forever, without any repeating pattern. But a decimal display can't prove that. We need a real proof.",
+    29.49,
+    8.36
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 41.86,
+  "marks": [
+   [
+    "Our proof needs one key tool from the textbook. Theorem one point two.",
+    0.0,
+    4.35
+   ],
+   [
+    "Let p be a prime number. If p divides a squared, then p divides a, where a is a positive integer.",
+    4.65,
+    6.42
+   ],
+   [
+    "Why is this true? Think about prime fingerprints. Say a is two times three times five.",
+    11.37,
+    5.08
+   ],
+   [
+    "Then a squared is two squared, times three squared, times five squared. It has exactly the same primes as a, just each one twice.",
+    16.75,
+    8.41
+   ],
+   [
+    "So if a prime divides a squared, it must be in a squared's fingerprint. And by uniqueness, a squared's primes are exactly a's primes. So that prime divides a too.",
+    25.46,
+    10.45
+   ],
+   [
+    "Quick check. Three divides thirty-six, which is six squared. And three divides six as well.",
+    36.21,
+    5.35
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 21.36,
+  "marks": [
+   [
+    "The proof uses a clever technique called proof by contradiction.",
+    0.0,
+    3.71
+   ],
+   [
+    "It works like a detective. Suppose the opposite of what you want to prove.",
+    4.01,
+    4.22
+   ],
+   [
+    "Follow the logic carefully, step by step.",
+    8.54,
+    2.69
+   ],
+   [
+    "If you reach something impossible, a contradiction, then your supposition must have been false.",
+    11.52,
+    5.46
+   ],
+   [
+    "So the original statement is true. Let's use it on root two.",
+    17.29,
+    3.78
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 57.6,
+  "marks": [
+   [
+    "Theorem one point three. Root two is irrational.",
+    0.0,
+    3.16
+   ],
+   [
+    "Let us assume, to the contrary, that root two is rational.",
+    3.46,
+    3.33
+   ],
+   [
+    "Then root two equals a by b, where we cancel all common factors, so a and b are coprime, and b is not zero.",
+    7.09,
+    7.04
+   ],
+   [
+    "Multiply both sides by b. b root two equals a.",
+    14.43,
+    3.54
+   ],
+   [
+    "Square both sides. Two b squared equals a squared.",
+    18.27,
+    3.2
+   ],
+   [
+    "So two divides a squared. By Theorem one point two, two divides a.",
+    21.77,
+    4.44
+   ],
+   [
+    "So we can write a as two c, for some integer c.",
+    26.5,
+    3.05
+   ],
+   [
+    "Substitute. Two b squared equals four c squared, so b squared equals two c squared.",
+    29.85,
+    5.61
+   ],
+   [
+    "This means two divides b squared, and so two divides b.",
+    35.77,
+    3.48
+   ],
+   [
+    "Now look. Two divides a, and two divides b. So a and b have two as a common factor.",
+    39.54,
+    5.59
+   ],
+   [
+    "But we said a and b are coprime! That's a contradiction.",
+    45.43,
+    3.18
+   ],
+   [
+    "This contradiction has arisen because of our incorrect assumption that root two is rational.",
+    48.91,
+    5.48
+   ],
+   [
+    "So, we conclude that root two is irrational.",
+    54.69,
+    2.6
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 32.24,
+  "marks": [
+   [
+    "The textbook's Example 5 proves root three is irrational, in exactly the same way. Just replace two with three.",
+    0.0,
+    7.47
+   ],
+   [
+    "Assume root three equals a by b, with a and b coprime.",
+    7.77,
+    3.39
+   ],
+   [
+    "Then b root three equals a. Squaring, three b squared equals a squared. So three divides a, and a equals three c.",
+    11.46,
+    7.57
+   ],
+   [
+    "Then three b squared equals nine c squared, so b squared equals three c squared. So three divides b.",
+    19.33,
+    6.76
+   ],
+   [
+    "Three is a common factor of a and b. Contradiction. So root three is irrational.",
+    26.39,
+    5.55
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 55.59,
+  "marks": [
+   [
+    "Now a real board question. SSLC twenty twenty, question twenty-five, for three marks. It is also Exercise one point two, question one.",
+    0.0,
+    10.01
+   ],
+   [
+    "Prove that root five is an irrational number.",
+    10.31,
+    2.6
+   ],
+   [
+    "Let us assume, to the contrary, that root five is rational. So root five equals a by b, where a and b are coprime integers and b is not zero.",
+    13.21,
+    9.66
+   ],
+   [
+    "Then b root five equals a. Squaring both sides, five b squared equals a squared.",
+    23.17,
+    5.5
+   ],
+   [
+    "So five divides a squared, and since five is prime, five divides a. Let a equal five c.",
+    28.98,
+    6.14
+   ],
+   [
+    "Substituting, five b squared equals twenty-five c squared, so b squared equals five c squared.",
+    35.42,
+    6.31
+   ],
+   [
+    "So five divides b squared, and hence five divides b.",
+    42.03,
+    3.63
+   ],
+   [
+    "So five is a common factor of a and b. This contradicts the fact that a and b are coprime.",
+    45.96,
+    5.85
+   ],
+   [
+    "So our assumption is wrong, and root five is irrational.",
+    52.11,
+    3.18
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 26.76,
+  "marks": [
+   [
+    "Here is your answer-writing checklist. Examiners look for each of these lines.",
+    0.0,
+    4.61
+   ],
+   [
+    "One. Assume the opposite: root p is rational.",
+    4.91,
+    2.88
+   ],
+   [
+    "Two. Write root p equals a by b, with a and b coprime, and b not zero.",
+    8.09,
+    4.84
+   ],
+   [
+    "Three. Square to get p b squared equals a squared, and say p divides a.",
+    13.23,
+    4.82
+   ],
+   [
+    "Four. Put a equals p c, and show p divides b.",
+    18.35,
+    3.43
+   ],
+   [
+    "Five. State the contradiction, and conclude that root p is irrational.",
+    22.09,
+    4.37
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 27.44,
+  "marks": [
+   [
+    "Your turn. Pause and write full proofs.",
+    0.0,
+    2.24
+   ],
+   [
+    "Prove that root three is an irrational number, without looking at the solution. Hint: follow Example 5.",
+    2.54,
+    6.68
+   ],
+   [
+    "Prove that root seven is irrational. Hint: seven is prime, so Theorem one point two works.",
+    9.52,
+    6.06
+   ],
+   [
+    "Thinking question: why does this proof fail for root four? Hint: what is root four?",
+    15.88,
+    4.93
+   ],
+   [
+    "And one more: is twenty-two by seven equal to pi? Hint: twenty-two by seven is a fraction.",
+    21.1,
+    6.04
+   ]
+  ]
+ },
+ "s10": {
+  "dur": 27.87,
+  "marks": [
+   [
+    "Let's recap.",
+    0.0,
+    1.0
+   ],
+   [
+    "A rational number can be written as p by q. An irrational number cannot.",
+    1.3,
+    4.44
+   ],
+   [
+    "If a prime divides a squared, it divides a.",
+    6.04,
+    2.73
+   ],
+   [
+    "To prove root p is irrational, assume it's rational, and reach a contradiction about coprime a and b.",
+    9.07,
+    6.63
+   ],
+   [
+    "In the next video, we'll tackle the most repeated two-mark question of this chapter. Proving numbers like five plus root three are irrational.",
+    16.01,
+    8.7
+   ],
+   [
+    "This was ACE. See you in the next one.",
+    25.01,
+    2.56
+   ]
+  ]
+ }
+}

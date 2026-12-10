@@ -1,0 +1,187 @@
+{
+ "s1": {
+  "dur": 24.45,
+  "marks": [
+   [
+    "Three friends sit at desks in a classroom. Are they sitting in a straight line? Four points on a map. Do they make a square? The distance formula can answer both questions, without drawing anything.",
+    0.0,
+    11.63
+   ],
+   [
+    "These questions are worth two or three marks. They came in twenty twenty, twenty twenty-five and twenty twenty-six.",
+    11.93,
+    6.91
+   ],
+   [
+    "Chapter seven, Coordinate Geometry. Video two: using the distance formula.",
+    19.14,
+    5.01
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 36.87,
+  "marks": [
+   [
+    "For three points to make a triangle, any two sides together must be longer than the third. If the two shorter distances add up exactly to the longest, there is no triangle. The three points lie on one line. We call them collinear.",
+    0.0,
+    14.06
+   ],
+   [
+    "Textbook example three. Ashima, Bharti and Camella sit at A three, one, B six, four and C eight, six. A B is root eighteen, which is three root two. B C is root eight, two root two. A C is root fifty, five root two.",
+    14.36,
+    15.17
+   ],
+   [
+    "Three root two plus two root two is five root two, which is exactly A C. So they are seated in a line.",
+    29.83,
+    6.74
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 31.28,
+  "marks": [
+   [
+    "SSLC twenty twenty, two marks. The points A one, one, B three, two and C five, three cannot be the vertices of triangle A B C. Justify.",
+    0.0,
+    10.37
+   ],
+   [
+    "A B is the square root of two squared plus one squared, root five. B C is also root five. A C is the square root of four squared plus two squared, root twenty, which is two root five.",
+    10.67,
+    12.37
+   ],
+   [
+    "Root five plus root five is two root five, equal to A C. The points are collinear, so they cannot form a triangle.",
+    23.34,
+    7.64
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 40.11,
+  "marks": [
+   [
+    "SSLC twenty twenty-six, three marks. Verify whether the points A one, five, B two, four and C nine, minus three are collinear, with the help of the distance formula.",
+    0.0,
+    11.31
+   ],
+   [
+    "A B is the square root of one plus one, root two. B C is the square root of forty-nine plus forty-nine, which is root ninety-eight, seven root two. A C is the square root of sixty-four plus sixty-four, root one twenty-eight, eight root two.",
+    11.61,
+    16.26
+   ],
+   [
+    "Root two plus seven root two is eight root two, which equals A C. So A, B and C are collinear. Simplify every root to a number times root two, and the check becomes easy.",
+    28.16,
+    11.65
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 33.95,
+  "marks": [
+   [
+    "If the points do make a triangle, we can name its type. Textbook example one: P three, two, Q minus two, minus three and R two, three.",
+    0.0,
+    8.9
+   ],
+   [
+    "P Q is root fifty, Q R is root fifty-two, and P R is root two. Root two plus root fifty is more than root fifty-two, so it is a triangle.",
+    9.2,
+    10.03
+   ],
+   [
+    "Now compare squares. P Q squared plus P R squared is fifty plus two, which is fifty-two, equal to Q R squared. By the converse of Pythagoras, angle P is ninety degrees. It is a right triangle.",
+    19.52,
+    14.12
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 29.32,
+  "marks": [
+   [
+    "Textbook example two. Show that A one, seven, B four, two, C minus one, minus one and D minus four, four are the vertices of a square.",
+    0.0,
+    9.73
+   ],
+   [
+    "All four sides: A B, B C, C D and D A each come to root thirty-four. So it is at least a rhombus.",
+    10.03,
+    7.17
+   ],
+   [
+    "Now the diagonals. A C and B D are both root sixty-eight. Four equal sides and equal diagonals: A B C D is a square. Equal sides alone would not be enough.",
+    17.5,
+    11.52
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 50.54,
+  "marks": [
+   [
+    "SSLC twenty twenty-five, three marks. This is exercise seven point one, question ten. Find a relation between x and y such that the point x, y is equidistant from the points three, six and minus three, four.",
+    0.0,
+    15.08
+   ],
+   [
+    "Equal distances means equal squared distances. x minus three, squared, plus y minus six, squared, equals x plus three, squared, plus y minus four, squared.",
+    15.38,
+    11.09
+   ],
+   [
+    "Expand. The x squared and y squared cancel on both sides. Minus six x minus twelve y plus forty-five equals six x minus eight y plus twenty-five.",
+    26.78,
+    11.16
+   ],
+   [
+    "Collect terms: twelve x plus four y equals twenty. Divide by four: three x plus y minus five equals zero. This line is the perpendicular bisector of the two points.",
+    38.23,
+    12.01
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 34.97,
+  "marks": [
+   [
+    "Textbook example five. Find a point on the y-axis which is equidistant from A six, five and B minus four, three.",
+    0.0,
+    7.91
+   ],
+   [
+    "Any point on the y-axis looks like zero, y. Set the squared distances equal: thirty-six plus five minus y, squared, equals sixteen plus three minus y, squared.",
+    8.21,
+    11.58
+   ],
+   [
+    "The y squared cancels again. Sixty-one minus ten y equals twenty-five minus six y. So four y is thirty-six, and y is nine. The point is zero, nine. Check: both distances are root fifty-two.",
+    20.1,
+    14.57
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 24.92,
+  "marks": [
+   [
+    "To sum up. Collinear: the two shorter distances add up to the longest. Right triangle: the squares obey Pythagoras. Square: four equal sides and equal diagonals. Equidistant: set the squared distances equal and simplify.",
+    0.0,
+    15.87
+   ],
+   [
+    "Practise exercise seven point one with the questions on screen. Answers are in the source sheet.",
+    16.17,
+    5.93
+   ],
+   [
+    "Next video: the section formula.",
+    22.4,
+    2.22
+   ]
+  ]
+ }
+}

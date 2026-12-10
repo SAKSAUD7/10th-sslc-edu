@@ -1,0 +1,172 @@
+{
+ "s1": {
+  "dur": 28.53,
+  "marks": [
+   [
+    "A student stands some distance from a tall tower and looks up at its top. Can she find the height of the tower without climbing it?",
+    0.0,
+    7.08
+   ],
+   [
+    "Yes, with trigonometry. The word means measuring triangles: tri for three, gon for sides, metron for measure. This chapter has appeared in all twelve board papers from twenty fifteen to twenty twenty-six, for six marks.",
+    7.38,
+    14.57
+   ],
+   [
+    "Chapter eight, Introduction to Trigonometry. Video one: the six trigonometric ratios.",
+    22.25,
+    5.97
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 32.6,
+  "marks": [
+   [
+    "Take a right triangle A B C, right-angled at B. Look at the acute angle A.",
+    0.0,
+    5.06
+   ],
+   [
+    "The side B C faces angle A. It is the side opposite to A. A C, facing the right angle, is the hypotenuse. A B is the side next to angle A, the side adjacent to A.",
+    5.36,
+    12.61
+   ],
+   [
+    "Now look from angle C instead. The hypotenuse stays the same, but the other two swap. A B is now opposite to C, and B C is adjacent to C. Always name the sides from the angle you are working with.",
+    18.26,
+    14.04
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 18.35,
+  "marks": [
+   [
+    "Sine of A is the opposite side over the hypotenuse, B C over A C.",
+    0.0,
+    4.71
+   ],
+   [
+    "Cosine of A is the adjacent side over the hypotenuse, A B over A C.",
+    5.01,
+    4.97
+   ],
+   [
+    "Tangent of A is opposite over adjacent, B C over A B. Notice that tan A equals sin A divided by cos A.",
+    10.29,
+    7.77
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 28.63,
+  "marks": [
+   [
+    "The other three ratios are just reciprocals. Cosecant is one over sine: hypotenuse over opposite.",
+    0.0,
+    6.68
+   ],
+   [
+    "Secant is one over cosine: hypotenuse over adjacent. Cotangent is one over tangent: adjacent over opposite, which is also cos A over sin A.",
+    6.98,
+    10.94
+   ],
+   [
+    "So sin times cosec is one, cos times sec is one, and tan times cot is one. Remember the pairs: sin with cosec, cos with sec, tan with cot.",
+    18.22,
+    10.11
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 20.87,
+  "marks": [
+   [
+    "Does the size of the triangle matter? Take a point P on A C and drop a perpendicular P M. Triangle A M P is similar to triangle A B C, by A A.",
+    0.0,
+    10.47
+   ],
+   [
+    "So M P over A P equals B C over A C. Both give sin A. The ratios depend only on the angle, not on the size of the triangle.",
+    10.77,
+    9.79
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 39.64,
+  "marks": [
+   [
+    "Now the one mark questions. SSLC twenty sixteen: if sin theta is three by five, cosec theta is five by three, option B. SSLC twenty eighteen: sin theta is five by thirteen, so cosec theta is thirteen by five.",
+    0.0,
+    16.83
+   ],
+   [
+    "SSLC twenty twenty: thirteen sin theta equals twelve. First get sin theta, twelve by thirteen. Then cosec theta is thirteen by twelve, option D.",
+    17.13,
+    11.5
+   ],
+   [
+    "SSLC twenty twenty-six turns it around: cosec theta is five by three, so sin theta is three by five, option D. Just flip the fraction.",
+    28.93,
+    10.41
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 26.63,
+  "marks": [
+   [
+    "SSLC twenty twenty-one: the value of sin theta times cosec theta. They are reciprocals, so the product is one, option B.",
+    0.0,
+    8.7
+   ],
+   [
+    "SSLC twenty seventeen: tan theta is one by root three and cos theta is root three by two. Find sin theta. Since tan is sin over cos, sin equals tan times cos. One by root three times root three by two is one half, option B.",
+    9.0,
+    17.32
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 42.39,
+  "marks": [
+   [
+    "Two marks, from a figure. SSLC twenty twenty-two: A B is twelve, B C is five, A C is thirteen, with theta at C and alpha at A. Find sin theta and tan alpha.",
+    0.0,
+    11.61
+   ],
+   [
+    "For theta at C, the opposite side is A B. sin theta is twelve by thirteen. For alpha at A, the opposite side is B C and the adjacent side is A B. tan alpha is five by twelve.",
+    11.91,
+    12.8
+   ],
+   [
+    "SSLC twenty twenty-five and twenty twenty-six asked the same figure question twice: A B three, B C four, A C five, theta at A, alpha at C. sin alpha is A B over A C, three by five. tan theta is B C over A B, four by three.",
+    25.01,
+    17.09
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 21.23,
+  "marks": [
+   [
+    "To sum up. Name the sides from the angle. Sine, cosine and tangent are opposite, adjacent and opposite over adjacent, each against the right side. Cosec, sec and cot are their reciprocals.",
+    0.0,
+    13.72
+   ],
+   [
+    "Try these. The answers are in the source sheet.",
+    14.02,
+    2.62
+   ],
+   [
+    "Next video: finding all six ratios when only one is given.",
+    16.94,
+    3.99
+   ]
+  ]
+ }
+}

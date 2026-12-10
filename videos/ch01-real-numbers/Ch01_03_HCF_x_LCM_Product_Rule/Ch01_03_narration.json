@@ -1,0 +1,75 @@
+[
+{"id":"s1","segments":[
+"In the last video, we found that the H C F of six and twenty is two, and their L C M is sixty.",
+"Now try something curious. Multiply the H C F and the L C M. Two times sixty is one hundred and twenty.",
+"Now multiply the numbers themselves. Six times twenty. Also one hundred and twenty!",
+"Is that a coincidence? Let's find out, and turn it into one of the fastest shortcuts in this chapter.",
+"H C F times L C M equals the product of the two numbers."]},
+{"id":"s2","segments":[
+"Here is why it works. Look at the prime power table for six and twenty.",
+"For each prime, the H C F takes the smaller power, and the L C M takes the bigger power.",
+"For the prime two: six has two to the one, twenty has two squared. The H C F gets one of them, the L C M gets the other.",
+"For three: six has it, twenty does not. So three goes to the L C M only. The same happens with five.",
+"So when you multiply H C F and L C M, every prime power from both numbers appears exactly once. That is just a times b.",
+"So for any two positive integers a and b, H C F of a and b, times L C M of a and b, equals a times b.",
+"From this, we get two handy forms. L C M equals a times b, divided by the H C F.",
+"And if you know one number, the other number equals H C F times L C M, divided by the known number."]},
+{"id":"s3","segments":[
+"Let's use it. Textbook Example 3. Find the H C F of ninety-six and four hundred and four by the prime factorisation method. Hence, find their L C M.",
+"Ninety-six is two to the power five, times three. Four hundred and four is two squared, times one hundred and one.",
+"The only common prime is two, and its smallest power is two squared. So the H C F is four.",
+"Now, instead of building the L C M from primes, use the shortcut. L C M equals ninety-six times four hundred and four, divided by four.",
+"Ninety-six times one hundred and one is nine thousand, six hundred and ninety-six. That's the L C M."]},
+{"id":"s4","segments":[
+"Exercise one point one, question four. Given that the H C F of three hundred and six and six hundred and fifty-seven is nine, find their L C M.",
+"No factorising needed. L C M equals the product divided by the H C F.",
+"Divide one of the numbers by nine first, to keep the numbers small. Three hundred and six divided by nine is thirty-four.",
+"So the L C M is thirty-four times six hundred and fifty-seven, which is twenty-two thousand, three hundred and thirty-eight."]},
+{"id":"s5","segments":[
+"This relationship is a favourite of the board. It has appeared in twenty sixteen, twenty nineteen, twenty twenty-four and twenty twenty-five. Let's solve every one of them."]},
+{"id":"s6","segments":[
+"SSLC twenty nineteen, multiple choice. If a and b are any two positive integers, then H C F of a, b, times L C M of a, b, is equal to",
+"We just proved it. The answer is C, a times b."]},
+{"id":"s7","segments":[
+"SSLC twenty twenty-four, question one. The product of H C F and L C M of two numbers fifteen and twenty is",
+"Don't calculate the H C F or the L C M at all. The product is simply fifteen times twenty.",
+"That's three hundred. The answer is C."]},
+{"id":"s8","segments":[
+"SSLC twenty sixteen, one mark. The H C F of twelve and eighteen is six. Find their L C M.",
+"L C M equals twelve times eighteen, divided by six.",
+"Twelve divided by six is two, and two times eighteen is thirty-six. The L C M is thirty-six."]},
+{"id":"s9","segments":[
+"SSLC twenty twenty-five, two marks. The H C F and L C M of two positive integers are respectively four and sixty. If one of the integers is twenty, then find the other integer.",
+"Write the relation. H C F times L C M equals the first number times the second number.",
+"Four times sixty equals twenty times b.",
+"Two hundred and forty equals twenty b. So b equals twelve.",
+"Always check. The H C F of twenty and twelve is four, and their L C M is sixty. Correct!"]},
+{"id":"s10","segments":[
+"Now a tougher one, from the official twenty twenty-six, twenty-seven model question paper two.",
+"The H C F of two numbers is fourteen, and their L C M is twenty-eight more than ten times the H C F. If one of the numbers is fifty-six, find the other number. Also find the product of the numbers.",
+"First, decode the L C M. Ten times the H C F is one hundred and forty. Twenty-eight more gives one hundred and sixty-eight.",
+"Now, the other number equals fourteen times one hundred and sixty-eight, divided by fifty-six.",
+"Fifty-six is four times fourteen, so this is one hundred and sixty-eight divided by four, which is forty-two.",
+"And the product of the numbers is H C F times L C M, fourteen times one hundred and sixty-eight, which is two thousand, three hundred and fifty-two."]},
+{"id":"s11","segments":[
+"One more common format. Textbook Exercise one point one, question two, part one. Find the L C M and H C F of twenty-six and ninety-one, and verify that L C M times H C F equals the product of the two numbers.",
+"Twenty-six is two times thirteen. Ninety-one is seven times thirteen.",
+"The H C F is thirteen. The L C M is two times seven times thirteen, one hundred and eighty-two.",
+"Now verify. L C M times H C F is one hundred and eighty-two times thirteen, which is two thousand, three hundred and sixty-six.",
+"And twenty-six times ninety-one is also two thousand, three hundred and sixty-six. Verified!",
+"In a verify question, always write both sides and show they are equal. That's where the marks are."]},
+{"id":"s12","segments":[
+"Your turn. Pause and try these.",
+"If the L C M of ninety-one and twenty-six is one hundred and eighty-two, find their H C F. Hint: divide the product by the L C M.",
+"The L C M of a and eighteen is thirty-six, and their H C F is two. Find a. Hint: two times thirty-six equals eighteen times a.",
+"The H C F and L C M of two numbers are five and two hundred. Find their product. Hint: no need to find the numbers.",
+"Find the L C M and H C F of five hundred and ten and ninety-two, and of three hundred and thirty-six and fifty-four, and verify the product rule. Hint: factorise each number first.",
+"The product of the L C M and H C F of two numbers is two thousand, three hundred and sixty-six, and their H C F is thirteen. Find the L C M. If one number is ninety-one, find the other."]},
+{"id":"s13","segments":[
+"Let's recap.",
+"For any two positive integers, H C F times L C M equals the product of the numbers.",
+"Use it to find the L C M from the H C F, or to find a missing number.",
+"But remember, it only works for two numbers, not three.",
+"In the next video, we'll use H C F and L C M to solve real-life word problems, like tiles, garlands and runners.",
+"This was ACE. See you in the next one."]}
+]

@@ -1,0 +1,64 @@
+[
+{
+"id": "s1",
+"segments": [
+"Now there are two objects: a tower and a pole, a building and a flagstaff, two buildings facing each other. The trick is to find the horizontal line that splits the figure into right triangles.",
+"Chapter nine, video three: two objects."
+]
+},
+{
+"id": "s2",
+"segments": [
+"Textbook example four. From a point P, the angle of elevation of the top of a ten metre building is thirty degrees. A flagstaff stands on the building, and the elevation of its top is forty-five degrees. Find the flagstaff's length and the distance of P from the building.",
+"In the lower triangle, tan thirty equals ten over A P. So A P is ten root three, about seventeen point three two metres.",
+"Let the flagstaff be x. In the larger triangle, tan forty-five equals ten plus x over ten root three, which is one. So x is ten times root three minus one, about seven point three two metres."
+]
+},
+{
+"id": "s3",
+"segments": [
+"Textbook example six. From the top of a tall building, the angles of depression of the top and bottom of an eight metre building are thirty and forty-five degrees. Find the height of the tall building and the distance between them.",
+"Draw the horizontal from the top of the small building. Call the part of the tall building above it P D. Since the angles of depression equal the angles of elevation, the distance B D is P D root three. And from forty-five degrees, the whole height P C equals the distance A C.",
+"So P D plus eight equals P D root three. P D is eight over root three minus one, which is four times root three plus one. The tall building is four times three plus root three metres, and that is also the distance between them."
+]
+},
+{
+"id": "s4",
+"segments": [
+"SSLC twenty twenty, four marks. From the top of a sixty metre tower, the angles of depression of the top and foot of a pole are thirty and sixty degrees. Find the height of the pole.",
+"First the gap between them. tan sixty equals sixty over the gap, so the gap is sixty by root three, twenty root three metres.",
+"Now draw the horizontal from the top of the pole. The drop from the tower top to that line is the gap times tan thirty, twenty root three times one by root three, twenty metres. So the pole is sixty minus twenty, forty metres."
+]
+},
+{
+"id": "s5",
+"segments": [
+"SSLC twenty twenty-two, four marks, and it is exercise nine point one, question nine. The angle of elevation of the top of a building from the foot of a tower is thirty degrees. The angle of elevation of the top of the tower from the foot of the building is sixty degrees. The tower is fifty metres high. Find the height of the building.",
+"From the building's foot, tan sixty equals fifty over d, so d is fifty by root three.",
+"From the tower's foot, the building's height is d times tan thirty. Fifty by root three times one by root three is fifty by three, about sixteen point six seven metres."
+]
+},
+{
+"id": "s6",
+"segments": [
+"SSLC twenty twenty-five, five marks. A six metre pole A B and a tower C D stand on level ground. The elevation of the top of the pole from the foot of the tower is thirty degrees, and the elevation of the top of the tower from the top of the pole is sixty degrees. Find the height of the tower and the distance A C.",
+"From D, tan thirty equals six over B D. So B D is six root three. Draw the horizontal A E from the top of the pole. A E is also six root three.",
+"C E is A E times tan sixty, six root three times root three, eighteen. So the tower is eighteen plus six, twenty-four metres. And A C is A E over cos sixty, which is twelve root three metres, about twenty point eight."
+]
+},
+{
+"id": "s7",
+"segments": [
+"Textbook example seven. From a point on a bridge three metres above the banks, the angles of depression of the two banks of a river are thirty and forty-five degrees. Find the width of the river.",
+"On the forty-five degree side, the distance equals the height, three metres. On the thirty degree side, it is three root three metres. The banks are on opposite sides, so add: the width is three times root three plus one metres."
+]
+},
+{
+"id": "s8",
+"segments": [
+"The pattern: draw a horizontal line at the top of the shorter object. That turns one awkward figure into a rectangle and two right triangles, and the horizontal distance is the same in both.",
+"Try these four from exercise nine point one. The answers are in the source sheet.",
+"Next video: the four mark figure questions from the latest papers."
+]
+}
+]

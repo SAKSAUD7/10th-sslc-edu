@@ -1,0 +1,292 @@
+{
+ "s1": {
+  "dur": 23.47,
+  "marks": [
+   [
+    "Graphs are lovely, but they have a problem. What if the lines meet at forty-nine by twenty-nine, nineteen by twenty-nine? No one can read that off graph paper.",
+    0.0,
+    10.26
+   ],
+   [
+    "Algebra gives the exact answer every time. And the two-mark question in your exam asks for exactly this.",
+    10.56,
+    6.89
+   ],
+   [
+    "Chapter three, Pair of Linear Equations. Video four: elimination and substitution.",
+    17.75,
+    5.42
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 28.57,
+  "marks": [
+   [
+    "The idea of elimination is simple. Make one variable disappear.",
+    0.0,
+    4.22
+   ],
+   [
+    "Step one. Make the coefficients of x, or of y, the same size. Multiply an equation by a number if you need to.",
+    4.52,
+    7.72
+   ],
+   [
+    "Step two. Add the equations if the signs are opposite, or subtract them if the signs are the same. One variable vanishes.",
+    12.55,
+    8.13
+   ],
+   [
+    "Step three. Solve for the variable that's left.",
+    20.97,
+    2.77
+   ],
+   [
+    "Step four. Put that value back into either equation to find the other one.",
+    24.05,
+    4.22
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 41.65,
+  "marks": [
+   [
+    "SSLC twenty twenty-six, and the exact same pair in twenty twenty-four. Solve by elimination method: two x plus y equals eight, and three x minus y equals seven.",
+    0.0,
+    12.18
+   ],
+   [
+    "Look at y. Plus y in the first, minus y in the second. Opposite signs, so add.",
+    12.48,
+    5.46
+   ],
+   [
+    "Two x plus three x is five x. y minus y is zero. Eight plus seven is fifteen. So five x equals fifteen, and x equals three.",
+    18.24,
+    9.96
+   ],
+   [
+    "Put x equals three in the first equation. Six plus y equals eight, so y equals two.",
+    28.51,
+    5.97
+   ],
+   [
+    "Check in the second equation: nine minus two is seven. Correct. x equals three, y equals two.",
+    34.78,
+    6.57
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 24.07,
+  "marks": [
+   [
+    "SSLC twenty twenty-five. Two x plus y equals ten, and x minus y equals two.",
+    0.0,
+    6.55
+   ],
+   [
+    "Add them: three x equals twelve, so x is four. Then four minus y is two, so y is two.",
+    6.85,
+    6.04
+   ],
+   [
+    "SSLC twenty twenty-two. Two x plus y equals eight, and x minus y equals one. Add: three x is nine, x is three. Then y is two.",
+    13.19,
+    10.58
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 43.59,
+  "marks": [
+   [
+    "When the signs are the same, subtract.",
+    0.0,
+    2.13
+   ],
+   [
+    "SSLC twenty twenty-three. Three x plus y equals twelve, and x plus y equals six. Subtract: two x equals six, so x is three. Then y is six minus three, which is three.",
+    2.43,
+    13.21
+   ],
+   [
+    "SSLC twenty twenty. Two x plus y equals eleven, and x plus y equals eight. Subtract: x equals three. Then y is five.",
+    15.94,
+    9.9
+   ],
+   [
+    "Model paper four: five x minus y equals fourteen, and x minus y equals minus two. Both have minus y, so subtract. Four x equals sixteen, x is four, and y is six. Careful with fourteen minus minus two, which is sixteen.",
+    26.14,
+    17.15
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 27.48,
+  "marks": [
+   [
+    "Sometimes nothing cancels straight away. Textbook exercise three point three: three x plus four y equals ten, and two x minus two y equals two.",
+    0.0,
+    10.26
+   ],
+   [
+    "Multiply the second equation by two: four x minus four y equals four. Now the y terms are plus four y and minus four y.",
+    10.56,
+    9.17
+   ],
+   [
+    "Add: seven x equals fourteen, so x is two. Then two times two minus two y is two, so y is one.",
+    20.03,
+    7.15
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 36.55,
+  "marks": [
+   [
+    "The second method is substitution. Write one variable in terms of the other, and substitute it.",
+    0.0,
+    5.67
+   ],
+   [
+    "SSLC twenty nineteen. Solve by any suitable method: x plus y equals five, and two x minus three y equals five.",
+    5.97,
+    8.87
+   ],
+   [
+    "From the first equation, y equals five minus x.",
+    15.15,
+    3.35
+   ],
+   [
+    "Substitute in the second: two x minus three into five minus x equals five. Two x minus fifteen plus three x equals five. So five x is twenty, and x is four.",
+    18.8,
+    12.01
+   ],
+   [
+    "Then y is five minus four, which is one. x equals four, y equals one.",
+    31.11,
+    5.14
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 38.04,
+  "marks": [
+   [
+    "Here's the textbook example that graphs can't handle. Example four: seven x minus fifteen y equals two, and x plus two y equals three.",
+    0.0,
+    9.66
+   ],
+   [
+    "From the second, x equals three minus two y. Substitute: seven into three minus two y, minus fifteen y equals two.",
+    9.96,
+    8.43
+   ],
+   [
+    "Twenty-one minus fourteen y minus fifteen y equals two. So minus twenty-nine y is minus nineteen, and y is nineteen by twenty-nine.",
+    18.69,
+    10.11
+   ],
+   [
+    "Then x is three minus thirty-eight by twenty-nine, which is forty-nine by twenty-nine. Exact, and impossible to read from a graph.",
+    29.1,
+    8.64
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 35.18,
+  "marks": [
+   [
+    "Two surprises can happen when you eliminate.",
+    0.0,
+    2.56
+   ],
+   [
+    "Textbook Example nine: two x plus three y equals eight, and four x plus six y equals seven. Double the first: four x plus six y equals sixteen. Subtract: zero equals nine. That's false. So there is no solution. Parallel lines.",
+    2.86,
+    17.13
+   ],
+   [
+    "Textbook Example six: two x plus three y equals nine, and four x plus six y equals eighteen. Here you end up with eighteen equals eighteen. Always true. So there are infinitely many solutions. Coincident lines.",
+    20.29,
+    14.59
+   ]
+  ]
+ },
+ "s10": {
+  "dur": 27.7,
+  "marks": [
+   [
+    "Your turn. Pause and solve.",
+    0.0,
+    1.77
+   ],
+   [
+    "One. Three x minus y equals four, and x plus y equals eight.",
+    2.07,
+    4.59
+   ],
+   [
+    "Two. Four x plus y equals thirteen, and x minus y equals two.",
+    6.96,
+    4.89
+   ],
+   [
+    "Three. Two x minus y equals eight, and x plus y equals seven.",
+    12.14,
+    4.78
+   ],
+   [
+    "Four. x plus y equals fourteen, and x minus y equals four.",
+    17.22,
+    4.74
+   ],
+   [
+    "Five. x plus y equals five, and two x minus three y equals four.",
+    22.26,
+    5.14
+   ]
+  ]
+ },
+ "s11": {
+  "dur": 29.13,
+  "marks": [
+   [
+    "Let's recap.",
+    0.0,
+    1.0
+   ],
+   [
+    "Elimination: make one coefficient match, then add for opposite signs, subtract for same signs.",
+    1.3,
+    6.42
+   ],
+   [
+    "Substitution: write one variable in terms of the other, and substitute.",
+    8.02,
+    4.54
+   ],
+   [
+    "Always put the value back to find the other variable, and check in both equations. A false statement means no solution. A true one means infinitely many.",
+    12.87,
+    9.79
+   ],
+   [
+    "Next, the textbook word problems: ages, digits, fractions and money.",
+    22.96,
+    4.61
+   ],
+   [
+    "See you there.",
+    27.87,
+    0.96
+   ]
+  ]
+ }
+}

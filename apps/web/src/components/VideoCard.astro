@@ -1,0 +1,39 @@
+---
+import { clock, videoUrl, hue } from '../lib/catalog';
+interface Props { v: any; chapterPath: string; i?: number; showChapter?: boolean; large?: boolean; morph?: boolean; }
+const { v, chapterPath, i = 0, showChapter = false, large = false, morph = false } = Astro.props;
+---
+<a href={videoUrl({ path: chapterPath }, v)} class={`vc glass spot rv ${large ? 'large' : ''}`} data-watch={v.id} style={`--h:${hue(v.chapter)};--d:${(i % 4) * 0.06}s`}>
+  <span class="shine"></span>
+  <div class="vc-thumb">
+    {morph ? <img src={`/${v.poster}`} alt="" loading="lazy" decoding="async" width="960" height="540" style={`view-transition-name:poster-${v.id}`} /> : <img src={`/${v.poster}`} alt="" loading="lazy" decoding="async" width="960" height="540" />}
+    <span class="vc-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+    {v.duration && <span class="vc-dur">{clock(v.duration)}</span>}
+    <span class="vc-done" aria-label="Watched">✓ Watched</span>
+    <span class="wtrack"><span class="wbar"></span></span>
+  </div>
+  <div class="vc-body">
+    <span class="vc-k">{showChapter ? `Chapter ${v.chapter} · ` : ''}Video {v.n}</span>
+    <h3>{v.title}</h3>
+  </div>
+</a>
+<style>
+  .vc { display: flex; flex-direction: column; padding: 10px; border-radius: 24px; transition: transform .45s var(--spring); }
+  .vc:hover { transform: translateY(-6px); }
+  .vc-thumb { position: relative; border-radius: 16px; overflow: hidden; aspect-ratio: 16 / 9; background: var(--ink-2); }
+  .vc-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+  .vc:hover .vc-thumb img { transform: scale(1.06); }
+  .vc-play { position: absolute; inset: 0; margin: auto; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; color: #fff;
+    background: rgb(255 255 255 / .16); backdrop-filter: blur(10px) saturate(160%); -webkit-backdrop-filter: blur(10px) saturate(160%); box-shadow: inset 0 1px 0 rgb(255 255 255 / .5), 0 10px 30px rgb(0 0 0 / .4);
+    opacity: 0; transform: scale(.7); transition: opacity .3s, transform .45s var(--spring); }
+  .vc:hover .vc-play, .vc:focus-visible .vc-play { opacity: 1; transform: none; }
+  .vc-dur { position: absolute; right: 10px; bottom: 10px; font: 600 12.5px var(--body); padding: 3px 8px; border-radius: 8px; background: rgb(5 9 21 / .75); }
+  .vc-done { position: absolute; left: 10px; top: 10px; font: 700 12px var(--body); padding: 4px 9px; border-radius: 999px; background: var(--teal); color: #03201a; display: none; }
+  :global(.vc.done) .vc-done { display: block; }
+  .wtrack { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: rgb(255 255 255 / .1); }
+  .wbar { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--teal), var(--sky)); }
+  .vc-body { padding: 14px 8px 8px; display: grid; gap: 4px; }
+  .vc-k { font-size: 13px; font-weight: 600; color: hsl(var(--h) 90% 72%); }
+  .vc h3 { font-size: 18px; line-height: 1.25; }
+  .vc.large h3 { font-size: 21px; }
+</style>

@@ -1,0 +1,275 @@
+---
+import Base from '../layouts/Base.astro';
+import VideoCard from '../components/VideoCard.astro';
+import Motif from '../components/Motif.astro';
+import { catalog, chapters, latest, allVideos, hue, chapterUrl, videoUrl, clock } from '../lib/catalog';
+import { deck } from '../lib/board';
+const lookup = Object.fromEntries(allVideos.map((v) => [v.id, { t: v.title, u: videoUrl({ path: v.chapterPath }, v), p: `/${v.poster}`, c: `Chapter ${v.chapter} · ${v.chapterShort} · Video ${v.n}` }]));
+
+const s = catalog.stats;
+// Three different chapters in the hero: the ones worth the most marks.
+const fan = [...chapters].filter((c) => c.videos[0]).sort((a, b) => b.marks - a.marks || a.n - b.n).slice(0, 3).map((c) => ({ ...c.videos[0], chapterPath: c.path }));
+const formulas = [
+  'HCF × LCM = a × b', 'aₙ = a + (n − 1)d', 'Sₙ = n⁄2 [2a + (n − 1)d]', 'x = (−b ± √(b² − 4ac)) ⁄ 2a', 'α + β = −b⁄a', 'αβ = c⁄a',
+  'a₁⁄a₂ ≠ b₁⁄b₂', 'sin²θ + cos²θ = 1', 'd = √((x₂−x₁)² + (y₂−y₁)²)', 'P(E) + P(Ē) = 1', 'Area of sector = θ⁄360 × πr²',
+  'Mode = l + (f₁−f₀)⁄(2f₁−f₀−f₂) × h', 'V = ⅓πr²h', 'tan θ = opposite⁄adjacent', 'Median = l + (n⁄2 − cf)⁄f × h', '√2 is irrational',
+];
+const site = (catalog as any).site || {};
+const boardCount = new Set(chapters.flatMap((c) => c.videos.flatMap((v: any) => v.board.map((b: any) => `${b.year}-${b.q}-${c.n}`)))).size;
+const half = Math.ceil(formulas.length / 2);
+const rows = [formulas.slice(0, half), formulas.slice(half)];
+---
+<Base title="ACE" active="home">
+  <section class="hero wrap">
+    <canvas class="graph" data-graph aria-hidden="true"></canvas>
+    <div class="hero-copy">
+      <span class="chip live rv">{s.chaptersStarted === s.chapters ? `All ${s.chapters} chapters · ${s.videos} lessons` : `${s.videos} lessons and counting`} · 2026–27 book</span>
+      <h1 class="rv" style="--d:.06s">{site.hero?.title ?? 'SSLC Maths,'}<br /><span class="grad">{site.hero?.highlight ?? 'made visible.'}</span></h1>
+      <p class="lede rv" style="--d:.12s">{site.hero?.lede}</p>
+      <div class="hero-cta rv" style="--d:.18s">
+        <a class="btn primary" href="/maths/">Start learning <span aria-hidden="true">→</span></a>
+        {latest[0] && <a class="btn ghost glass" data-liquid data-bezel="14" href={videoUrl({ path: latest[0].chapterPath }, latest[0])}>▶ Watch the newest</a>}
+      </div>
+    </div>
+    <div class="fan" aria-label="Newest lessons">
+      {fan.map((v, i) => (
+        <a class={`fan-card glass f${i}`} data-liquid data-bezel="20" href={videoUrl({ path: v.chapterPath }, v)} style={`--h:${hue(v.chapter)}`}>
+          <span class="fan-cap"><b>Ch {v.chapter} · Video {v.n} · {clock(v.duration)}</b>{v.title}</span>
+          <img src={`/${v.poster}`} alt="" width="960" height="540" />
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="stats glass rv" data-liquid data-bezel="20">
+      <div><b data-count={s.videos}>{s.videos}</b><span>video lessons</span></div>
+      <div><b data-count={s.minutes}>{s.minutes}</b><span>minutes of teaching</span></div>
+      <div><b><span data-count={s.chaptersStarted}>{s.chaptersStarted}</span><small>/{s.chapters}</small></b><span>chapters covered</span></div>
+      <div><b data-count="12">12</b><span>board papers checked</span></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="section-head rv"><span class="kicker">Subjects</span><h2>Choose a subject</h2></div>
+      <div class="subjects">
+        <a href="/maths/" class="subj glass spot rv" data-liquid data-bezel="26" data-tilt style="--h:190">
+          <span class="shine"></span>
+          <div class="subj-copy">
+            <span class="chip live">Live now</span>
+            <h3>Mathematics</h3>
+            <p class="muted">14 chapters · 81-E · 80-mark paper. {s.videos} lessons, {Math.round(s.minutes / 60)} hours of teaching, every chapter of the book.</p>
+            <span class="subj-go">Open Maths <span aria-hidden="true">→</span></span>
+          </div>
+          <div class="subj-art">
+            {['parabola', 'unit', 'dice'].map((m, i) => <div class={`sa sa${i}`}><Motif motif={m} hue={[190, 258, 32][i]} /></div>)}
+          </div>
+        </a>
+        <div class="subj glass soon rv" style="--d:.08s"><span class="chip soon">Later</span><h3>Science</h3><p class="muted">Physics, chemistry and biology, after Maths.</p></div>
+        <div class="subj glass soon rv" style="--d:.14s"><span class="chip soon">Later</span><h3>Social Science</h3><p class="muted">History, geography, civics and economics.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="marquee" aria-label="Formulas you'll master">
+    {rows.map((r, i) => (
+      <div class={`mq ${i ? 'rev' : ''}`}><div class="mq-track">{[...r, ...r].map((f) => <span class="mq-chip glass">{f}</span>)}</div></div>
+    ))}
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="cont glass" data-liquid data-bezel="20" data-continue hidden>
+        <a class="cont-a" href="#">
+          <span class="cont-thumb"><img alt="" width="320" height="180" /><span class="wtrack"><span class="wbar"></span></span></span>
+          <span class="cont-t"><small>Continue watching</small><b></b><em></em></span>
+          <span class="cont-go" aria-hidden="true">▶</span>
+        </a>
+      </div>
+      <div class="section-head rv"><span class="kicker">Start anywhere</span><h2>The first lesson of every chapter</h2><p class="lede">Each chapter opens with the core idea, then builds to the board questions. Scroll sideways, or use the arrows.</p></div>
+      <div class="rail-wrap">
+        <div class="rail" tabindex="0" aria-label="First lesson of each chapter" data-rail>
+          {chapters.filter((c) => c.videos[0]).map((c, i) => <div class="rail-item"><VideoCard v={c.videos[0]} chapterPath={c.path} i={i} showChapter /></div>)}
+        </div>
+        <div class="rail-btns"><button type="button" class="glass rb" data-rail-prev aria-label="Previous">←</button><button type="button" class="glass rb" data-rail-next aria-label="Next">→</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band how">
+    <div class="wrap">
+      <div class="section-head rv"><span class="kicker">How every lesson works</span><h2>Understand it. Solve it. Own it.</h2></div>
+      <div class="steps">
+        <div class="step glass rv"><span class="step-n">1</span><h3>See the idea move</h3><p class="muted">Diagrams build themselves on screen: factor trees branch, parabolas cross the axis, tangents touch the circle.</p><div class="step-art"><Motif motif="tree" hue={168} /></div></div>
+        <div class="step glass rv" style="--d:.08s"><span class="step-n">2</span><h3>Solve real board questions</h3><p class="muted">Every lesson works through questions from verified SSLC papers, with the paper, year and marks shown.</p><div class="step-art"><Motif motif="lines" hue={200} /></div></div>
+        <div class="step glass rv" style="--d:.16s"><span class="step-n">3</span><h3>Practise with answers</h3><p class="muted">Each video ends with a practice list and hints. The answers are under the video, and the board questions become flashcards on the Practice page.</p><div class="step-art"><Motif motif="steps" hue={150} /></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <a href="/maths/board-questions/" class="papers glass spot rv" data-liquid data-bezel="24" style="--h:42">
+        <span class="shine"></span>
+        <div class="pp-copy">
+          <span class="kicker">Past papers</span>
+          <h2>{boardCount} board questions, solved on video</h2>
+          <p class="lede">Every SSLC paper from 2015 to 2026. Filter by year, marks or chapter, try it yourself, then check the answer.</p>
+          <span class="btn primary">Open past papers →</span>
+        </div>
+        <div class="pp-years" aria-hidden="true">{catalog.subject.years.slice().reverse().map((y, i) => <span style={`--i:${i}`}>{y}</span>)}</div>
+      </a>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap tools">
+      <a href="/maths/practice/" class="tool glass spot rv" data-liquid data-bezel="22" style="--h:168">
+        <div class="stack" aria-hidden="true"><div class="sk">
+          <span class="fc f3"></span><span class="fc f2"></span>
+          <span class="fc f1"><em>2025 · Q31 · 3 marks</em><b>Probability of a perfect square from cards 1–20?</b><i>Show answer</i></span>
+        </div></div>
+        <span class="kicker">Practice</span>
+        <h2>{deck.length} flashcards from real papers</h2>
+        <p class="muted">Pick chapters and marks, try each question, then check. Anything you miss comes back first next time.</p>
+        <span class="btn primary">Start practising →</span>
+      </a>
+      <a href="/me/" class="tool glass spot rv" data-liquid data-bezel="22" style="--h:258;--d:.08s">
+        <div class="rings" aria-hidden="true">
+          {[[0.72, 168], [0.48, 200], [0.3, 258]].map(([p, h], i) => <svg viewBox="0 0 100 100" style={`--s:${1 - i * 0.24}`}><circle cx="50" cy="50" r="44" class="rt" /><circle cx="50" cy="50" r="44" class="rf" pathLength="1" style={`stroke:hsl(${h} 90% 62%);--p:${1 - p}`} /></svg>)}
+        </div>
+        <span class="kicker">My study</span>
+        <h2>Your progress, saved lessons and notes</h2>
+        <p class="muted">See what you've watched in every chapter, keep a streak, save lessons for later and write time-stamped notes under any video.</p>
+        <span class="btn ghost">Open my study →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="section-head rv"><span class="kicker">The whole book</span><h2>All 14 chapters, in textbook order</h2></div>
+      <div class="mini">
+        {chapters.map((c, i) => (
+          <a href={chapterUrl(c)} class={`mini-c rv ${c.videos.length ? '' : 'soon'}`} style={`--h:${hue(c.n)};--d:${(i % 7) * 0.04}s`}>
+            <span class="mini-n">{c.n}</span><span class="mini-t">{c.title}</span><span class="mini-v">{c.videos.length ? `${c.videos.length} ▶` : 'Soon'}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+  <script type="application/json" id="vlookup" set:html={JSON.stringify(lookup).replace(/</g, '\\u003c')} />
+</Base>
+
+<style>
+  .graph { position: absolute; left: 0; right: 0; top: 80px; width: 100%; height: calc(100% - 80px); z-index: -1; opacity: .55; pointer-events: none; mask-image: linear-gradient(180deg, transparent, #000 25%, #000 70%, transparent); }
+  .hero { position: relative; min-height: min(100svh, 920px); display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 4vw, 64px); padding-top: 120px; padding-bottom: 40px; }
+  .hero-copy { display: grid; gap: 24px; justify-items: start; }
+  .hero h1 { font-size: clamp(46px, 7.4vw, 100px); }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .fan { position: relative; aspect-ratio: 1 / 1.02; }
+  .fan-card { position: absolute; width: 66%; padding: 8px; border-radius: 22px; transition: transform .7s var(--spring); }
+  .fan-card img { border-radius: 15px; aspect-ratio: 16/9; object-fit: cover; width: 100%; }
+  .fan-cap { display: grid; gap: 2px; padding: 4px 8px 10px; font: 700 15px/1.3 var(--display); }
+  .fan-cap b { font: 600 12.5px var(--body); color: hsl(var(--h) 90% 72%); }
+  .fan-cap i { font: 500 12.5px var(--body); color: var(--muted); font-style: normal; }
+  .f0 { left: 2%; top: 0; transform: rotate(-4deg); z-index: 1; animation: bob 7s ease-in-out infinite; }
+  .f1 { right: 0; top: 29%; transform: rotate(4deg); z-index: 2; animation: bob 8s ease-in-out -2s infinite; }
+  .f2 { left: 8%; top: 58%; transform: rotate(-2deg); z-index: 3; animation: bob 9s ease-in-out -4s infinite; }
+  .fan-card:hover { transform: rotate(0) scale(1.04); z-index: 5; animation-play-state: paused; }
+  @keyframes bob { 50% { translate: 0 -12px; } }
+  @media (max-width: 880px) {
+    .graph { opacity: .28; }
+    .hero { grid-template-columns: 1fr; padding-top: 110px; min-height: 0; }
+    .fan { max-width: 560px; width: 100%; justify-self: center; }
+  }
+
+  .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 26px 10px; }
+  .stats > div { display: grid; gap: 4px; justify-items: center; text-align: center; padding: 6px 12px; }
+  .stats > div + div { border-left: 1px solid var(--line); }
+  .stats b { font: 800 clamp(34px, 4.6vw, 56px)/1 var(--display); background: linear-gradient(180deg, #fff, #b9c7ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .stats small { font-size: .5em; color: var(--muted); -webkit-text-fill-color: var(--muted); }
+  .stats > div > span { color: var(--muted); font-size: 14.5px; }
+  @media (max-width: 640px) { .stats { grid-template-columns: 1fr 1fr; row-gap: 18px; } .stats > div:nth-child(3) { border-left: 0; } }
+
+  .subjects { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); grid-template-rows: auto auto; gap: 18px; }
+  .subj { padding: 28px; display: grid; gap: 10px; align-content: start; justify-items: start; }
+  .subj:first-child { grid-row: span 2; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; min-height: 360px; transition: transform .5s var(--ease); }
+  .subj-copy { display: grid; gap: 14px; justify-items: start; }
+  .subj h3 { font-size: clamp(28px, 3.4vw, 44px); font-weight: 800; }
+  .subj.soon h3 { font-size: 24px; }
+  .subj.soon { opacity: .8; }
+  .subj-go { font-weight: 700; color: var(--teal); }
+  .subj-art { position: relative; height: 100%; min-height: 280px; width: 100%; justify-self: stretch; }
+  .sa { position: absolute; width: 62%; }
+  .sa0 { top: 0; left: 0; } .sa1 { right: 0; top: 24%; } .sa2 { left: 12%; bottom: 0; width: 52%; }
+  @media (max-width: 760px) { .subjects { grid-template-columns: 1fr; } .subj:first-child { grid-row: auto; grid-template-columns: 1fr; } .subj-art { min-height: 220px; } }
+
+  .marquee { display: grid; gap: 14px; padding-block: 10px; overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+  .mq-track { display: flex; gap: 14px; width: max-content; animation: mq 60s linear infinite; }
+  .mq.rev .mq-track { animation-direction: reverse; animation-duration: 70s; }
+  .marquee:hover .mq-track { animation-play-state: paused; }
+  .mq-chip { padding: 14px 22px; border-radius: 18px; font: 600 18px var(--display); white-space: nowrap; color: #dfe7ff; }
+  @keyframes mq { to { transform: translateX(-50%); } }
+
+  .rail { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(280px, 340px); gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 4px 22px; scrollbar-width: thin; }
+  .rail-item { scroll-snap-align: start; }
+  .rail-btns { display: flex; gap: 10px; justify-content: flex-end; }
+  .rb { width: 48px; height: 48px; border-radius: 50%; border: 0; font-size: 18px; transition: transform .35s var(--spring); }
+  .rb:hover { transform: scale(1.08); }
+  .cont { margin-bottom: 48px; border-radius: 26px; padding: 10px; }
+  .cont-a { display: grid; grid-template-columns: 200px minmax(0, 1fr) auto; gap: 18px; align-items: center; }
+  .cont-thumb { position: relative; border-radius: 16px; overflow: hidden; aspect-ratio: 16/9; background: var(--ink-2); }
+  .cont-thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .cont-thumb .wtrack { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: rgb(255 255 255 / .15); }
+  .cont-thumb .wbar { display: block; height: 100%; background: linear-gradient(90deg, var(--teal), var(--sky)); }
+  .cont-t { display: grid; gap: 4px; }
+  .cont-t small { color: var(--amber); font-weight: 700; font-size: 13px; }
+  .cont-t b { font: 700 clamp(18px, 2vw, 24px)/1.2 var(--display); }
+  .cont-t em { font-style: normal; color: var(--muted); font-size: 14px; }
+  .cont-go { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; margin-right: 10px; color: #04121a; background: linear-gradient(100deg, var(--teal), var(--sky)); box-shadow: 0 10px 30px -8px rgb(47 230 200 / .6); }
+  @media (max-width: 600px) { .cont-a { grid-template-columns: 120px minmax(0, 1fr); } .cont-go { display: none; } }
+
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .step { padding: 26px; display: grid; gap: 10px; align-content: start; }
+  .step-n { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; font: 800 18px var(--display); background: var(--amber); color: #1d1500; }
+  .step-art { margin-top: 10px; max-width: 240px; }
+  @media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
+
+  .tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 18px; }
+  .tool { display: grid; gap: 12px; align-content: start; justify-items: start; padding: clamp(22px, 3.4vw, 36px); border-radius: 32px; }
+  .tool h2 { font-size: clamp(24px, 2.8vw, 32px); }
+  .tool .btn.ghost { border: 1px solid rgb(255 255 255 / .18); }
+  .stack, .rings { position: relative; height: 170px; width: 100%; margin-bottom: 8px; }
+  .sk { position: relative; width: min(320px, 88%); height: 140px; margin: 12px auto 0; }
+  .fc { position: absolute; inset: 0; border-radius: 20px; background: rgb(255 255 255 / .06); border: 1px solid rgb(255 255 255 / .12); transition: transform .6s var(--spring); }
+  .fc.f3 { transform: rotate(-7deg) translateY(8px); }
+  .fc.f2 { transform: rotate(5deg) translateY(4px); background: rgb(255 255 255 / .08); }
+  .fc.f1 { display: grid; align-content: center; gap: 8px; padding: 16px 20px; background: linear-gradient(160deg, rgb(26 70 80), rgb(20 36 70)); box-shadow: 0 20px 50px -20px rgb(47 230 200 / .5); }
+  .fc em { font: 600 12px var(--body); color: var(--amber); font-style: normal; }
+  .fc b { font: 700 16px/1.3 var(--display); }
+  .fc i { font-style: normal; font-size: 13px; color: var(--teal); font-weight: 700; }
+  .tool:hover .fc.f3 { transform: rotate(-12deg) translate(-26px, 6px); }
+  .tool:hover .fc.f2 { transform: rotate(10deg) translate(26px, 2px); }
+  .tool:hover .fc.f1 { transform: translateY(-6px); }
+  .rings svg { position: absolute; left: 50%; top: 50%; width: 160px; height: 160px; translate: -50% -50%; scale: var(--s); transform: rotate(-90deg); }
+  .rings circle { fill: none; stroke-width: 9; }
+  .rings .rt { stroke: rgb(255 255 255 / .07); }
+  .rings .rf { stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.4s var(--spring); }
+  .tool.in .rings .rf { stroke-dashoffset: var(--p); }
+  @media (prefers-reduced-motion: reduce) { .rings .rf { transition: none; } }
+  .papers { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 30px; align-items: center; padding: clamp(24px, 4vw, 48px); border-radius: 34px; }
+  .pp-copy { display: grid; gap: 16px; justify-items: start; }
+  .pp-years { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .pp-years span { text-align: center; padding: 14px 6px; border-radius: 16px; font: 800 clamp(16px, 2vw, 22px) var(--display); background: rgb(255 255 255 / .05); border: 1px solid var(--line); color: #dfe7ff; transition: transform .5s var(--spring), background .3s, color .3s; transition-delay: calc(var(--i) * 25ms); }
+  .papers:hover .pp-years span { transform: translateY(-4px); background: rgb(255 200 61 / .14); color: var(--amber); }
+  @media (max-width: 760px) { .papers { grid-template-columns: 1fr; } .pp-years { grid-template-columns: repeat(4, 1fr); } }
+  .mini { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+  .mini-c { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 18px; border: 1px solid var(--line); background: rgb(255 255 255 / .025); transition: background .3s, border-color .3s, transform .4s var(--spring); min-height: 60px; }
+  .mini-c:hover { background: hsl(var(--h) 80% 50% / .12); border-color: hsl(var(--h) 90% 60% / .4); transform: translateY(-3px); }
+  .mini-n { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; font: 800 15px var(--display); background: hsl(var(--h) 90% 60% / .18); color: hsl(var(--h) 95% 75%); }
+  .mini-t { font-weight: 600; line-height: 1.25; }
+  .mini-v { margin-left: auto; font-size: 13px; color: var(--teal); white-space: nowrap; }
+  .mini-c.soon .mini-v { color: var(--dim); }
+</style>

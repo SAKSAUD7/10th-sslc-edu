@@ -1,0 +1,72 @@
+---
+// The ACE admin portal. A standalone page (no site chrome); app.ts renders every screen from a hash route.
+import '@fontsource-variable/inter';
+import '@fontsource-variable/plus-jakarta-sans';
+import '../../styles/admin.css';
+import { chapters, catalog } from '../../lib/catalog';
+import chaptersFile from '../../../../../packages/catalog/data/chapters.json';
+import siteFile from '../../../../../packages/catalog/data/site.json';
+import transcriptsFile from '../../../../../packages/catalog/data/transcripts.json';
+
+const videos = chapters.flatMap((c: any) => c.videos.map((v: any) => ({
+  id: v.id, chapter: +v.chapter, n: +v.n, title: v.title, folder: v.folder,
+  notesFile: v.notesFile ?? null, notesMd: v.notesMd ?? null, duration: v.duration ? +v.duration : null,
+  board: v.board || [], transcriptLen: Array.isArray(v.transcript) ? v.transcript.length : 0,
+  url: `maths/${c.path}/${v.slug}/`,
+})));
+const snapshot = {
+  chapters: chaptersFile, site: siteFile, transcripts: transcriptsFile, videos,
+  motifs: ['tree', 'cubic', 'lines', 'parabola', 'steps', 'similar', 'grid', 'unit', 'tower', 'tangent', 'sector', 'solid', 'bars', 'dice'],
+  liveUrl: 'https://saksaud7.github.io/10th-sslc-edu/', owner: 'SAKSAUD7', repo: '10th-sslc-edu',
+  generatedAt: (catalog as any).generatedAt,
+};
+const json = JSON.stringify(snapshot).replace(/</g, '\\u003c');
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#050915" />
+  <title>ACE Admin</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a data-root href="/" hidden>Home</a>
+  <div id="adm" aria-live="polite"><div class="boot"><span class="spin"></span> Loading the admin…</div></div>
+  <div id="toasts" role="status"></div>
+
+  <dialog id="confirm" class="dlg">
+    <h2 id="cf-title"></h2>
+    <p id="cf-body" class="muted"></p>
+    <div class="formacts"><button class="btn ghost" id="cf-cancel" type="button">Cancel</button><button class="btn primary" id="cf-ok" type="button">OK</button></div>
+  </dialog>
+
+  <dialog id="qdlg" class="dlg wide">
+    <form id="qform" class="form">
+      <h2>Add a board question</h2>
+      <p class="muted small">Copy it exactly from the paper. It appears on the video page and as a flashcard in Practice.</p>
+      <div class="row3">
+        <label>Year<input name="year" type="number" min="2000" max="2100" required></label>
+        <label>Question no.<input name="q" required placeholder="e.g. 23"></label>
+        <label>Marks<input name="marks" type="number" min="1" max="5" required></label>
+      </div>
+      <label>Paper <small>(optional)</small><input name="paper" placeholder="e.g. SSLC 2024 (Exam-1)"></label>
+      <label>Question<textarea name="question" rows="3" required></textarea></label>
+      <label>Answer<textarea name="answer" rows="2" required placeholder="The final answer students should get"></textarea></label>
+      <div class="formacts"><button class="btn ghost" id="q-cancel" type="button">Cancel</button><button class="btn primary" type="submit">Add question</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="pickv" class="dlg">
+    <h2>Which video solves it?</h2>
+    <p class="muted small">Board questions belong to the video that works them out.</p>
+    <div id="pickv-list" class="form"></div>
+    <div class="formacts"><button class="btn ghost" id="pickv-cancel" type="button">Cancel</button><button class="btn primary" id="pickv-go" type="button">Continue</button></div>
+  </dialog>
+
+  <script type="application/json" id="admin-data" set:html={json} />
+  <script>import '../../admin/app.ts';</script>
+</body>
+</html>

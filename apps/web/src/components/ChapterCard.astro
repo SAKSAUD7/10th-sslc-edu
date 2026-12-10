@@ -1,0 +1,49 @@
+---
+import Motif from './Motif.astro';
+import { hue, chapterUrl, type Chapter } from '../lib/catalog';
+interface Props { c: Chapter; i?: number; }
+const { c, i = 0 } = Astro.props;
+const h = hue(c.n);
+const live = c.videos.length > 0;
+---
+<a href={chapterUrl(c)} class={`cc glass spot rv ${live ? 'live' : 'soon'}`} data-liquid data-bezel="18" data-tilt style={`--h:${h};--d:${(i % 4) * 0.07}s`}>
+  <span class="shine"></span>
+  <div class="cc-top">
+    <span class="cc-n">{String(c.n).padStart(2, '0')}
+      <svg class="ring" viewBox="0 0 36 36" aria-hidden="true"><circle class="rt" cx="18" cy="18" r="15" /><circle class="rf" cx="18" cy="18" r="15" pathLength="1" data-ring={c.videos.map((v) => v.id).join(',')} /></svg>
+    </span>
+    {live
+      ? <span class="chip live">{c.videos.length} video{c.videos.length > 1 ? 's' : ''}</span>
+      : c.upcoming.length ? <span class="chip soon">In production</span> : <span class="chip soon">Coming soon</span>}
+  </div>
+  <div class="cc-art"><Motif motif={c.motif} hue={h} /></div>
+  <h3>{c.title}</h3>
+  <div class="cc-meta">
+    <span>{c.marks} marks</span><span>Part {c.part}</span>{c.minutes > 0 && <span>{c.minutes} min</span>}
+    <span class="cc-prog" data-chapter-progress={c.videos.map((v) => v.id).join(',')} hidden></span>
+  </div>
+</a>
+<style>
+  .cc { display: flex; flex-direction: column; gap: 10px; padding: 20px; min-height: 300px; transition: transform .5s var(--ease), box-shadow .4s; will-change: transform; }
+  .cc:hover { box-shadow: inset 0 1px 0 rgb(255 255 255 / .3), 0 30px 70px -24px hsl(var(--h) 90% 50% / .55); }
+  .cc-top { display: flex; justify-content: space-between; align-items: center; }
+  .cc-n { font: 800 15px var(--display); color: hsl(var(--h) 95% 72%); letter-spacing: .04em; display: inline-flex; align-items: center; gap: 8px; }
+  .ring { width: 22px; height: 22px; transform: rotate(-90deg); display: none; }
+  .ring.on { display: block; }
+  .ring circle { fill: none; stroke-width: 4; }
+  .rt { stroke: rgb(255 255 255 / .12); }
+  .rf { stroke: var(--teal); stroke-dasharray: 1; stroke-dashoffset: 1; stroke-linecap: round; transition: stroke-dashoffset 1s var(--ease); }
+  .cc-art { flex: 1; display: grid; place-items: center; padding: 6px 10px; }
+  .cc-art :global(svg) { max-height: 150px; }
+  .cc.soon .cc-art { opacity: .55; filter: saturate(.6); }
+  .cc h3 { font-size: 20px; }
+  .cc-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13.5px; color: var(--muted); }
+  .cc-prog { color: var(--teal); font-weight: 600; }
+  @media (max-width: 600px) {
+    .cc { padding: 14px; min-height: 230px; border-radius: 22px; }
+    .cc h3 { font-size: 16px; }
+    .cc .chip { font-size: 11.5px; padding: 3px 8px; }
+    .cc-meta { font-size: 12px; gap: 2px 8px; }
+    .cc-art { padding: 2px; }
+  }
+</style>

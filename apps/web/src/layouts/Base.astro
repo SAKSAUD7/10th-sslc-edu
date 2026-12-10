@@ -1,0 +1,139 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource-variable/plus-jakarta-sans';
+import '../styles/global.css';
+import { chapters, allVideos, chapterUrl, videoUrl, clock, catalog } from '../lib/catalog';
+const site = (catalog as any).site || {};
+const ann = site.announcement;
+
+interface Props { title: string; description?: string; search?: string; active?: 'home' | 'maths' | 'papers' | 'practice' | 'me'; }
+const { title, active,
+  description = 'Free animated video lessons for Karnataka SSLC Class 10 Maths (81-E, 2026-27 book), chapter by chapter, with past board questions solved in full.',
+  search = 'ACE is a free video course for Karnataka SSLC Class 10 Mathematics. Students pick a chapter and watch animated lessons that solve real board-exam questions, with notes and practice answers. Dark, glassy, animated design.' } = Astro.props;
+const fullTitle = title === 'ACE' ? 'ACE · SSLC Maths' : `${title} · ACE`;
+const glyphs = [['π', 8, 18], ['√', 82, 12], ['Σ', 70, 62], ['θ', 14, 70], ['∞', 46, 86], ['Δ', 90, 40], ['x²', 30, 40], ['aₙ', 58, 28]];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="claude:search" content={search} />
+  <meta name="description" content={description} />
+  <meta name="theme-color" content="#050915" />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={description} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/icon-192.png" />
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+    <div class="paper"></div>
+    <div class="glyphs">{glyphs.map(([g, x, y], i) => <span style={`left:${x}%;top:${y}%;animation-delay:-${i * 2.3}s`}>{g}</span>)}</div>
+  </div>
+
+  <header class="nav glass" data-liquid data-bezel="16" data-blur="10">
+    <a href="/" class="logo" aria-label="ACE home"><b>ACE</b><small>Karnataka SSLC<br />Class 10</small></a>
+    <nav class="links" aria-label="Main">
+      <a class="l hide-sm" href="/" aria-current={active === 'home' ? 'page' : undefined}>Home</a>
+      <a class="l" href="/maths/" aria-current={active === 'maths' ? 'page' : undefined}>Maths</a>
+      <a class="l" href="/maths/practice/" aria-current={active === 'practice' ? 'page' : undefined}>Practice</a>
+      <a class="l hide-sm" href="/maths/board-questions/" aria-current={active === 'papers' ? 'page' : undefined}>Past papers</a>
+      <a class="l" href="/me/" aria-current={active === 'me' ? 'page' : undefined} aria-label="My study">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+        <span class="hide-md">My study</span></a>
+      <button class="l" type="button" data-open-palette aria-label="Search videos">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="hide-sm">Search</span><span class="kbd">/</span>
+      </button>
+    </nav>
+  </header>
+
+  {ann?.on && ann.text && <div class="ann" role="note" hidden data-key={ann.text}><span class="ann-dot" aria-hidden="true"></span><span>{ann.text}</span>{ann.link && <a href={ann.link}>{ann.linkText || 'Open'} →</a>}<button type="button" class="ann-x" aria-label="Close">×</button></div>}
+  <main id="main"><slot /></main>
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <div class="logo"><b>ACE</b></div>
+        <p style="margin-top:10px;max-width:44ch">{site.footerNote}</p>
+      </div>
+      <div style="display:grid;gap:8px;align-content:start">
+        <a href="/maths/">All Maths chapters</a>
+        <a href="/maths/board-questions/">Past board questions, solved</a>
+        <a href="/maths/practice/">Practise with flashcards</a>
+        <a href="/me/">My study: progress, saved lessons, notes</a>
+        <a href="https://github.com/SAKSAUD7/10th-sslc-edu">Source and research on GitHub</a>
+        <span class="muted">Textbook: KTBS 81-E, 2026–27 edition · <a href="/admin/" rel="nofollow">Admin</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="palette" class="glass" aria-label="Search videos">
+    <div class="pal-in">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" placeholder="Search chapters and videos: HCF, probability, nth term…" autocomplete="off" aria-label="Search" />
+      <span class="kbd">Esc</span>
+    </div>
+    <ul>
+      {chapters.map((c) => (
+        <li data-q={`chapter ${c.n} ${c.title} ${c.short} ${c.sections.join(' ')}`.toLowerCase()}>
+          <a href={chapterUrl(c)}><span class="pal-n">Ch {c.n}</span><span>{c.title}</span><em>{c.videos.length ? `${c.videos.length} videos` : 'Coming soon'}</em></a>
+        </li>
+      ))}
+      {allVideos.map((v) => (
+        <li data-q={`${v.id} ${v.title} ${v.chapterTitle} chapter ${v.chapter}`.toLowerCase()}>
+          <a href={videoUrl({ path: v.chapterPath }, v)}><span class="pal-n play">▶</span><span>{v.title}<small>Ch {v.chapter} · {v.chapterShort}</small></span><em>{clock(v.duration)}</em></a>
+        </li>
+      ))}
+    </ul>
+    <p class="empty muted" hidden>Nothing matches yet. Try a chapter name like “circles”.</p>
+  </dialog>
+
+  <script>import '../scripts/fx.ts';</script>
+  <script>
+    // Announcement: shown until the student closes it; a new message shows again.
+    const ann = document.querySelector<HTMLElement>('.ann');
+    if (ann) {
+      const k = 'ace:ann', key = ann.dataset.key || '';
+      try { if (localStorage.getItem(k) !== key) ann.hidden = false; } catch { ann.hidden = false; }
+      ann.querySelector('.ann-x')?.addEventListener('click', () => { ann.hidden = true; try { localStorage.setItem(k, key); } catch {} });
+    }
+  </script>
+  <script>
+    // Installable app with offline pages, on the real site only (not inside an embedded preview).
+    try {
+      const m = document.querySelector<HTMLLinkElement>('link[rel=manifest]');
+      if (m && 'serviceWorker' in navigator && location.protocol === 'https:' && window.top === window && /github\.io$|^localhost$/.test(location.hostname))
+        addEventListener('load', () => navigator.serviceWorker.register(new URL('sw.js', m.href)).catch(() => {}));
+    } catch {}
+  </script>
+</body>
+</html>
+
+<style is:global>
+  .ann { position: fixed; z-index: 49; bottom: 18px; left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 24px); display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 12px; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; color: #1d1500; background: linear-gradient(100deg, #ffd25e, var(--amber)); box-shadow: 0 10px 30px -12px rgb(255 200 61 / .7); animation: annIn .6s var(--spring) .3s both; }
+  .ann a { text-decoration: underline; text-underline-offset: 3px; }
+  .ann-dot { width: 8px; height: 8px; border-radius: 50%; background: #1d1500; animation: pulse 1.6s ease-in-out infinite; }
+  @keyframes annIn { from { opacity: 0; transform: translate(-50%, 16px); } }
+  .ann-x { border: 0; background: rgb(29 21 0 / .12); color: inherit; width: 24px; height: 24px; border-radius: 50%; font-size: 16px; line-height: 1; cursor: pointer; }
+  @keyframes pulse { 50% { opacity: .3; } }
+  @media (max-width: 640px) { .ann { bottom: 12px; font-size: 13px; border-radius: 16px; } .ann-dot { display: none; } }
+  #palette { width: min(640px, calc(100% - 24px)); max-height: min(560px, 80vh); padding: 0; border: 0; color: var(--text); margin: 12vh auto auto; background: rgb(12 18 38 / .72); overflow: hidden; display: none; }
+  #palette[open] { display: flex; flex-direction: column; animation: palIn .35s var(--spring); }
+  #palette::backdrop { background: rgb(3 6 15 / .55); backdrop-filter: blur(4px); }
+  @keyframes palIn { from { opacity: 0; transform: translateY(-10px) scale(.97); } }
+  .pal-in { display: flex; align-items: center; gap: 12px; padding: 16px 18px; border-bottom: 1px solid var(--line); color: var(--muted); }
+  .pal-in input { flex: 1; background: none; border: 0; outline: 0; color: var(--text); font: 500 17px var(--body); min-height: 32px; }
+  #palette ul { list-style: none; margin: 0; padding: 8px; overflow-y: auto; }
+  #palette li a { display: flex; align-items: center; gap: 14px; padding: 10px 12px; border-radius: 14px; min-height: 48px; }
+  #palette li a small { display: block; color: var(--dim); font-size: 13px; }
+  #palette li a em { margin-left: auto; font-style: normal; color: var(--dim); font-size: 13px; white-space: nowrap; }
+  #palette li.sel a, #palette li a:hover { background: rgb(255 255 255 / .08); }
+  .pal-n { flex: none; width: 46px; height: 30px; display: grid; place-items: center; border-radius: 9px; font: 700 12px var(--display); background: rgb(255 255 255 / .08); color: var(--muted); }
+  .pal-n.play { color: var(--teal); }
+  #palette .empty { padding: 4px 20px 20px; }
+</style>

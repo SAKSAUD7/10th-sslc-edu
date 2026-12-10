@@ -1,0 +1,356 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import { chapters, hue, clock, chapterUrl, videoUrl, type Chapter } from '../../../../lib/catalog';
+
+export function getStaticPaths() {
+  return chapters.flatMap((c) => c.videos.map((v, i) => ({ params: { chapter: c.path, video: v.slug }, props: { c, i } })));
+}
+const { c, i } = Astro.props as { c: Chapter; i: number };
+const v = c.videos[i];
+const prev = c.videos[i - 1];
+const next = c.videos[i + 1];
+const h = hue(c.n);
+const nextChapter = chapters.find((x) => x.n > c.n && x.videos.length);
+const upNext = next ? { url: videoUrl(c, next), title: next.title, label: `Video ${next.n}` } : nextChapter ? { url: videoUrl(nextChapter, nextChapter.videos[0]), title: nextChapter.videos[0].title, label: `Chapter ${nextChapter.n} · Video 1` } : null;
+const tbl = (html?: string | null) => (html || '').replace(/<table>/g, '<div class="tbl"><table>').replace(/<\/table>/g, '</table></div>');
+const tabs = [
+  v.practiceHtml && { id: 'practice', label: 'Practice & answers' },
+  v.notesHtml && { id: 'notes', label: 'Lesson notes & sources' },
+  v.transcript.length && { id: 'transcript', label: 'Transcript' },
+  { id: 'mine', label: 'My notes' },
+].filter(Boolean) as { id: string; label: string }[];
+---
+<Base title={v.title} active="maths" description={`${v.title}: Chapter ${c.n} ${c.title}, video ${v.n}. Free ACE lesson for Karnataka SSLC Class 10 Maths with board questions solved.`}
+  search={`A video lesson page of ACE, a Karnataka SSLC Class 10 Maths course: chapter ${c.n} ${c.title}, video ${v.n}. It plays the animated lesson and shows the practice answers, lesson notes with sources, and the chapter's other videos.`}>
+  <section class="wrap watch" style={`--h:${h}`}>
+    <nav class="crumbs"><a href="/">ACE</a><a href="/maths/">Maths</a><a href={chapterUrl(c)}>Ch {c.n} {c.short}</a></nav>
+
+    <div class="layout">
+      <div class="main">
+        <div class="frame glass" data-liquid data-bezel="22" data-blur="8">
+          <div class="player" data-player data-id={v.id} data-duration={v.duration}>
+            <video controls playsinline preload="metadata" poster={`/${v.poster}`} style={`view-transition-name:poster-${v.id}`} data-src={v.src} data-hd={v.srcHd}>
+              <source src={v.src} type="video/mp4" />
+              {v.srcHd !== v.src && <source src={v.srcHd} type="video/mp4" />}
+              Your browser can't play this video. <a href={v.srcHd}>Open the video file</a>.
+            </video>
+            {upNext && <div class="upnext glass" data-liquid data-bezel="18" hidden>
+              <small>Up next · {upNext.label}</small><b>{upNext.title}</b>
+              <div class="un-row"><a class="btn primary un-go" href={upNext.url}>▶ Play now <span data-count-down></span></a><button type="button" class="btn ghost un-x">Stay here</button></div>
+            </div>}
+            <button class="bigplay" type="button" aria-label="Play video"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+          </div>
+        </div>
+
+        <div class="bar">
+          <div class="speed" role="group" aria-label="Playback speed">
+            {[0.75, 1, 1.25, 1.5, 2].map((r) => <button type="button" data-rate={r} aria-pressed={r === 1 ? 'true' : 'false'}>{r}×</button>)}
+          </div>
+          {v.srcHd !== v.src && <div class="qual" role="group" aria-label="Quality">
+            <button type="button" data-q="sd" aria-pressed="true">720p</button>
+            <button type="button" data-q="hd" aria-pressed="false">1080p HD</button>
+          </div>}
+          <button type="button" class="mark" data-mark aria-pressed="false">✓ Mark as watched</button>
+          <button type="button" class="mark save" data-save aria-pressed="false">☆ Save</button>
+          <span class="hint muted">Space play · ← → 10 s · F full screen</span>
+        </div>
+
+        <header class="vhead">
+          <span class="vk">Chapter {c.n} · Video {v.n} of {c.videos.length}{v.duration ? ` · ${clock(v.duration)}` : ''}</span>
+          <h1>{v.title}</h1>
+          {(v as any).board.length > 0 && <p class="solves">Solves {(v as any).board.length} past board question{(v as any).board.length > 1 ? 's' : ''} in full · <a href={`/maths/practice/#ch${c.n}`}>Practise Chapter {c.n} board questions →</a></p>}
+        </header>
+
+        {(
+          <div class="tabs" data-tabs>
+            <div class="tablist glass" role="tablist" aria-label="About this lesson">
+              {tabs.map((t, k) => <button role="tab" type="button" id={`tab-${t.id}`} aria-controls={`panel-${t.id}`} aria-selected={k === 0 ? 'true' : 'false'} tabindex={k === 0 ? 0 : -1}>{t.label}</button>)}
+              <span class="ink" aria-hidden="true"></span>
+            </div>
+            {v.practiceHtml && <div class="panel glass prose" role="tabpanel" id="panel-practice" aria-labelledby="tab-practice" set:html={tbl(v.practiceHtml)} />}
+            {v.notesHtml && <div class="panel glass prose" role="tabpanel" id="panel-notes" aria-labelledby="tab-notes" hidden>
+              <Fragment set:html={tbl(v.notesHtml)} />
+              <p class="src"><a href={v.notesUrl}>Notes file on GitHub</a> · <a href={v.codeUrl}>Animation source code</a></p>
+            </div>}
+            {v.transcript.length > 0 && <div class="panel glass prose transcript" role="tabpanel" id="panel-transcript" aria-labelledby="tab-transcript" hidden>
+              {v.transcript.map((p) => <p>{p}</p>)}
+            </div>}
+            <div class="panel glass mine" role="tabpanel" id="panel-mine" aria-labelledby="tab-mine" hidden>
+              <span id="my-notes"></span>
+              <div class="mn-top"><span class="muted">Your own notes for this lesson. They save as you type, in this browser only.</span>
+                <button type="button" class="btn ghost glass mn-stamp" data-stamp>+ Add the time <b data-stamp-t>0:00</b></button></div>
+              <textarea data-note rows="8" placeholder="e.g. 3:40 Why the class mark is (upper + lower) ÷ 2. Remember to write units in the final answer."></textarea>
+              <div class="mn-foot"><span class="muted" data-note-state></span><a href="/me/">All my notes →</a></div>
+            </div>
+          </div>
+        )}
+      </div>
+
+      <aside class="side">
+        <div class="playlist glass" data-liquid data-bezel="18">
+          <div class="pl-head"><b>{c.title}</b><span class="muted">{c.videos.length} videos</span></div>
+          <ol>
+            {c.videos.map((x) => (
+              <li><a href={videoUrl(c, x)} aria-current={x.id === v.id ? 'page' : undefined} data-watch={x.id}>
+                <span class="pl-thumb"><img src={`/${x.poster}`} alt="" loading="lazy" width="160" height="90" /><span class="wtrack"><span class="wbar"></span></span></span>
+                <span class="pl-t"><small>Video {x.n}{x.duration ? ` · ${clock(x.duration)}` : ''}</small>{x.title}</span>
+                <span class="pl-tick" aria-label="Watched">✓</span>
+              </a></li>
+            ))}
+            {c.upcoming.map((u) => <li class="pl-up"><span>Video {u.n} · {u.title}</span><em>{u.status === 'in-progress' ? 'being made' : 'planned'}</em></li>)}
+          </ol>
+        </div>
+        <div class="pn">
+          {prev && <a class="glass pn-a" href={videoUrl(c, prev)}><small>← Previous</small>{prev.title}</a>}
+          {next ? <a class="glass pn-a nx" href={videoUrl(c, next)}><small>Up next →</small>{next.title}</a>
+                : (() => { const nc = chapters.find((x) => x.n > c.n && x.videos.length); return nc ? <a class="glass pn-a nx" href={chapterUrl(nc)}><small>Next chapter →</small>Ch {nc.n} {nc.title}</a> : null; })()}
+        </div>
+      </aside>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import { study } from '../../../../scripts/study';
+  function initPlayer() {
+    const root = document.querySelector<HTMLElement>('[data-player]');
+    if (!root || root.dataset.ready) return;
+    root.dataset.ready = '1';
+    const video = root.querySelector('video')!;
+    const big = root.querySelector<HTMLButtonElement>('.bigplay')!;
+    const id = root.dataset.id!;
+    const store = (window as any).aceStore;
+    const saved = store?.get()[id];
+
+    const save = (extra: Record<string, unknown> = {}) => {
+      if (!store) return;
+      const all = store.get();
+      const prevDone = all[id]?.done;
+      all[id] = { t: Math.floor(video.currentTime), d: Math.floor(video.duration || Number(root.dataset.duration) || 0), at: Date.now(), done: prevDone, ...extra };
+      store.set(all);
+    };
+    video.addEventListener('loadedmetadata', () => {
+      if (saved && !saved.done && saved.t > 15 && saved.t < video.duration - 20) video.currentTime = saved.t;
+    }, { once: true });
+    let last = 0;
+    video.addEventListener('timeupdate', () => {
+      if (Math.abs(video.currentTime - last) < 5) return;
+      last = video.currentTime;
+      save(video.duration && video.currentTime / video.duration > 0.9 ? { done: true } : {});
+    });
+    const markBtn = document.querySelector<HTMLButtonElement>('[data-mark]');
+    const setMark = (on: boolean) => { if (markBtn) { markBtn.setAttribute('aria-pressed', String(on)); markBtn.textContent = on ? '✓ Watched' : '✓ Mark as watched'; } };
+    setMark(!!saved?.done);
+    markBtn?.addEventListener('click', () => { const on = markBtn.getAttribute('aria-pressed') !== 'true'; save({ done: on }); setMark(on); });
+    // Save for later, and personal notes with a time-stamp button. Kept in this browser (scripts/study.ts).
+    const saveBtn = document.querySelector<HTMLButtonElement>('[data-save]');
+    const setSave = (on: boolean) => { if (saveBtn) { saveBtn.setAttribute('aria-pressed', String(on)); saveBtn.textContent = on ? '★ Saved' : '☆ Save'; } };
+    setSave(!!study.saved()[id]);
+    saveBtn?.addEventListener('click', () => setSave(study.toggleSaved(id)));
+    const note = document.querySelector<HTMLTextAreaElement>('[data-note]');
+    const noteState = document.querySelector<HTMLElement>('[data-note-state]');
+    const stampT = document.querySelector<HTMLElement>('[data-stamp-t]');
+    const fmt = (t: number) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+    if (note) {
+      const mine = study.notes()[id];
+      note.value = mine?.text || '';
+      if (mine) noteState!.textContent = 'Saved';
+      let nt = 0;
+      note.addEventListener('input', () => { noteState!.textContent = 'Saving…'; clearTimeout(nt); nt = window.setTimeout(() => { study.setNote(id, note.value); noteState!.textContent = note.value.trim() ? 'Saved' : ''; }, 400); });
+      video.addEventListener('timeupdate', () => { if (stampT) stampT.textContent = fmt(video.currentTime); });
+      document.querySelector('[data-stamp]')?.addEventListener('click', () => {
+        const at = note.selectionStart ?? note.value.length;
+        const pre = note.value.slice(0, at), ins = `${pre && !pre.endsWith('\n') ? '\n' : ''}${fmt(video.currentTime)} `;
+        note.setRangeText(ins, at, note.selectionEnd ?? at, 'end');
+        note.focus(); note.dispatchEvent(new Event('input'));
+      });
+    }
+    const up = root.querySelector<HTMLElement>('.upnext');
+    let timer = 0;
+    video.addEventListener('ended', () => {
+      save({ done: true }); setMark(true);
+      if (!up) return;
+      up.hidden = false;
+      const cd = up.querySelector<HTMLElement>('[data-count-down]')!;
+      let n = 8;
+      const tick = () => { cd.textContent = `in ${n}`; if (n-- <= 0) { up.querySelector<HTMLAnchorElement>('.un-go')!.click(); return; } timer = window.setTimeout(tick, 1000); };
+      tick();
+    });
+    up?.querySelector('.un-x')?.addEventListener('click', () => { clearTimeout(timer); up.hidden = true; });
+    video.addEventListener('play', () => { clearTimeout(timer); if (up) up.hidden = true; });
+    video.addEventListener('play', () => root.classList.add('playing'));
+    video.addEventListener('pause', () => root.classList.remove('playing'));
+    big.addEventListener('click', () => video.play().catch(() => {}));
+
+    document.querySelectorAll<HTMLButtonElement>('[data-rate]').forEach((b) => b.addEventListener('click', () => {
+      video.playbackRate = Number(b.dataset.rate);
+      document.querySelectorAll('[data-rate]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    }));
+    document.querySelectorAll<HTMLButtonElement>('[data-q]').forEach((b) => b.addEventListener('click', () => {
+      const hd = b.dataset.q === 'hd';
+      const t = video.currentTime, playing = !video.paused, rate = video.playbackRate;
+      video.src = hd ? video.dataset.hd! : video.dataset.src!;
+      video.addEventListener('loadedmetadata', () => { video.currentTime = t; video.playbackRate = rate; if (playing) video.play().catch(() => {}); }, { once: true });
+      document.querySelectorAll('[data-q]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    }));
+    // If the 720p copy isn't on the release yet, the <source> fallback plays the original.
+
+    const onKey = (e: KeyboardEvent) => {
+      if (!document.contains(video)) { document.removeEventListener('keydown', onKey); return; }
+      const t = e.target as HTMLElement;
+      if (/INPUT|TEXTAREA|SELECT|BUTTON/.test(t.tagName) || document.querySelector('dialog[open]')) return;
+      if (e.key === ' ' || e.key === 'k') { e.preventDefault(); video.paused ? video.play().catch(() => {}) : video.pause(); }
+      else if (e.key === 'ArrowRight' || e.key === 'l') { video.currentTime = Math.min(video.duration, video.currentTime + 10); }
+      else if (e.key === 'ArrowLeft' || e.key === 'j') { video.currentTime = Math.max(0, video.currentTime - 10); }
+      else if (e.key === 'f') { document.fullscreenElement ? document.exitFullscreen() : video.requestFullscreen?.().catch(() => {}); }
+    };
+    document.addEventListener('keydown', onKey);
+
+    // Practice answers start hidden: tap one to check it, or reveal them all.
+    const prac = document.getElementById('panel-practice');
+    if (prac && !prac.dataset.spoiled) {
+      prac.dataset.spoiled = '1';
+      const wrapAfter = (parent: Node, start: Node | null) => {
+        const sp = document.createElement('span'); sp.className = 'spoiler';
+        let n = start; while (n) { const nx = n.nextSibling; sp.appendChild(n); n = nx; }
+        if (sp.textContent!.trim()) parent.appendChild(sp);
+      };
+      prac.querySelectorAll('table').forEach((t) => {
+        const cols = [...t.querySelectorAll('thead th')].map((th, i) => (/answer/i.test(th.textContent || '') ? i : -1)).filter((i) => i >= 0);
+        t.querySelectorAll('tbody tr').forEach((tr) => cols.forEach((i) => { const td = tr.children[i]; if (td) wrapAfter(td, td.firstChild); }));
+      });
+      prac.querySelectorAll('li').forEach((li) => {
+        const strong = [...li.querySelectorAll(':scope > strong')].find((x) => /answer/i.test(x.textContent || ''));
+        if (strong) { wrapAfter(li, strong.nextSibling); return; }
+        const tn = [...li.childNodes].find((x) => x.nodeType === 3 && (x.textContent || '').includes(': '));
+        if (!tn) return;
+        const k = tn.textContent!.indexOf(': ') + 2;
+        const rest = (tn as Text).splitText(k);
+        wrapAfter(li, rest);
+      });
+      const spoilers = [...prac.querySelectorAll<HTMLElement>('.spoiler')];
+      spoilers.forEach((sp) => { sp.tabIndex = 0; sp.setAttribute('role', 'button'); sp.setAttribute('aria-label', 'Show answer'); });
+      prac.addEventListener('click', (e) => { const sp = (e.target as HTMLElement).closest('.spoiler'); if (sp) { sp.classList.add('shown'); sp.removeAttribute('role'); sp.removeAttribute('aria-label'); } });
+      prac.addEventListener('keydown', (e) => { const sp = (e.target as HTMLElement).closest('.spoiler'); if (sp && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); sp.classList.add('shown'); } });
+      if (spoilers.length) {
+        const bar = document.createElement('div'); bar.className = 'spbar';
+        const note = document.createElement('span'); note.className = 'muted'; note.textContent = 'Try each one first, then tap an answer to check it.';
+        const all = document.createElement('button'); all.type = 'button'; all.className = 'btn ghost glass'; all.textContent = 'Show all answers';
+        all.addEventListener('click', () => { const show = all.textContent === 'Show all answers'; spoilers.forEach((x) => x.classList.toggle('shown', show)); all.textContent = show ? 'Hide answers' : 'Show all answers'; });
+        bar.append(note, all); prac.prepend(bar);
+      }
+    }
+
+    // Tabs with a sliding glass indicator.
+    const tabs = document.querySelector<HTMLElement>('[data-tabs]');
+    if (tabs) {
+      const btns = [...tabs.querySelectorAll<HTMLButtonElement>('[role=tab]')];
+      const ink = tabs.querySelector<HTMLElement>('.ink')!;
+      const place = (b: HTMLElement) => { ink.style.width = `${b.offsetWidth}px`; ink.style.transform = `translateX(${b.offsetLeft}px)`; };
+      const select = (b: HTMLButtonElement) => {
+        btns.forEach((x) => { const on = x === b; x.setAttribute('aria-selected', String(on)); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')!)!.hidden = !on; });
+        place(b);
+      };
+      btns.forEach((b, k) => {
+        b.addEventListener('click', () => select(b));
+        b.addEventListener('keydown', (e) => {
+          const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (d) { const n = btns[(k + d + btns.length) % btns.length]; n.focus(); select(n); }
+        });
+      });
+      const mineBtn = btns.find((b) => b.id === 'tab-mine');
+      if (location.hash === '#my-notes' && mineBtn) { select(mineBtn); requestAnimationFrame(() => tabs.scrollIntoView({ block: 'start' })); }
+      requestAnimationFrame(() => place(btns.find((x) => x.getAttribute('aria-selected') === 'true') || btns[0]));
+      addEventListener('resize', () => { const s = btns.find((x) => x.getAttribute('aria-selected') === 'true'); if (s) place(s); });
+    }
+  }
+  initPlayer();
+</script>
+
+<style>
+  .watch { padding-top: 112px; padding-bottom: 80px; }
+  .crumbs { display: flex; flex-wrap: wrap; gap: 8px; color: var(--muted); font-weight: 600; margin-bottom: 16px; font-size: 15px; }
+  .crumbs a::after { content: ' /'; color: var(--dim); }
+  .crumbs a:last-child::after { content: ''; }
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 26px; align-items: start; }
+  @media (max-width: 1040px) { .layout { grid-template-columns: 1fr; } }
+
+  .frame { padding: 10px; border-radius: 28px; box-shadow: 0 40px 100px -30px hsl(var(--h) 90% 45% / .55), inset 0 1px 0 rgb(255 255 255 / .3); }
+  .player { position: relative; border-radius: 19px; overflow: hidden; background: #000; aspect-ratio: 16 / 9; }
+  .player video { width: 100%; height: 100%; background: #000; }
+  .bigplay { position: absolute; inset: 0; margin: auto; width: 88px; height: 88px; border-radius: 50%; border: 0; display: grid; place-items: center; color: #fff; padding-left: 6px;
+    background: rgb(255 255 255 / .16); backdrop-filter: blur(12px) saturate(170%); -webkit-backdrop-filter: blur(12px) saturate(170%);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / .55), inset 0 0 0 1px rgb(255 255 255 / .18), 0 20px 50px rgb(0 0 0 / .45); transition: transform .4s var(--spring), opacity .3s; }
+  .bigplay:hover { transform: scale(1.08); }
+  :global(.player.playing) .bigplay, :global(.player[data-started]) .bigplay { opacity: 0; pointer-events: none; }
+
+  .upnext { position: absolute; z-index: 4; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(440px, 86%); padding: 22px; display: grid; gap: 6px; background: rgb(10 17 36 / .55); animation: fadeUp .5s var(--spring); }
+  .upnext[hidden] { display: none; }
+  .upnext small { color: var(--amber); font-weight: 700; }
+  .upnext b { font: 700 20px/1.25 var(--display); }
+  .un-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+  .un-row .btn { min-height: 44px; padding: 0 18px; font-size: 15px; }
+  .mark { border: 1px solid var(--line) !important; }
+  .mark[aria-pressed='true'] { color: #03201a !important; background: var(--teal) !important; border-color: transparent !important; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 16px 0 6px; }
+  .speed, .qual { display: flex; gap: 2px; padding: 4px; border-radius: 999px; background: rgb(255 255 255 / .05); border: 1px solid var(--line); }
+  .bar button { border: 0; background: none; padding: 8px 12px; min-height: 40px; border-radius: 999px; font-weight: 600; font-size: 14px; color: var(--muted); transition: background .25s, color .25s; }
+  .bar button[aria-pressed='true'] { background: rgb(255 255 255 / .14); color: var(--text); box-shadow: inset 0 1px 0 rgb(255 255 255 / .25); }
+  .hint { font-size: 13px; margin-left: auto; }
+  @media (max-width: 700px) { .hint { display: none; } }
+
+  .vhead { display: grid; gap: 8px; margin: 22px 0 26px; }
+  .vk { font-weight: 600; color: hsl(var(--h) 90% 72%); font-size: 15px; }
+  .vhead h1 { font-size: clamp(30px, 4vw, 48px); }
+
+  .tablist { position: relative; display: flex; gap: 2px; padding: 5px; border-radius: 999px; width: max-content; max-width: 100%; overflow-x: auto; margin-bottom: 14px; }
+  .tablist button { flex: none; position: relative; z-index: 1; border: 0; background: none; padding: 10px 18px; min-height: 44px; border-radius: 999px; font-weight: 600; color: var(--muted); white-space: nowrap; transition: color .3s; }
+  .tablist button[aria-selected='true'] { color: var(--text); }
+  .ink { position: absolute; left: 0; top: 5px; bottom: 5px; border-radius: 999px; background: rgb(255 255 255 / .13); box-shadow: inset 0 1px 0 rgb(255 255 255 / .3); transition: transform .5s var(--spring), width .5s var(--spring); }
+  .panel { padding: clamp(18px, 3vw, 30px); border-radius: 24px; animation: fadeUp .5s var(--ease); }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } }
+  :global(.spoiler) { filter: blur(6px); background: rgb(255 255 255 / .08); border-radius: 6px; cursor: pointer; transition: filter .35s var(--ease), background .3s; user-select: none; }
+  :global(.spoiler:hover) { filter: blur(4px); background: rgb(47 230 200 / .16); }
+  :global(.spoiler.shown) { filter: none; background: rgb(47 230 200 / .1); cursor: auto; user-select: auto; }
+  :global(.spbar) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; }
+  :global(.spbar .btn) { min-height: 42px; padding: 0 18px; font-size: 14px; }
+  .src { font-size: 14px; margin-top: 18px; }
+  .transcript p { max-width: 70ch; }
+  .mark.save[aria-pressed='true'] { color: #1d1500 !important; background: var(--amber) !important; }
+  .solves { color: var(--muted); font-size: 15px; margin-top: 8px; }
+  .solves a { color: var(--sky); font-weight: 600; }
+  .mine { display: grid; gap: 12px; }
+  .mine[hidden] { display: none; }
+  #my-notes { position: absolute; scroll-margin-top: 100px; }
+  .mn-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+  .mn-stamp { min-height: 42px; padding: 0 16px; font-size: 14.5px; border: 1px solid rgb(255 255 255 / .16); }
+  .mn-stamp b { font-variant-numeric: tabular-nums; color: var(--teal); }
+  .mine textarea { width: 100%; resize: vertical; min-height: 180px; padding: 14px 16px; border-radius: 16px; border: 1px solid var(--line); background: rgb(5 9 21 / .55); color: var(--text); font: 16px/1.6 var(--body); outline: none; }
+  .mine textarea:focus { border-color: rgb(47 230 200 / .5); box-shadow: 0 0 0 3px rgb(47 230 200 / .15); }
+  .mn-foot { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; }
+  .mn-foot a { color: var(--sky); font-weight: 600; }
+
+  .side { display: grid; gap: 14px; position: sticky; top: 96px; }
+  @media (max-width: 1040px) { .side { position: static; } }
+  .playlist { padding: 10px; border-radius: 24px; }
+  .pl-head { display: flex; justify-content: space-between; gap: 10px; padding: 10px 10px 12px; font-size: 15px; }
+  .playlist ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; max-height: 60vh; overflow-y: auto; }
+  .playlist a { display: grid; grid-template-columns: 112px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 8px; border-radius: 16px; transition: background .25s; }
+  .playlist a:hover { background: rgb(255 255 255 / .06); }
+  .playlist a[aria-current] { background: hsl(var(--h) 80% 55% / .16); box-shadow: inset 0 0 0 1px hsl(var(--h) 90% 65% / .4); }
+  .pl-thumb { position: relative; border-radius: 10px; overflow: hidden; aspect-ratio: 16/9; background: var(--ink-2); }
+  .pl-thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .pl-t { display: grid; font-weight: 600; font-size: 14.5px; line-height: 1.3; }
+  .pl-t small { color: var(--dim); font-weight: 500; font-size: 12.5px; }
+  .pl-tick { color: var(--teal); font-weight: 800; visibility: hidden; }
+  :global(a.done) .pl-tick { visibility: visible; }
+  .wtrack { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgb(255 255 255 / .1); }
+  .wbar { display: block; height: 100%; width: 0; background: var(--teal); }
+  .pl-up { display: flex; justify-content: space-between; gap: 8px; padding: 12px; border-radius: 14px; border: 1px dashed rgb(255 255 255 / .14); color: var(--muted); font-size: 14px; }
+  .pl-up em { font-style: normal; color: var(--dim); white-space: nowrap; }
+  .pn { display: grid; gap: 10px; }
+  .pn-a { display: grid; gap: 2px; padding: 14px 18px; border-radius: 20px; font-weight: 700; transition: transform .4s var(--spring); }
+  .pn-a small { font-weight: 600; color: var(--muted); }
+  .pn-a.nx small { color: var(--teal); }
+  .pn-a:hover { transform: translateY(-3px); }
+</style>

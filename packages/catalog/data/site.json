@@ -1,0 +1,16 @@
+{
+  "announcement": {
+    "on": false,
+    "text": "New: practise 183 real board questions as flashcards.",
+    "linkText": "Start practising",
+    "link": "/maths/practice/"
+  },
+  "hero": {
+    "kicker": "",
+    "title": "SSLC Maths,",
+    "highlight": "made visible.",
+    "lede": "Animated lessons for every chapter of the Karnataka Class 10 Maths textbook (81-E). Each one builds the idea step by step, then solves real board questions from 2015 to 2026 in full."
+  },
+  "footerNote": "Free lessons for Karnataka SSLC Class 10. Every board question is from a verified past paper (2015–2026). Past papers show what was asked before; they don't predict the next exam.",
+  "hiddenVideos": []
+}

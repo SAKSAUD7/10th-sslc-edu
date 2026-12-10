@@ -1,0 +1,12 @@
+{
+  "name": "ace-sslc",
+  "private": true,
+  "description": "ACE · Karnataka SSLC Class 10: videos, research and the website",
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "catalog": "pnpm --filter @ace/catalog run build",
+    "dev": "pnpm catalog && pnpm --filter @ace/web dev",
+    "build": "pnpm catalog && pnpm --filter @ace/web build",
+    "preview": "pnpm --filter @ace/web preview"
+  }
+}

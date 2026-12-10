@@ -1,0 +1,76 @@
+[
+{"id":"s1","segments":[
+"If there is one question from this chapter you must master, it's this one.",
+"Prove that a number like five plus root three is irrational.",
+"It appeared in the SSLC papers of twenty fifteen, twenty sixteen, twenty seventeen, twenty eighteen, twenty nineteen, twenty twenty-three, twenty twenty-four, twenty twenty-five and twenty twenty-six. And twenty twenty asked for root five.",
+"That's ten of the last twelve papers. Two easy marks, almost every year.",
+"Proving numbers irrational. The most repeated question in Chapter 1."]},
+{"id":"s2","segments":[
+"Here's the key idea.",
+"Rational numbers are a closed club. Add, subtract, multiply or divide two rationals, except dividing by zero, and you always get a rational.",
+"Now suppose five plus root three were rational. Subtract five, which is also rational.",
+"What's left is root three, and it would have to be rational too.",
+"But we already proved root three is irrational. Impossible! So five plus root three must be irrational.",
+"That's the whole trick. Isolate the root, and show it would become rational."]},
+{"id":"s3","segments":[
+"Let's see it in the textbook's Example 6, which also came word for word in the SSLC twenty seventeen paper. Show that five minus root three is irrational.",
+"Let us assume, to the contrary, that five minus root three is rational.",
+"So we can find coprime integers a and b, with b not zero, such that five minus root three equals a by b.",
+"Rearranging, root three equals five minus a by b, which is five b minus a, over b.",
+"Since a and b are integers, five b minus a over b is rational. So root three would be rational.",
+"But this contradicts the fact that root three is irrational.",
+"This contradiction has arisen because of our incorrect assumption. So, five minus root three is irrational."]},
+{"id":"s4","segments":[
+"Now the latest board question. SSLC twenty twenty-six, question seventeen, two marks. The same question also came in twenty twenty-three.",
+"Prove that five plus root three is an irrational number.",
+"Assume, to the contrary, that five plus root three is rational. Then five plus root three equals a by b, where a and b are coprime integers and b is not zero.",
+"So root three equals a by b minus five, which is a minus five b, over b.",
+"Since a and b are integers, a minus five b over b is rational. So root three is rational.",
+"But root three is irrational. This is a contradiction.",
+"Hence, five plus root three is an irrational number. That's a full two-mark answer."]},
+{"id":"s5","segments":[
+"What about a product? The textbook's Example 7. Show that three root two is irrational.",
+"Assume, to the contrary, that three root two is rational. So three root two equals a by b, with a and b coprime and b not zero.",
+"Divide both sides by three. Root two equals a over three b.",
+"Since three, a and b are integers, a over three b is rational. So root two would be rational.",
+"But root two is irrational. Contradiction! So three root two is irrational."]},
+{"id":"s6","segments":[
+"Exercise one point two, question two, combines both ideas. Prove that three plus two root five is irrational.",
+"Assume three plus two root five equals a by b, with a and b coprime and b not zero.",
+"Subtract three. Two root five equals a by b minus three, which is a minus three b, over b.",
+"Divide by two. Root five equals a minus three b, over two b.",
+"That's rational, so root five would be rational. But root five is irrational. Contradiction. So three plus two root five is irrational."]},
+{"id":"s7","segments":[
+"Exercise one point two, question three, part one. Prove that one over root two is irrational.",
+"Assume one over root two equals a by b, with a and b coprime, and b not zero. Since one over root two is not zero, a is not zero either.",
+"Flip both sides. Root two equals b over a.",
+"Since a and b are integers and a is not zero, b over a is rational. So root two would be rational.",
+"Contradiction. So one over root two is irrational."]},
+{"id":"s8","segments":[
+"And a minus sign question from the official twenty twenty-six, twenty-seven model question paper four. Prove that two minus root five is an irrational number.",
+"Assume two minus root five equals a by b, with a and b coprime and b not zero.",
+"Then root five equals two minus a by b, which is two b minus a, over b.",
+"That's rational, so root five would be rational. Contradiction. So two minus root five is irrational.",
+"Careful with the signs. Move root five to one side, and everything else to the other."]},
+{"id":"s9","segments":[
+"Here's the answer template that works for every version of this question.",
+"Line one. Assume, to the contrary, that the number is rational.",
+"Line two. Write it equal to a by b, with a and b coprime, and b not zero.",
+"Line three. Rearrange to get the square root alone on one side.",
+"Line four. Say the other side is rational, because a and b are integers. So the root would be rational.",
+"Line five. This contradicts the fact that the root is irrational. Hence the number is irrational.",
+"Common mistakes: forgetting b is not zero, getting the sign wrong when rearranging, and not writing the final conclusion."]},
+{"id":"s10","segments":[
+"Your turn. Pause and write full proofs for these real board questions.",
+"From twenty twenty-four: prove that three plus root two is irrational.",
+"From twenty twenty-five: prove that six plus root two is irrational.",
+"From twenty fifteen and twenty nineteen: prove that three plus root five is irrational. And from twenty sixteen and twenty eighteen: two plus root five.",
+"From the model papers: seven plus root five, and four plus root three.",
+"And from the textbook: seven root five. Hint for all of them: use the five-line template."]},
+{"id":"s11","segments":[
+"And that completes Chapter 1, Real Numbers.",
+"You learned the Fundamental Theorem of Arithmetic, H C F and L C M by prime factorisation, the H C F times L C M rule, word problems, and how to prove numbers irrational.",
+"In the board exam, this chapter carries five marks. One one-mark question, and two two-mark questions.",
+"Next up, Chapter 2, Polynomials.",
+"This was ACE. Keep practising, and see you in the next chapter."]}
+]

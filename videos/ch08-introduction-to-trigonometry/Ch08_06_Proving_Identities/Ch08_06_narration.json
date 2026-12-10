@@ -1,0 +1,73 @@
+[
+{
+"id": "s1",
+"segments": [
+"A three mark identity proof appeared in almost every paper. And two of them came back word for word: twenty fifteen's question was repeated in twenty twenty-two, and its OR question in twenty twenty-three.",
+"Chapter eight, video six: proving identities, the three mark questions."
+]
+},
+{
+"id": "s2",
+"segments": [
+"Four moves solve nearly all of them. One: change everything into sin and cos.",
+"Two: start from the harder side, usually the left, and simplify until it becomes the right side. Three: when you see one plus cos or one minus sin, multiply by its partner to make one minus cos squared, which is sin squared.",
+"Four: if both sides look messy, simplify each side separately and show they reach the same expression."
+]
+},
+{
+"id": "s3",
+"segments": [
+"SSLC twenty fifteen and again SSLC twenty twenty-two. It is also exercise eight point three, question four part eight. Prove that sin A plus cosec A, the whole squared, plus cos A plus sec A, the whole squared, equals seven plus tan squared A plus cot squared A.",
+"Expand both squares. sin A times cosec A is one, so the middle term of the first square is two. In the same way, cos A times sec A is one, so the second middle term is also two.",
+"Now group. sin squared plus cos squared is one. cosec squared is one plus cot squared. sec squared is one plus tan squared. One plus two plus two plus one plus one is seven. So we get seven plus tan squared A plus cot squared A."
+]
+},
+{
+"id": "s4",
+"segments": [
+"SSLC twenty fifteen OR, repeated in SSLC twenty twenty-three. Prove that the root of one plus cos A over one minus cos A equals cosec A plus cot A.",
+"Multiply the top and bottom inside the root by one plus cos A. The bottom becomes one minus cos squared, which is sin squared. The top is one plus cos A, the whole squared.",
+"The root comes off: one plus cos A over sin A. Split it into one over sin A plus cos A over sin A, which is cosec A plus cot A. SSLC twenty nineteen asked the same thing without the root, so the answer there is the square, cosec plus cot, the whole squared."
+]
+},
+{
+"id": "s5",
+"segments": [
+"SSLC twenty twenty-two OR. It is textbook example ten. Prove that sec A times one minus sin A times sec A plus tan A equals one.",
+"Write sec A plus tan A as one plus sin A over cos A. The left side becomes one over cos A, times one minus sin A, times one plus sin A over cos A.",
+"The top is one minus sin squared, which is cos squared. The bottom is cos squared. So the left side is one."
+]
+},
+{
+"id": "s6",
+"segments": [
+"SSLC twenty twenty-five. It is exercise eight point three, question four part two. Prove that cos A over one plus sin A, plus one plus sin A over cos A, equals two sec A.",
+"Take the common denominator, cos A times one plus sin A. The top is cos squared plus one plus two sin A plus sin squared. cos squared plus sin squared is one, so the top is two plus two sin A, which is two times one plus sin A.",
+"Cancel one plus sin A. We get two over cos A, two sec A. SSLC twenty twenty-three OR is the same identity with sin and cos swapped, and its answer is two cosec A."
+]
+},
+{
+"id": "s7",
+"segments": [
+"SSLC twenty twenty-four, two marks. Prove that cos theta minus sin theta cos theta, over cos theta plus sin theta cos theta, equals cosec theta minus one, over cosec theta plus one.",
+"Take cos theta out of the top and the bottom. It cancels, leaving one minus sin theta over one plus sin theta.",
+"Now divide the top and bottom by sin theta. One over sin theta is cosec theta, so we get cosec theta minus one over cosec theta plus one."
+]
+},
+{
+"id": "s8",
+"segments": [
+"SSLC twenty twenty-six. It is exercise eight point three, question four part nine. Prove that cosec A minus sin A, times sec A minus cos A, equals one over tan A plus cot A.",
+"Left side: cosec minus sin is one over sin minus sin, which is cos squared over sin. sec minus cos is sin squared over cos. Multiply: the left side is sin A cos A.",
+"Right side: tan plus cot is sin over cos plus cos over sin, which is one over sin cos. So the right side is sin A cos A as well. Both sides are equal."
+]
+},
+{
+"id": "s9",
+"segments": [
+"Remember the four moves: sin and cos, start from the harder side, multiply by the partner, and simplify both sides separately when needed.",
+"Try these four from exercise eight point three. The answers are in the source sheet.",
+"That completes chapter eight. Next comes chapter nine, some applications of trigonometry: heights and distances."
+]
+}
+]

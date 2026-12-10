@@ -1,0 +1,277 @@
+{
+ "s1": {
+  "dur": 29.27,
+  "marks": [
+   [
+    "How does a surveyor find the height of a tower without climbing it? With two triangles that have the same shape. But to use similar triangles, we first need a quick way to prove two triangles are similar.",
+    0.0,
+    11.95
+   ],
+   [
+    "Checking three angles and three side ratios every time is slow. The good news: you never need all six. Three short tests are enough. A A, S S S and S A S.",
+    12.25,
+    10.97
+   ],
+   [
+    "Chapter six, Triangles. Video three: the criteria for similarity of triangles.",
+    23.51,
+    5.46
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 35.33,
+  "marks": [
+   [
+    "First, the notation. Triangle A B C is similar to triangle D E F is written with a wavy symbol, like this.",
+    0.0,
+    8.04
+   ],
+   [
+    "The order of letters is a promise. A matches D, B matches E, and C matches F. So angle A equals angle D, and A B over D E equals B C over E F equals C A over F D.",
+    8.34,
+    13.46
+   ],
+   [
+    "That is why the textbook says you cannot write A B C similar to E D F for these triangles. The letters would pair the wrong vertices. Always match the equal angles first, then write the names in that order.",
+    22.1,
+    12.93
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 47.02,
+  "marks": [
+   [
+    "Criterion one. Draw two bases, three centimetres and five centimetres. At their ends, make angles of sixty degrees and forty degrees. The rays meet, and the third angles are both eighty degrees.",
+    0.0,
+    13.12
+   ],
+   [
+    "Measure the sides. Every pair is in the ratio three to five, which is zero point six. Equal angles forced equal ratios.",
+    13.42,
+    8.38
+   ],
+   [
+    "Theorem six point three, the A A A criterion: if in two triangles corresponding angles are equal, then their corresponding sides are in the same ratio, and hence the two triangles are similar.",
+    22.1,
+    12.71
+   ],
+   [
+    "And since the angles of a triangle add to one hundred eighty degrees, two equal angles force the third. So two angles are enough. That is the A A criterion, the one you will use most.",
+    35.12,
+    11.61
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 26.41,
+  "marks": [
+   [
+    "Criterion two works the other way. Take sides three, six and eight centimetres, and sides four point five, nine and twelve.",
+    0.0,
+    8.04
+   ],
+   [
+    "Each ratio is two over three. Measure the angles, and they match pair by pair.",
+    8.34,
+    4.86
+   ],
+   [
+    "Theorem six point four, the S S S criterion: if the sides of one triangle are proportional to the sides of the other, then their corresponding angles are equal, and the triangles are similar.",
+    13.51,
+    12.61
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 38.89,
+  "marks": [
+   [
+    "Criterion three mixes the two. Triangle A B C has A B two centimetres, angle A fifty degrees, and A C four centimetres. Triangle D E F has D E three, angle D fifty degrees, and D F six.",
+    0.0,
+    14.85
+   ],
+   [
+    "The two sides are in the ratio two over three, and the angle between them is equal. The angle must be the included angle, sitting between the two sides.",
+    15.15,
+    9.32
+   ],
+   [
+    "Theorem six point five, the S A S criterion: if one angle of a triangle is equal to one angle of the other triangle, and the sides including these angles are proportional, then the two triangles are similar.",
+    24.77,
+    13.82
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 31.02,
+  "marks": [
+   [
+    "SSLC twenty twenty-five, one mark. Write the similarity criterion used to show that triangle A B C is similar to triangle Q R P. The sides are two, two point five and three, and four, five and six.",
+    0.0,
+    14.87
+   ],
+   [
+    "No angles are given, so try S S S. Match shortest with shortest. Two over four, two point five over five, three over six. Each is one half.",
+    15.17,
+    9.86
+   ],
+   [
+    "All three ratios are equal. The answer is the S S S similarity criterion.",
+    25.33,
+    5.4
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 40.96,
+  "marks": [
+   [
+    "SSLC twenty twenty-one, one mark. In triangle A B C, A B is three point eight, B C is six, angle B is sixty degrees, and A C is three root two. In triangle D E F, D E is seven point six, E F is twelve, and angle E is sixty degrees. Find D F.",
+    0.0,
+    19.07
+   ],
+   [
+    "D E over A B is two. E F over B C is two. And the included angles B and E are both sixty degrees. By S A S, triangle D E F is similar to triangle A B C, with scale factor two.",
+    19.37,
+    14.63
+   ],
+   [
+    "So D F is two times A C. Two times three root two is six root two centimetres. Option A.",
+    34.31,
+    6.36
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 36.46,
+  "marks": [
+   [
+    "Textbook example five uses the same numbers with angles. Angle A is eighty degrees and angle B is sixty. The other triangle has R Q seven point six, Q P twelve and P R six root three. Find angle P.",
+    0.0,
+    15.32
+   ],
+   [
+    "A B over R Q, B C over Q P and C A over P R are all one half. So triangle A B C is similar to triangle R Q P by S S S. The order tells us C matches P.",
+    15.62,
+    13.16
+   ],
+   [
+    "Angle C is one eighty minus eighty minus sixty, which is forty degrees. So angle P is forty degrees.",
+    29.08,
+    7.08
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 29.19,
+  "marks": [
+   [
+    "SSLC twenty twenty, one mark. Triangle P O Q is similar to triangle S O R, and P Q to R S is one to two. Find O P to O S.",
+    0.0,
+    10.92
+   ],
+   [
+    "Read the order. P matches S, O matches O, Q matches R. So O P matches O S, and P Q matches S R.",
+    11.22,
+    7.85
+   ],
+   [
+    "All corresponding ratios are the same. O P over O S equals P Q over S R, which is one over two. Option A, one is to two.",
+    19.37,
+    9.51
+   ]
+  ]
+ },
+ "s10": {
+  "dur": 61.77,
+  "marks": [
+   [
+    "SSLC twenty twenty-six, three marks. Triangle A B C is similar to triangle P Q R. In triangle A B C, angle A is fifty-five degrees, angle C is thirty-five degrees, and the sides are in the ratio three to four to five. The perimeter of P Q R is sixty centimetres. Find the sides and angles of P Q R.",
+    0.0,
+    22.21
+   ],
+   [
+    "Angles first. Angle B is one eighty minus fifty-five minus thirty-five, which is ninety degrees. Similar triangles have equal angles, so angle P is fifty-five, angle Q is ninety, and angle R is thirty-five.",
+    22.51,
+    15.45
+   ],
+   [
+    "Sides next. Similar triangles keep the same ratio, three to four to five. Call the sides three k, four k and five k. Their sum is twelve k, which is sixty, so k is five.",
+    38.25,
+    12.54
+   ],
+   [
+    "The sides are fifteen, twenty and twenty-five centimetres. And a check: fifteen squared plus twenty squared is twenty-five squared, which fits the right angle at Q.",
+    51.1,
+    10.37
+   ]
+  ]
+ },
+ "s11": {
+  "dur": 50.18,
+  "marks": [
+   [
+    "SSLC twenty seventeen, two marks. In triangle X Y Z, the angle at Y is a right angle. P is any point on X Y, and P Q is perpendicular to X Z. X P is four, X Y is sixteen, and X Z is twenty-four centimetres. Find X Q.",
+    0.0,
+    18.07
+   ],
+   [
+    "Look at triangles X Q P and X Y Z. Angle X is common. Angle X Q P and angle X Y Z are both ninety degrees. So by A A, triangle X Q P is similar to triangle X Y Z.",
+    18.37,
+    14.81
+   ],
+   [
+    "X matches X, Q matches Y, P matches Z. So X Q over X Y equals X P over X Z. X Q over sixteen equals four over twenty-four.",
+    33.47,
+    10.97
+   ],
+   [
+    "X Q is sixteen times four over twenty-four, which is eight over three centimetres.",
+    44.74,
+    5.14
+   ]
+  ]
+ },
+ "s12": {
+  "dur": 44.4,
+  "marks": [
+   [
+    "Similarity also measures things we cannot reach. Textbook example seven. A lamp is three point six metres above the ground. A girl ninety centimetres tall walks away from its base at one point two metres per second. How long is her shadow after four seconds?",
+    0.0,
+    17.26
+   ],
+   [
+    "She has walked four point eight metres. Let the shadow be x. The lamp-post and the girl both stand at right angles to the ground, and the angle at the shadow's tip is shared. So the big and small triangles are similar by A A.",
+    17.56,
+    14.23
+   ],
+   [
+    "Four point eight plus x over x equals three point six over zero point nine, which is four. So four point eight plus x equals four x, and x is one point six metres.",
+    32.09,
+    12.01
+   ]
+  ]
+ },
+ "s13": {
+  "dur": 22.34,
+  "marks": [
+   [
+    "To sum up. A A: two angles equal. S S S: three sides in one ratio. S A S: two sides in one ratio and the included angle equal. Then match the vertices in the right order.",
+    0.0,
+    13.08
+   ],
+   [
+    "Practise with the questions on screen. Answers are in the source sheet.",
+    13.38,
+    3.9
+   ],
+   [
+    "Next video: the four-mark proofs of the A A A and S A S criteria.",
+    17.58,
+    4.46
+   ]
+  ]
+ }
+}

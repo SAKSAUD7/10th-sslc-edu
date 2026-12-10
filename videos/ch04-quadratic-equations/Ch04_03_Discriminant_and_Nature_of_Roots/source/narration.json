@@ -1,0 +1,53 @@
+[
+{"id":"s1","segments":[
+"Can you tell how many roots a quadratic equation has, without solving it? Yes. One number tells you everything.",
+"Look at these three curves. One cuts the x-axis twice. One just touches it once. And one never reaches it at all.",
+"The number that decides which picture you get is called the discriminant.",
+"Chapter four, Quadratic Equations. Video three: the discriminant and the nature of roots."]},
+{"id":"s2","segments":[
+"For a x squared plus b x plus c equals zero, the discriminant is b squared minus four a c. Some books call it capital D.",
+"SSLC twenty fifteen asked you to write this, in one mark. And SSLC twenty twenty-one asked it as a multiple choice, with p x squared plus q x plus r. Match the letters. a is p, b is q, c is r. So the answer is q squared minus four p r. Option A.",
+"Now the rule. If the discriminant is greater than zero, there are two distinct real roots.",
+"If it is equal to zero, there are two equal real roots. SSLC twenty twenty-four asked exactly this, in one mark.",
+"And if it is less than zero, there are no real roots."]},
+{"id":"s3","segments":[
+"The most repeated one: SSLC twenty nineteen, and again in twenty twenty-three. It's also textbook Example seven. Find the discriminant of two x squared minus four x plus three equals zero.",
+"First write a, b and c, with their signs. a is two, b is minus four, c is three.",
+"b squared is minus four squared, which is sixteen. Four a c is four times two times three, twenty-four. Sixteen minus twenty-four is minus eight.",
+"The discriminant is minus eight. It's less than zero, so the equation has no real roots. SSLC twenty seventeen asked the same about x squared minus two x plus three, and the answer is also minus eight."]},
+{"id":"s4","segments":[
+"Now the two-mark version. Find the discriminant, and hence write the nature of the roots. Let's go through four board questions quickly.",
+"SSLC twenty twenty. Two x squared minus five x plus three. Twenty-five minus twenty-four is one. Greater than zero, so two distinct real roots.",
+"SSLC twenty twenty-two. x squared plus four x plus four. Sixteen minus sixteen is zero. Two equal real roots.",
+"SSLC twenty twenty-five. x squared plus four x plus five. Sixteen minus twenty is minus four. No real roots.",
+"SSLC twenty twenty-six. Two x squared plus three x minus seven. Nine minus four times two times minus seven. That's nine plus fifty-six, sixty-five. Two distinct real roots. Watch the sign of c here. Minus times minus makes plus."]},
+{"id":"s5","segments":[
+"The model papers follow the same pattern. Model Paper one. Three x squared plus five x minus three. Twenty-five plus thirty-six is sixty-one. Two distinct real roots.",
+"Model Paper four. x squared minus nine equals zero. There's no x term, so b is zero. Zero minus four times one times minus nine is thirty-six. Two distinct real roots. Indeed, the roots are three and minus three."]},
+{"id":"s6","segments":[
+"A favourite twist: find the unknown so that the roots are equal. Equal roots means the discriminant is zero.",
+"Model Paper one. If the roots of x squared plus six x plus k equals zero are real and equal, find k. Thirty-six minus four k equals zero, so k equals nine. Option D.",
+"Model Paper three asks the same with k x squared plus six x plus one. Thirty-six minus four k equals zero. Again k is nine.",
+"Model Paper two. x squared plus b x plus nine has two equal real roots. b squared minus thirty-six equals zero, so b squared is thirty-six, and b is plus or minus six. The equations are x squared plus six x plus nine, and x squared minus six x plus nine."]},
+{"id":"s7","segments":[
+"When the discriminant is zero, both roots equal minus b over two a. Textbook Example nine: three x squared minus two x plus one third equals zero.",
+"The discriminant is four minus four times three times one third. Four minus four is zero. So the roots are equal.",
+"Each root is minus b over two a, which is two over six, one third. The roots are one third and one third."]},
+{"id":"s8","segments":[
+"The discriminant also answers, is this situation possible? Exercise four point three. Is it possible to design a rectangular park with perimeter eighty metres and area four hundred square metres?",
+"Length plus breadth is forty. If the breadth is x, the length is forty minus x. So x times forty minus x equals four hundred, which gives x squared minus forty x plus four hundred equals zero.",
+"The discriminant is one thousand six hundred minus one thousand six hundred, which is zero. Real roots exist, so yes, it's possible. x is twenty, and the length is also twenty. The park is a square, twenty metres by twenty metres."]},
+{"id":"s9","segments":[
+"Your turn. Pause and try these.",
+"One. Find the nature of the roots of two x squared minus three x plus five equals zero.",
+"Two. Find the nature of the roots of two x squared minus six x plus three equals zero.",
+"Three. Find k, so that two x squared plus k x plus three equals zero has two equal roots.",
+"Four. Find k, so that k x times x minus two, plus six, equals zero has two equal roots.",
+"Five. The sum of the ages of two friends is twenty. Four years ago, the product of their ages was forty-eight. Is this possible?"]},
+{"id":"s10","segments":[
+"Let's recap.",
+"The discriminant is b squared minus four a c. Write a, b and c with their signs first.",
+"Positive means two distinct real roots. Zero means two equal real roots. Negative means no real roots.",
+"For equal roots, set the discriminant to zero and solve for the unknown.",
+"Next video: the quadratic formula."]}
+]

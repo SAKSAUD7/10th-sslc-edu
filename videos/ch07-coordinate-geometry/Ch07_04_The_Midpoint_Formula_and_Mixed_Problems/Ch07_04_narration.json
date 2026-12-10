@@ -1,0 +1,75 @@
+[
+{
+"id": "s1",
+"segments": [
+"Two friends live at four, one and ten, seven on a city map. They want to meet exactly halfway. Where should they meet?",
+"The answer is the mid-point formula. Mid-point questions appeared in ten of the last twelve board papers, more than any other topic in this chapter.",
+"Chapter seven, Coordinate Geometry. Video four: the mid-point formula and mixed problems."
+]
+},
+{
+"id": "s2",
+"segments": [
+"The mid-point divides a segment in the ratio one to one. Put m one equals m two equals one in the section formula.",
+"Each coordinate becomes the sum over two. The mid-point is x one plus x two over two, y one plus y two over two. Simply, the average of the x's and the average of the y's.",
+"SSLC twenty twenty asked for this formula as a one mark question. SSLC twenty twenty-one gave it as a multiple choice question. The answer is option A, with a plus sign and a two in the denominator. Option B has a minus sign, and that is a trap."
+]
+},
+{
+"id": "s3",
+"segments": [
+"The friends: four plus ten over two is seven, one plus seven over two is four. They meet at seven, four.",
+"SSLC twenty sixteen, twenty seventeen and twenty twenty-six all asked the same question: the mid-point of two, three and four, seven. Two plus four over two is three. Three plus seven over two is five. The answer is three, five, option A.",
+"SSLC twenty twenty-two: P three, four and Q five, six give four, five. SSLC twenty twenty-three: six, three and four, seven give five, five. These are one or two easy marks. Do not lose them."
+]
+},
+{
+"id": "s4",
+"segments": [
+"Now the mixed problems. The key fact: the diagonals of a parallelogram bisect each other. So the mid-point of A C is the same point as the mid-point of B D.",
+"Textbook example ten. A six, one, B eight, two, C nine, four and D p, three are the vertices of a parallelogram, in order. Find p.",
+"Mid-point of A C is fifteen by two, five by two. Mid-point of B D is eight plus p by two, five by two. So eight plus p is fifteen, and p is seven."
+]
+},
+{
+"id": "s5",
+"segments": [
+"SSLC twenty twenty-five, two marks. A one, y, B four, three, C x, six and D three, five form a parallelogram, in order. Find x and y.",
+"Mid-point of B D is seven by two, four. Mid-point of A C is one plus x by two, y plus six by two.",
+"One plus x equals seven, so x is six. y plus six equals eight, so y is two."
+]
+},
+{
+"id": "s6",
+"segments": [
+"SSLC twenty twenty-six, two marks. A x, five and B two, y are the ends of a diameter of a circle with centre P four, three. Find x, y and the diameter.",
+"The centre is the mid-point of any diameter. x plus two over two is four, so x is six. Five plus y over two is three, so y is one.",
+"Now use the distance formula. A B is the square root of four squared plus four squared, root thirty-two, which is four root two units."
+]
+},
+{
+"id": "s7",
+"segments": [
+"SSLC twenty nineteen, three marks. Triangle A B C has vertices minus three, two, minus one, minus four, and five, two. M and N are the mid-points of A B and A C. Show that two M N equals B C.",
+"M is minus three minus one over two, two minus four over two, which is minus two, minus one. N is minus three plus five over two, two plus two over two, which is one, two.",
+"M N is root of three squared plus three squared, three root two. B C is root of six squared plus six squared, six root two. So B C is twice M N. This is the mid-point theorem, checked with coordinates."
+]
+},
+{
+"id": "s8",
+"segments": [
+"SSLC twenty twenty-four, three marks. A is x, ten, B two, two and C twelve, two. Q nine, six is the mid-point of A C, and the area of triangle A P Q is twelve square centimetres. Find the area of quadrilateral P B C Q.",
+"First, x. The mid-point of A C has x-coordinate x plus twelve over two, which equals nine. So x is six.",
+"B C lies on the line y equals two, so the base B C is ten and the height from A is ten minus two, eight. Area of A B C is half of ten times eight, forty.",
+"The quadrilateral is the big triangle minus the small one. Forty minus twelve is twenty-eight square centimetres."
+]
+},
+{
+"id": "s9",
+"segments": [
+"To sum up. The mid-point is the average of the coordinates. For a parallelogram, the diagonals share a mid-point. For a circle, the centre is the mid-point of a diameter. Many three mark questions mix the mid-point with the distance formula.",
+"Try these four from exercise seven point two. The answers are in the source sheet.",
+"That completes chapter seven. Next comes chapter eight, introduction to trigonometry."
+]
+}
+]

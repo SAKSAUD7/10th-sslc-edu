@@ -1,0 +1,287 @@
+{
+ "s1": {
+  "dur": 37.98,
+  "marks": [
+   [
+    "Akhila goes to a village fair. A giant wheel ride costs three rupees, and a game of hoopla costs four.",
+    0.0,
+    6.57
+   ],
+   [
+    "She played hoopla half as many times as she rode the giant wheel, and she spent twenty rupees in all. How many rides did she take?",
+    6.87,
+    7.72
+   ],
+   [
+    "Call the rides x and the hoopla games y. Then y equals half of x, and three x plus four y equals twenty. Two equations, two unknowns.",
+    14.89,
+    9.75
+   ],
+   [
+    "Each equation is a straight line. Where the two lines meet, at four, two, is the answer. Four rides and two games.",
+    24.94,
+    6.85
+   ],
+   [
+    "Chapter three, Pair of Linear Equations in Two Variables. Video one: the three cases.",
+    32.09,
+    5.59
+   ]
+  ]
+ },
+ "s2": {
+  "dur": 22.57,
+  "marks": [
+   [
+    "A pair of linear equations in two variables looks like this. a one x plus b one y plus c one equals zero, and a two x plus b two y plus c two equals zero.",
+    0.0,
+    10.86
+   ],
+   [
+    "The graph of each equation is a straight line.",
+    11.16,
+    2.45
+   ],
+   [
+    "A solution is a pair of values, x and y, that satisfies both equations. On the graph, that's a point lying on both lines.",
+    13.91,
+    8.36
+   ]
+  ]
+ },
+ "s3": {
+  "dur": 33.11,
+  "marks": [
+   [
+    "Two lines on a page can sit in only three ways.",
+    0.0,
+    3.03
+   ],
+   [
+    "Case one. They intersect at a single point. Exactly one solution, a unique solution. The pair is called consistent.",
+    3.33,
+    7.74
+   ],
+   [
+    "Case two. They are parallel, and never meet. No solution at all. The pair is called inconsistent. Like two railway rails that never cross.",
+    11.37,
+    8.79
+   ],
+   [
+    "Case three. They are coincident, lying one on top of the other. Every point on the line is a solution. Infinitely many solutions. The pair is called dependent, which is also consistent.",
+    20.46,
+    12.35
+   ]
+  ]
+ },
+ "s4": {
+  "dur": 67.76,
+  "marks": [
+   [
+    "Here's the best part. You can tell which case it is without drawing anything. Just compare three ratios: a one by a two, b one by b two, and c one by c two.",
+    0.0,
+    10.77
+   ],
+   [
+    "Take x minus two y equals zero, and three x plus four y minus twenty equals zero. a one by a two is one third. b one by b two is minus two by four, minus a half. Not equal. So the lines intersect.",
+    11.07,
+    15.17
+   ],
+   [
+    "Now two x plus three y minus nine, and four x plus six y minus eighteen. Two by four, three by six, minus nine by minus eighteen. All equal to one half. Coincident lines.",
+    26.54,
+    13.01
+   ],
+   [
+    "And x plus two y minus four, with two x plus four y minus twelve. One half, and one half, but c gives minus four by minus twelve, one third. The first two are equal, the third is not. Parallel lines.",
+    39.85,
+    14.19
+   ],
+   [
+    "So remember the rule. First two ratios not equal: intersecting, unique solution. All three equal: coincident, infinitely many. First two equal but the third different: parallel, no solution.",
+    54.34,
+    13.12
+   ]
+  ]
+ },
+ "s5": {
+  "dur": 31.28,
+  "marks": [
+   [
+    "Now, the exam. SSLC twenty nineteen. The lines represented by two x plus three y minus nine equals zero, and four x plus six y minus eighteen equals zero, are",
+    0.0,
+    12.22
+   ],
+   [
+    "Two by four, three by six, minus nine by minus eighteen. All are one half. So they are coincident lines. Option D.",
+    12.52,
+    7.98
+   ],
+   [
+    "The twenty twenty-six, twenty-seven model paper three asks about the very same pair: how many solutions? Coincident lines, so infinitely many solutions.",
+    20.8,
+    10.18
+   ]
+  ]
+ },
+ "s6": {
+  "dur": 46.88,
+  "marks": [
+   [
+    "SSLC twenty twenty-two. The graphical representation of x plus two y minus four equals zero, and two x plus four y minus twelve equals zero, is",
+    0.0,
+    10.69
+   ],
+   [
+    "One by two equals two by four. But minus four by minus twelve is one third, not one half. So the lines are parallel. Option B.",
+    10.99,
+    8.94
+   ],
+   [
+    "This is exactly the textbook's railway example, and model paper two asks it again.",
+    20.23,
+    5.1
+   ],
+   [
+    "SSLC twenty twenty-three. Four x plus five y minus ten, and eight x plus ten y plus twenty. Four by eight is one half, five by ten is one half.",
+    25.63,
+    11.39
+   ],
+   [
+    "But c one by c two is minus ten by twenty, minus one half. Watch the sign! Not equal. So again, parallel lines, option D.",
+    37.32,
+    9.26
+   ]
+  ]
+ },
+ "s7": {
+  "dur": 45.66,
+  "marks": [
+   [
+    "SSLC twenty twenty-one. x minus two y equals zero, and three x plus four y minus twenty equals zero, are",
+    0.0,
+    8.3
+   ],
+   [
+    "One third, and minus two by four. Not equal. Intersecting lines, option A. This is the first pair from the textbook table.",
+    8.6,
+    8.3
+   ],
+   [
+    "SSLC twenty twenty-four. Find the number of solutions of two x minus three y plus four equals zero, and three x plus five y plus eight equals zero.",
+    17.2,
+    10.86
+   ],
+   [
+    "Two thirds against minus three fifths. Not equal. So there is exactly one solution.",
+    28.36,
+    5.46
+   ],
+   [
+    "SSLC twenty twenty-five asked the same with two x plus three y minus nine, and three x plus two y minus six. Two thirds against three halves. One solution.",
+    34.12,
+    11.24
+   ]
+  ]
+ },
+ "s8": {
+  "dur": 40.65,
+  "marks": [
+   [
+    "The board also asks for the rule itself, as a one-mark multiple choice.",
+    0.0,
+    4.59
+   ],
+   [
+    "SSLC twenty twenty and twenty twenty-six. If a one by a two is not equal to b one by b two, the equations have a unique solution.",
+    4.89,
+    9.19
+   ],
+   [
+    "SSLC twenty twenty-one. If the lines are parallel, the relation is a one by a two equals b one by b two, not equal to c one by c two.",
+    14.38,
+    10.05
+   ],
+   [
+    "SSLC twenty twenty-five. If the lines are coincident, all three ratios are equal.",
+    24.73,
+    6.1
+   ],
+   [
+    "And SSLC twenty twenty-two. If the pair is inconsistent, how many solutions? None. All four model papers ask one of these too.",
+    31.13,
+    9.22
+   ]
+  ]
+ },
+ "s9": {
+  "dur": 46.86,
+  "marks": [
+   [
+    "Your turn. These are from textbook exercise three point one. Pause and decide: intersecting, parallel or coincident?",
+    0.0,
+    8.0
+   ],
+   [
+    "One. Five x minus four y plus eight equals zero, and seven x plus six y minus nine equals zero.",
+    8.3,
+    7.32
+   ],
+   [
+    "Two. Nine x plus three y plus twelve equals zero, and eighteen x plus six y plus twenty-four equals zero.",
+    15.92,
+    7.51
+   ],
+   [
+    "Three. Six x minus three y plus ten equals zero, and two x minus y plus nine equals zero.",
+    23.73,
+    7.08
+   ],
+   [
+    "Four. Two x minus three y equals eight, and four x minus six y equals nine. Consistent or inconsistent?",
+    31.11,
+    8.15
+   ],
+   [
+    "Five. Five x minus three y equals eleven, and minus ten x plus six y equals minus twenty-two.",
+    39.56,
+    7.0
+   ]
+  ]
+ },
+ "s10": {
+  "dur": 28.47,
+  "marks": [
+   [
+    "Let's recap.",
+    0.0,
+    1.0
+   ],
+   [
+    "Each linear equation is a line. The solution is where the lines meet.",
+    1.3,
+    4.01
+   ],
+   [
+    "Intersecting: one solution, consistent. Parallel: no solution, inconsistent. Coincident: infinitely many, dependent and consistent.",
+    5.61,
+    9.51
+   ],
+   [
+    "Compare a one by a two, b one by b two, and c one by c two. And always watch the signs.",
+    15.43,
+    5.95
+   ],
+   [
+    "Next, we'll use these ratios backwards, to find a missing value like k or p.",
+    21.68,
+    5.23
+   ],
+   [
+    "See you there.",
+    27.21,
+    0.96
+   ]
+  ]
+ }
+}

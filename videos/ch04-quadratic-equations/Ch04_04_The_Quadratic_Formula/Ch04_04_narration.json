@@ -1,0 +1,52 @@
+[
+{"id":"s1","segments":[
+"Try to factorise x squared plus five x plus two. We need two numbers that multiply to two and add to five. One and two add to three. There's no whole-number pair that works.",
+"When factorisation gets stuck, there is a formula that never fails. It finds the roots of any quadratic equation.",
+"SSLC twenty twenty-one asked for it as a multiple choice. The roots of a x squared plus b x plus c equals zero are minus b, plus or minus the square root of b squared minus four a c, all over two a. Option A.",
+"Chapter four, Quadratic Equations. Video four: the quadratic formula."]},
+{"id":"s2","segments":[
+"Here is the formula. x equals minus b, plus or minus root of b squared minus four a c, over two a. It was derived by the Indian mathematician Sridharacharya, more than nine hundred years ago.",
+"Notice the part under the square root. It's the discriminant from the last video. That's why the discriminant decides the nature of the roots.",
+"Four steps for full marks. One, write a, b and c with their signs. Two, find the discriminant. Three, put the values in the formula. Four, take plus and minus separately to get the two roots."]},
+{"id":"s3","segments":[
+"The most repeated one. SSLC twenty nineteen, and again in twenty twenty-three. Solve two x squared minus five x plus three equals zero, using the formula.",
+"a is two, b is minus five, c is three. The discriminant is twenty-five minus twenty-four, which is one.",
+"x equals minus of minus five, plus or minus root one, over two times two. That's five plus or minus one, over four.",
+"With plus, six over four, which is three by two. With minus, four over four, which is one. The roots are three by two and one. Same answer as factorisation, in video two."]},
+{"id":"s4","segments":[
+"SSLC twenty twenty-four. Find the roots of two x squared minus three x minus one equals zero, using the formula.",
+"a is two, b is minus three, c is minus one. The discriminant is nine minus four times two times minus one. Nine plus eight, seventeen.",
+"x equals three plus or minus root seventeen, over four.",
+"Seventeen is not a perfect square, so we leave the root as it is. The roots are three plus root seventeen over four, and three minus root seventeen over four."]},
+{"id":"s5","segments":[
+"Back to our stuck equation. SSLC twenty twenty-two. Find the roots of x squared plus five x plus two equals zero, using the formula.",
+"a is one, b is five, c is two. The discriminant is twenty-five minus eight, seventeen.",
+"x equals minus five plus or minus root seventeen, over two. The roots are minus five plus root seventeen over two, and minus five minus root seventeen over two."]},
+{"id":"s6","segments":[
+"Sometimes the square root can be simplified. SSLC twenty sixteen. Solve x squared minus four x plus two equals zero by formula.",
+"The discriminant is sixteen minus eight, which is eight. Root eight is root of four times two, which is two root two.",
+"x equals four plus or minus two root two, over two. Divide every term by two. The roots are two plus root two, and two minus root two."]},
+{"id":"s7","segments":[
+"SSLC twenty fifteen. Find the roots of x squared plus seven x plus twelve equals zero, using the formula.",
+"The discriminant is forty-nine minus forty-eight, which is one. x equals minus seven plus or minus one, over two. So minus three, or minus four.",
+"A tip. When the discriminant is a perfect square, like one here, the equation also factorises. x plus three, times x plus four. But if the question says use the formula, you must use the formula."]},
+{"id":"s8","segments":[
+"Now a real-life one. Textbook Example eight. A pole is to be put on the boundary of a circular park of diameter thirteen metres. The difference of its distances from two opposite gates, A and B, must be seven metres. Is it possible, and where?",
+"Let the distance from gate B be x. Then the distance from A is x plus seven. A B is a diameter, so the angle at the pole is ninety degrees.",
+"By Pythagoras, x plus seven, the whole squared, plus x squared, equals thirteen squared. That simplifies to x squared plus seven x minus sixty equals zero.",
+"The discriminant is forty-nine plus two hundred forty, which is two hundred eighty-nine. It's positive, so yes, it's possible. Root two eighty-nine is seventeen.",
+"x equals minus seven plus or minus seventeen, over two. That's five, or minus twelve. A distance can't be negative, so x is five. The pole goes five metres from gate B and twelve metres from gate A."]},
+{"id":"s9","segments":[
+"Your turn. Use the formula for each. Pause the video.",
+"One. Two x squared minus six x plus three equals zero.",
+"Two. Three x squared minus five x plus two equals zero.",
+"Three. x squared plus four x minus sixty equals zero. Check your answer against the factorisation in video two.",
+"Four. Two x squared plus x minus six equals zero.",
+"Five. Three x squared minus four root three x plus four equals zero."]},
+{"id":"s10","segments":[
+"Let's recap.",
+"x equals minus b, plus or minus root of b squared minus four a c, over two a.",
+"Write a, b, c with signs. Find the discriminant first, then substitute.",
+"Simplify the square root if you can, and take plus and minus separately.",
+"Next, the most important part of this chapter: word problems."]}
+]

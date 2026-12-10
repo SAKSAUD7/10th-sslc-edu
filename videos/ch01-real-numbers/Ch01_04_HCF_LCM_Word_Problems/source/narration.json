@@ -1,0 +1,71 @@
+[
+{"id":"s1","segments":[
+"Word problems on H C F and L C M can look scary. Long sentences, runners, tiles, garlands, soldiers.",
+"But every one of them hides a single, simple question.",
+"Are we breaking things into the biggest equal parts? Or are we waiting for things to line up again?",
+"Answer that, and the problem is half solved.",
+"H C F and L C M word problems. Let's crack them."]},
+{"id":"s2","segments":[
+"Here is your decision guide.",
+"Use the H C F when you are splitting or sharing. When things must be cut, divided, packed or arranged into equal groups.",
+"Look for words like largest, greatest, maximum, and divides exactly. The answer is never bigger than the given numbers.",
+"Use the L C M when you are waiting for a repeat. When things happen in cycles and you want them to happen together.",
+"Look for words like least, smallest, minimum, meet again, and at the same time. The answer is never smaller than the given numbers.",
+"Keep this guide in mind. Let's apply it."]},
+{"id":"s3","segments":[
+"Textbook Exercise one point one, question seven.",
+"There is a circular path around a sports field. Sonia takes eighteen minutes to drive one round of the field, while Ravi takes twelve minutes for the same. Suppose they both start at the same point and at the same time, and go in the same direction. After how many minutes will they meet again at the starting point?",
+"Watch them go. Ravi is back at the start after twelve minutes, Sonia is not.",
+"At eighteen minutes, Sonia is back, but Ravi is somewhere else.",
+"At thirty-six minutes, both of them are back at the start together.",
+"They meet again, so this is an L C M question. Eighteen is two times three squared. Twelve is two squared times three.",
+"The L C M is two squared times three squared, which is thirty-six. They meet again after thirty-six minutes."]},
+{"id":"s4","segments":[
+"Next, from the official twenty twenty-six, twenty-seven model question paper two.",
+"In a school, there are forty-five and fifty-four students in A and B sections of tenth standard respectively. Find the minimum number of books to be purchased for the school library so that when distributed to section A or section B separately, each student gets an equal number of books.",
+"The word minimum, and the total must be shared equally by forty-five or by fifty-four. So the total is a common multiple. We need the L C M.",
+"Forty-five is three squared times five. Fifty-four is two times three cubed.",
+"The L C M is two times three cubed times five, which is two hundred and seventy.",
+"So the library needs at least two hundred and seventy books. Each student in section A gets six books, and each in section B gets five."]},
+{"id":"s5","segments":[
+"This one is from the K S E A B question bank.",
+"Two students A and B are preparing rose garlands by using twenty-four roses and sixty roses respectively for each garland. After making a few garlands, the number of flowers used by them are equal. Find the least number of roses equally used by them, and how many garlands each has prepared.",
+"Equal totals, and the least such number. That's an L C M.",
+"Twenty-four is two cubed times three. Sixty is two squared times three times five. The L C M is two cubed times three times five, one hundred and twenty.",
+"So each uses one hundred and twenty roses. A makes one hundred and twenty divided by twenty-four, five garlands. B makes one hundred and twenty divided by sixty, two garlands."]},
+{"id":"s6","segments":[
+"Now an H C F problem, also from the question bank.",
+"The floor of an auditorium is to be paved completely with square tiles. The length and breadth of the floor are one hundred and twelve feet and seventy-two feet. Find the maximum side length of the square tiles which can be used to exactly fit the floor. Also find the total number of tiles required.",
+"Maximum, and the tile must fit exactly into both the length and the breadth. That's an H C F.",
+"One hundred and twelve is two to the power four, times seven. Seventy-two is two cubed times three squared.",
+"The H C F is two cubed, eight. So each tile is eight feet by eight feet.",
+"Along the length, one hundred and twelve divided by eight is fourteen tiles. Along the breadth, seventy-two divided by eight is nine tiles.",
+"Total tiles: fourteen times nine, one hundred and twenty-six."]},
+{"id":"s7","segments":[
+"Another H C F problem from the question bank.",
+"An army contingent of six hundred and sixteen members is to march behind an army band of thirty-two members in a parade. The two groups are to march in the same number of columns. What is the maximum number of columns in which they can march?",
+"Both groups must split into the same number of equal columns, and we want the maximum. H C F.",
+"Six hundred and sixteen is two cubed times seven times eleven. Thirty-two is two to the power five.",
+"The H C F is two cubed, which is eight. So they march in eight columns.",
+"The army then has seventy-seven rows, and the band has four rows."]},
+{"id":"s8","segments":[
+"One more, which the question bank tags to the May twenty twenty-five exam.",
+"The length and breadth of a rectangular field are one hundred and forty-seven metres and fifty-six metres. Calculate the maximum length of a rod that can measure both exactly. How many times must the rod be used to measure the length?",
+"Maximum length that measures both exactly. H C F.",
+"One hundred and forty-seven is three times seven squared. Fifty-six is two cubed times seven. The H C F is seven.",
+"So the rod is seven metres long, and it is used one hundred and forty-seven divided by seven, twenty-one times along the length."]},
+{"id":"s9","segments":[
+"Your turn. Pause, decide H C F or L C M first, and then solve.",
+"Two rectangular tables are eighty-four and one hundred and twenty-six centimetres long, and both are forty-two centimetres wide. Find the largest square glass sheet that exactly fits both tables. Hint: H C F of all three measurements.",
+"A sweet seller has four hundred and twenty kaju barfis and one hundred and thirty badam barfis. She stacks them so each stack has the same number and they take the least area. How many barfis per stack? Hint: least area means the biggest stacks.",
+"Find the largest number that divides four hundred and thirty-eight and six hundred and six without leaving any remainder. Hint: largest that divides, so H C F.",
+"On a circular path, A takes eighteen minutes and B takes twenty-four minutes for one round. When will they meet again at the start? Hint: meet again.",
+"Find the maximum length of a rod which can measure rods of twenty-four metres and thirty-six metres exactly."]},
+{"id":"s10","segments":[
+"Let's recap.",
+"Splitting into the biggest equal parts? Use the H C F.",
+"Waiting for things to line up again? Use the L C M.",
+"Always answer the second part too, like the number of tiles or garlands. That's where students lose marks.",
+"In the next video, we move to irrational numbers, and you'll see a beautiful proof of why the square root of two can never be a fraction.",
+"This was ACE. See you in the next one."]}
+]

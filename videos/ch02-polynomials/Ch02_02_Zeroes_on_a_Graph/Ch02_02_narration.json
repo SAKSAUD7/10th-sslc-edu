@@ -1,0 +1,79 @@
+[
+{"id":"s1","segments":[
+"A fountain shoots a jet of water into the air. It rises, curves over, and comes back down to the ground.",
+"If the path of the water is described by a polynomial, here's a question. Where does the water hit the ground?",
+"The ground is the x-axis. And the points where the curve meets the x-axis are exactly the zeroes of the polynomial.",
+"Chapter two, Polynomials. Video two: zeroes on a graph."]},
+{"id":"s2","segments":[
+"Let's start with a linear polynomial, two x plus three. Its graph, y equals two x plus three, is a straight line.",
+"It passes through minus two, minus one, and through two, seven.",
+"Watch where the line cuts the x-axis. Midway between minus two and minus one, at the point minus three by two, zero.",
+"And we already know the zero of two x plus three is minus three by two. The same number!",
+"So, the zero of a polynomial is the x-coordinate of the point where its graph meets the x-axis.",
+"In general, the line y equals a x plus b cuts the x-axis at exactly one point, minus b by a, zero. So a linear polynomial has exactly one zero."]},
+{"id":"s3","segments":[
+"Now a quadratic: x squared minus three x minus four. Let's make a table of values, from the textbook, Table two point one.",
+"At minus two, y is six. At minus one, zero. At zero, minus four. Then minus six, minus six, minus four, zero at four, and six at five.",
+"Plot these points and join them smoothly. We get a U-shaped curve called a parabola.",
+"Look at where it meets the x-axis. At x equals minus one, and x equals four. And those are exactly the zeroes we found in the table.",
+"When a is positive, the parabola opens upwards. When a is negative, it opens downwards."]},
+{"id":"s4","segments":[
+"A parabola can sit in three ways with respect to the x-axis.",
+"Case one. It cuts the x-axis at two distinct points. Two zeroes.",
+"Case two. It just touches the x-axis at one point. The two points have come together. One zero.",
+"Case three. It stays completely above, or completely below, the x-axis. No zero at all.",
+"So a quadratic polynomial has two zeroes, one zero, or no zero. In other words, at most two zeroes."]},
+{"id":"s5","segments":[
+"What about a cubic? Take x cubed minus four x. Its table gives zero at minus two, at zero, and at two.",
+"The curve rises, turns, falls, turns again and rises. And it crosses the x-axis at exactly those three points. Three zeroes.",
+"But a cubic doesn't always have three. y equals x cubed crosses only at zero. One zero.",
+"And x cubed minus x squared, which is x squared into x minus one, meets the axis only at zero and one. Two zeroes.",
+"So a cubic has at most three zeroes. And the general rule: a polynomial of degree n has at most n zeroes."]},
+{"id":"s6","segments":[
+"In the exam, you're given a graph and asked: how many zeroes?",
+"The rule is simple. Count the points where the curve meets the x-axis. Crossing counts. Touching counts too.",
+"Don't count the turns. Don't count where the curve meets the y-axis. Only the x-axis matters.",
+"Here's how textbook Example one works. One meeting point, one zero. Two points, two zeroes. Three points, three zeroes.",
+"A curve that touches only once has one zero. And a wavy curve that meets the axis four times has four zeroes."]},
+{"id":"s7","segments":[
+"SSLC twenty twenty. The following graph represents the polynomial y equals p of x. Write the number of zeroes that p of x has.",
+"Follow the curve from left to right. It comes up and crosses once. Goes over the top, comes down, and crosses again.",
+"It dips to a minimum below the axis, rises, and crosses a third time.",
+"Three meeting points. So p of x has three zeroes."]},
+{"id":"s8","segments":[
+"SSLC twenty twenty-three, question one, a multiple choice. The number of zeroes of the polynomial y equals p of x in the given graph is.",
+"Count the crossings. One on the left, one after the peak, and one on the way back up. Three crossings.",
+"So the answer is A, three.",
+"The model paper four asks the same thing with a wavier curve. Count carefully, one, two, three, four. Four zeroes."]},
+{"id":"s9","segments":[
+"SSLC twenty twenty-five. Write the zeroes of the polynomial y equals p of x in the given graph.",
+"This time they want the zeroes themselves, not just how many.",
+"The curve meets the x-axis at minus one, and at four. So the zeroes are minus one and four.",
+"Careful! The curve also cuts the y-axis at minus four. That is not a zero. A zero always sits on the x-axis.",
+"This is the textbook's own graph of x squared minus three x minus four. And model paper three uses the very same graph."]},
+{"id":"s10","segments":[
+"SSLC twenty twenty-six. Write the coordinates of the point where the graph of the linear polynomial p of x equals x plus five intersects the x-axis.",
+"Put x plus five equal to zero. x equals minus five.",
+"On the x-axis, y is always zero. So the point is minus five, zero.",
+"The model paper one turns it around. If the graph of a linear polynomial meets the x-axis at three, zero, the polynomial is",
+"The zero is three. Check each option at x equals three. Only x minus three gives zero. So the answer is A, p of x equals x minus three."]},
+{"id":"s11","segments":[
+"Last type. The maximum number of zeroes.",
+"Model paper four. The maximum number of zeroes of a quadratic polynomial is. Degree two, so at most two. Option C.",
+"Model paper two. What is the maximum number of zeroes a cubic polynomial can have? Degree three, so three.",
+"Remember: maximum zeroes equals the degree."]},
+{"id":"s12","segments":[
+"Your turn. Pause the video and try these.",
+"One. Where does the graph of y equals two x minus eight meet the x-axis?",
+"Two. A graph cuts the x-axis at minus three, zero, and two. How many zeroes, and what are they?",
+"Three. A parabola lies completely above the x-axis. How many zeroes does it have?",
+"Four. Can a quadratic polynomial have three zeroes? Why?",
+"Five. A graph meets the x-axis at minus two and touches it at one. How many zeroes?"]},
+{"id":"s13","segments":[
+"Let's recap.",
+"Zeroes are the x-coordinates of the points where the graph meets the x-axis.",
+"Count every crossing and every touch. Ignore the turns and the y-axis.",
+"Linear: exactly one zero. Quadratic: at most two. Cubic: at most three. Degree n: at most n.",
+"Next, we'll find the zeroes of a quadratic and discover a beautiful link between its zeroes and its coefficients.",
+"See you there."]}
+]

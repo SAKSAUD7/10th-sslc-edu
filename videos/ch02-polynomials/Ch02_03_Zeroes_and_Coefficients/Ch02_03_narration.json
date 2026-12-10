@@ -1,0 +1,75 @@
+[
+{"id":"s1","segments":[
+"Here's a puzzle. Two secret numbers are hiding inside x squared minus seven x plus ten.",
+"Without solving anything, can you tell me what they add up to? And what they multiply to?",
+"It turns out the polynomial gives them away. The answer is written right there in its coefficients.",
+"Chapter two, Polynomials. Video three: zeroes and coefficients."]},
+{"id":"s2","segments":[
+"First, we need the zeroes. You learnt the tool in class nine: splitting the middle term.",
+"Take two x squared minus eight x plus six. Multiply the first and last coefficients: two times six is twelve.",
+"Now find two numbers that multiply to twelve and add to minus eight. Minus six and minus two.",
+"Split minus eight x into minus six x minus two x, and group. Two x into x minus three, minus two into x minus three.",
+"That's two into x minus one, into x minus three. So the zeroes are one and three."]},
+{"id":"s3","segments":[
+"Now look closely. The zeroes are one and three.",
+"Their sum is four. And minus b by a is minus of minus eight, by two. Also four!",
+"Their product is three. And c by a is six by two. Also three!",
+"Try another: three x squared plus five x minus two factorises as three x minus one, into x plus two. Zeroes one third and minus two.",
+"Sum: minus five by three, which is minus b by a. Product: minus two by three, which is c by a. It works again."]},
+{"id":"s4","segments":[
+"Why does this always happen? Let alpha and beta be the zeroes of a x squared plus b x plus c.",
+"Then x minus alpha and x minus beta are factors. So the polynomial equals k times x minus alpha, into x minus beta.",
+"Multiply out: k x squared, minus k into alpha plus beta, x, plus k alpha beta.",
+"Compare coefficients. a equals k. b equals minus k into alpha plus beta. c equals k alpha beta.",
+"So alpha plus beta equals minus b by a. And alpha beta equals c by a.",
+"Remember the signs. The sum has a minus. The product does not."]},
+{"id":"s5","segments":[
+"These two formulas are asked directly as one-mark questions.",
+"SSLC twenty twenty-four. If alpha and beta are the zeroes of a x squared plus b x plus c, then alpha beta is",
+"The product of the zeroes is c by a. Option D.",
+"The twenty twenty-six, twenty-seven model paper three asks for alpha plus beta instead. That's minus b by a."]},
+{"id":"s6","segments":[
+"Now the big three-mark question. It has appeared again and again.",
+"SSLC twenty twenty-five, and the twenty twenty-three paper too. Find the zeroes of x squared plus seven x plus ten, and verify the relationship between the zeroes and the coefficients. This is also textbook Example two.",
+"Step one. Write a, b and c. a is one, b is seven, c is ten.",
+"Step two. Find two numbers that multiply to ten and add to seven. Five and two.",
+"Split and group: x into x plus five, plus two into x plus five. That's x plus two, into x plus five.",
+"Step three. Set each factor to zero. The zeroes are minus two and minus five."]},
+{"id":"s7","segments":[
+"Step four. Verify the sum.",
+"Alpha plus beta is minus two plus minus five, which is minus seven. And minus b by a is minus seven by one. Equal.",
+"Step five. Verify the product. Minus two times minus five is ten. And c by a is ten by one. Equal. Verified!",
+"The answer key gives half a mark for each step: splitting, the zeroes, the sum, its check, the product, and its check. So write every step."]},
+{"id":"s8","segments":[
+"SSLC twenty twenty-six. Find the zeroes of p of x equals x squared minus two x minus eight, and verify the relationship between the zeroes and the coefficients.",
+"a is one, b is minus two, c is minus eight. We need two numbers that multiply to minus eight and add to minus two. Minus four and two.",
+"x squared minus four x plus two x minus eight. That's x into x minus four, plus two into x minus four, so x minus four, into x plus two.",
+"The zeroes are four and minus two.",
+"Sum: four plus minus two is two. Minus b by a is minus of minus two, which is two. Product: minus eight, and c by a is minus eight. Verified.",
+"This is exactly textbook exercise two point two, question one, part one."]},
+{"id":"s9","segments":[
+"The model papers use the same pattern. Model paper one: x squared minus five x minus fourteen.",
+"Two numbers that multiply to minus fourteen and add to minus five: minus seven and two. The zeroes are seven and minus two.",
+"Sum five equals minus b by a. Product minus fourteen equals c by a.",
+"And SSLC twenty eighteen asked just for the zeroes of x squared minus fifteen x plus fifty. Minus ten and minus five split it. The zeroes are ten and five."]},
+{"id":"s10","segments":[
+"Two special shapes you must also handle.",
+"When there is no x term, like x squared minus three, use a squared minus b squared. The zeroes are root three and minus root three. That's textbook Example three.",
+"Here b is zero. So the sum is zero, which is minus zero by one. The product is minus three, which is c by a.",
+"When there is no constant term, like four u squared plus eight u, take out the common factor: four u into u plus two. The zeroes are zero and minus two.",
+"Sum minus two equals minus eight by four. Product zero equals zero by four. The formulas never fail."]},
+{"id":"s11","segments":[
+"Your turn. These are from textbook exercise two point two. Pause and try them.",
+"One. x squared plus six x plus eight.",
+"Two. Four s squared minus four s plus one.",
+"Three. Six x squared minus three minus seven x. Rearrange it first.",
+"Four. Three x squared minus x minus four.",
+"Five. t squared minus fifteen."]},
+{"id":"s12","segments":[
+"Let's recap.",
+"Find the zeroes by splitting the middle term: two numbers whose product is a c and whose sum is b.",
+"Sum of zeroes, alpha plus beta, is minus b by a. Product, alpha beta, is c by a.",
+"To verify, calculate both sides and show they are equal. Every step earns marks.",
+"Next, we'll run this backwards, and build a quadratic polynomial when you know the sum and product of its zeroes.",
+"See you there."]}
+]

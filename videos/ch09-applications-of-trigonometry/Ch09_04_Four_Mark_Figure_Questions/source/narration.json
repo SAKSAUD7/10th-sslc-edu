@@ -1,0 +1,56 @@
+[
+{
+"id": "s1",
+"segments": [
+"The four mark question in recent papers comes with a figure, and often with two parts. The circus rope question appeared in twenty twenty-three and again, word for word, in twenty twenty-six.",
+"Chapter nine, video four: the four mark figure questions. Read the figure first, then break it into right triangles."
+]
+},
+{
+"id": "s2",
+"segments": [
+"SSLC twenty twenty-three and twenty twenty-six. A twenty metre rope is tied from the top A of a short pole to a peg O, at thirty degrees to the ground. From A, the angle of elevation of the top C of a longer pole is sixty degrees. The foot of the longer pole is thirty metres from the peg. Find its height. Take root three as one point seven three.",
+"Start with the rope triangle. The rope is the hypotenuse. The short pole A B is twenty sin thirty, ten metres. The distance O B is twenty cos thirty, ten root three metres."
+]
+},
+{
+"id": "s3",
+"segments": [
+"Now the gap between the poles. B D is O D minus O B, thirty minus ten root three. Draw the horizontal A E from the top of the short pole. A E equals B D.",
+"In triangle A E C, C E is A E times tan sixty. Thirty minus ten root three, times root three, is thirty root three minus thirty.",
+"Finally add the part below E, which is the short pole's ten metres. C D is thirty root three minus twenty. With root three as one point seven three, that is fifty-one point nine minus twenty, about thirty-one point nine metres."
+]
+},
+{
+"id": "s4",
+"segments": [
+"SSLC twenty twenty-four, four marks. Poles A B and C D stand on level ground. From P, on the line joining their feet, the angles of elevation of their tops are complementary. C D is twenty root three, P D is twenty, and B P is ten. Find A B and the distance A C between the tops.",
+"First find the angle at P for the taller pole. tan of angle C P D is twenty root three over twenty, root three. So that angle is sixty degrees.",
+"The angles are complementary, so the angle A P B is thirty degrees. Then A B is ten tan thirty, ten by root three, about five point seven seven metres."
+]
+},
+{
+"id": "s5",
+"segments": [
+"For A C, look at the angle A P C. The three angles at P on the straight line add to one eighty. One eighty minus thirty minus sixty is ninety. So triangle A P C is right-angled at P.",
+"A P is ten over cos thirty, twenty by root three. P C is twenty over cos sixty, forty.",
+"By Pythagoras, A C squared is four hundred by three plus sixteen hundred, which is fifty-two hundred by three. A C is about forty-one point six metres."
+]
+},
+{
+"id": "s6",
+"segments": [
+"SSLC twenty twenty-six OR, four marks. A tower A B and a building D E stand on level ground. The elevation of A from a point C is thirty degrees, and from the top D of the building it is sixty degrees. C B is thirty root three, and the building is ten metres. Find B E and A D.",
+"From C, A B is thirty root three times tan thirty, thirty metres.",
+"Draw the horizontal from D to P on the tower. A P is thirty minus ten, twenty. P D, which equals B E, is twenty over tan sixty, twenty by root three, about eleven point five metres. And A D is twenty over sin sixty, forty by root three, about twenty-three point one metres."
+]
+},
+{
+"id": "s7",
+"segments": [
+"For every four mark figure question: copy the figure and mark every known length and angle. Split it with horizontal lines into right triangles. Solve the triangle with two known values first. Then carry that answer into the next triangle. Use root three as one point seven three only when the question asks.",
+"For revision, solve these four board questions again without the video. The answers are in the source sheet.",
+"That completes chapter nine, and with it the whole ACE series from chapter one to chapter fourteen. All the best for the exam."
+]
+}
+]

@@ -1,0 +1,56 @@
+[
+{"id":"s1","segments":[
+"The other half of the word problems is about numbers, ages, speed and money. These come up in the board papers just as often as the shapes.",
+"Two ideas unlock most of them. Time equals distance divided by speed. And each person's share equals the total divided by the number of people.",
+"When a question says one time is less than another, or one share is more than another, subtract the two fractions and set them equal to the difference.",
+"Chapter four, Quadratic Equations. Video six: word problems on numbers, ages, speed and money."]},
+{"id":"s2","segments":[
+"SSLC twenty twenty-five. The sum of the squares of two consecutive even positive integers is one hundred sixty-four. Find the integers.",
+"Consecutive even integers differ by two. So call them x and x plus two. x squared plus x plus two squared equals one sixty-four.",
+"Two x squared plus four x plus four equals one sixty-four. Divide by two: x squared plus two x minus eighty equals zero. Ten and minus eight. x plus ten, times x minus eight.",
+"x must be positive, so x is eight. The integers are eight and ten. Check: sixty-four plus one hundred is one sixty-four."]},
+{"id":"s3","segments":[
+"SSLC twenty twenty-four. The age of a mother is twice the square of her son's age. After eight years, the mother's age will be four years more than three times the son's age. Find their present ages.",
+"Let the son be x. The mother is two x squared. After eight years, the son is x plus eight, and the mother is two x squared plus eight.",
+"So two x squared plus eight equals three times x plus eight, plus four. The right side is three x plus twenty-eight. So two x squared minus three x minus twenty equals zero.",
+"a c is minus forty. Multiply to minus forty, add to minus three. Minus eight and five. This factorises as two x plus five, times x minus four.",
+"x is four, because an age can't be negative. The son is four, and the mother is two times sixteen, thirty-two."]},
+{"id":"s4","segments":[
+"Model Paper two. Two students are nineteen and fifteen years old. After how many years will the product of their ages be four hundred eighty?",
+"After x years, they'll be nineteen plus x and fifteen plus x. Their product is four eighty. That gives x squared plus thirty-four x minus one ninety-five equals zero.",
+"Thirty-nine and minus five. So x is five. After five years, they'll be twenty-four and twenty. And twenty-four times twenty is four eighty."]},
+{"id":"s5","segments":[
+"Now speed. SSLC twenty twenty. Two people, A and B, cycle twelve kilometres to their office. B is two kilometres per hour faster than A, and takes thirty minutes less. Find the time each takes.",
+"Let A's speed be x. B's speed is x plus two. A's time is twelve over x. B's time is twelve over x plus two.",
+"A's time minus B's time is half an hour. So twelve over x, minus twelve over x plus two, equals one half.",
+"Simplify. Twelve times two, over x times x plus two, equals one half. So x squared plus two x equals forty-eight, which gives x squared plus two x minus forty-eight equals zero.",
+"x plus eight, times x minus six. So A's speed is six kilometres per hour. A takes twelve by six, two hours. B goes at eight, and takes one and a half hours."]},
+{"id":"s6","segments":[
+"SSLC twenty twenty-three. The distance between two cities is one hundred thirty-two kilometres. With flyovers, a car's average speed increases by eleven kilometres per hour, and it takes one hour less. Find the current average speed.",
+"Let the old speed be x. The new speed is x plus eleven. Old time minus new time is one hour. One thirty-two over x, minus one thirty-two over x plus eleven, equals one.",
+"That simplifies to x squared plus eleven x minus one thousand four hundred fifty-two equals zero. Forty-four and minus thirty-three. So x is thirty-three.",
+"Careful. The question asks for the current speed. That's thirty-three plus eleven, forty-four kilometres per hour. Always read what is asked."]},
+{"id":"s7","segments":[
+"Sharing money works the same way. SSLC twenty sixteen. Pupils planned a function costing one thousand rupees, shared equally. Ten of them couldn't join, so each paid five rupees more. Find the number of pupils.",
+"Let there be x pupils. The planned share is one thousand over x. The new share is one thousand over x minus ten. New minus old is five.",
+"That gives x squared minus ten x minus two thousand equals zero. Fifty and minus forty. There are fifty pupils.",
+"Model Paper four has the same idea. Aniruddha bought some pens for sixty rupees. With five more pens for the same amount, each pen would cost one rupee less. Sixty over x, minus sixty over x plus five, equals one. That gives x squared plus five x minus three hundred equals zero. x is fifteen pens, at four rupees each."]},
+{"id":"s8","segments":[
+"Last, profit and loss. SSLC twenty eighteen. A dealer sells an article for sixteen rupees, and loses as much percent as the cost price. Find the cost price.",
+"Let the cost price be x. The loss is x percent of x, which is x squared over one hundred. Cost minus loss equals selling price.",
+"x minus x squared over one hundred equals sixteen. Multiply by one hundred: x squared minus one hundred x plus sixteen hundred equals zero. That's x minus twenty, times x minus eighty.",
+"Both are positive, and both work. The cost price is twenty rupees or eighty rupees. Model Paper two has the gain version, with a selling price of twenty-four. There, x plus x squared over one hundred equals twenty-four, and the cost price is twenty rupees."]},
+{"id":"s9","segments":[
+"Your turn. Pause and try these.",
+"One. The sum of the squares of two consecutive odd positive integers is two hundred ninety. Find them.",
+"Two. A father is thirty years older than his son. After five years, the product of their ages will be four hundred. Find their present ages.",
+"Three. A train travels four hundred eighty kilometres. If its speed were ten kilometres per hour more, it would take four hours less. Find its speed.",
+"Four. Students planned a picnic with a food budget of nine hundred rupees. Ten could not come, so each member paid fifteen rupees more. How many went?",
+"Five. In a pottery unit, the cost of each article is three more than twice the number made. The total cost is ninety rupees. Find the number of articles and the cost of each."]},
+{"id":"s10","segments":[
+"Let's recap.",
+"Consecutive integers are x and x plus one. Consecutive even or odd are x and x plus two.",
+"For speed and sharing, subtract the two fractions and equal it to the difference.",
+"Reject negative values, and answer exactly what the question asks.",
+"That completes chapter four. Next: chapter six, triangles."]}
+]

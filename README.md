@@ -37,9 +37,13 @@ Transcripts come from `narration.json` when there is one. Videos whose narration
 - **My study** (`/me/`): lessons watched, day streak, progress per chapter, saved lessons, time-stamped notes written under any video, and questions to revise. All of it stays in the student's browser (localStorage); nothing is sent anywhere.
 - Install it as an app (manifest + `sw.js`): pages already opened, styles and posters work offline. Videos still need a connection.
 
+## Address
+
+The site is served at **https://360devrise.online/** (GitHub Pages custom domain; `apps/web/public/CNAME`). DNS at Hostinger: four `A` records for `@` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153, and `www` `CNAME` → `saksaud7.github.io`. All links are relative, so the same build also works under `saksaud7.github.io/10th-sslc-edu/`.
+
 ## Admin portal (`/admin/`)
 
-An admin area at `https://saksaud7.github.io/10th-sslc-edu/admin/` for managing the site without touching code. It has no server: it talks to GitHub straight from the browser, and every save is one commit. The Site workflow then republishes the website in about 3–5 minutes.
+An admin area at `https://360devrise.online/admin/` for managing the site without touching code. It has no server: it talks to GitHub straight from the browser, and every save is one commit. The Site workflow then republishes the website in about 3–5 minutes.
 
 **Sign in, once per device.** Create a fine-grained personal access token at GitHub → Settings → Developer settings → Fine-grained tokens: repository access *Only select repositories* → `10th-sslc-edu`, permissions **Contents**, **Actions** and **Pull requests** set to *Read and write*. Paste it on the admin's sign-in page. It is kept in that browser only. Without a token, "Look around in demo mode" shows everything but saves nothing.
 

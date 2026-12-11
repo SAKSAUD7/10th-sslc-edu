@@ -23,7 +23,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      ACE_SITE: https://saksaud7.github.io
+      ACE_SITE: https://360devrise.online
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4

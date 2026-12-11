@@ -250,3 +250,16 @@ legend { padding: 0 6px; font-weight: 700; font-family: var(--display); }
   .row5, .row6 { grid-template-columns: repeat(3, 1fr); }
   .top .btn { padding: 8px 12px; }
 }
+
+/* Roles */
+.role-chip { display: inline-flex; align-items: center; padding: 1px 8px; border-radius: 99px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.02em; border: 1px solid transparent; vertical-align: middle; }
+.role-chip.owner { color: var(--amber); background: rgb(255 200 61 / 0.1); border-color: rgb(255 200 61 / 0.3); }
+.role-chip.editor { color: var(--teal); background: rgb(47 230 200 / 0.1); border-color: rgb(47 230 200 / 0.3); }
+.role-chip.viewer { color: var(--muted); background: rgb(255 255 255 / 0.05); border-color: var(--line-2); }
+.banner.view { background: rgb(76 195 255 / 0.1); border-color: rgb(76 195 255 / 0.3); color: #cdeeff; }
+.roles3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 16px; }
+.role-card p { margin: 10px 0 0; color: var(--muted); }
+.t-add { align-items: end; margin-top: 14px; }
+label.inline { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+label.inline select { width: auto; }
+.btn.is-off, .btn[disabled] { opacity: 0.45; cursor: not-allowed; pointer-events: none; }

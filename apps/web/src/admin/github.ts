@@ -52,7 +52,7 @@ export class GitHub {
   }
 
   user() { return this.req<{ login: string; avatar_url: string; name: string }>('/user'); }
-  repoInfo() { return this.req<{ full_name: string; default_branch: string; permissions?: { push: boolean } }>(this.repoPath); }
+  repoInfo() { return this.req<{ full_name: string; default_branch: string; owner: { login: string }; permissions?: { admin?: boolean; maintain?: boolean; push?: boolean; pull?: boolean } }>(this.repoPath); }
 
   async read(path: string, ref = this.c.branch): Promise<{ text: string; sha: string } | null> {
     try {
@@ -100,6 +100,20 @@ export class GitHub {
     await this.req(`${this.repoPath}/git/refs`, { method: 'POST', body: JSON.stringify({ ref: `refs/heads/${name}`, sha: base.object.sha }) });
   }
 
+  // A review branch is reused while its pull request is open. Once that PR is merged or closed, the branch
+  // starts again from main, so new edits don't carry old (already merged or rejected) commits.
+  async freshReviewBranch(name: string, from = 'main') {
+    await this.ensureBranch(name, from);
+    const open = await this.openPRsFrom(name);
+    if (open.length) return;
+    const base = await this.req<{ object: { sha: string } }>(`${this.repoPath}/git/ref/heads/${encodeURIComponent(from)}`);
+    await this.req(`${this.repoPath}/git/refs/heads/${encodeURIComponent(name)}`, { method: 'PATCH', body: JSON.stringify({ sha: base.object.sha, force: true }) });
+  }
+
+  openPRsFrom(branch: string) {
+    return this.req<{ html_url: string; number: number }[]>(`${this.repoPath}/pulls?head=${encodeURIComponent(`${this.c.owner}:${branch}`)}&state=open`);
+  }
+
   openPR(head: string, base: string, title: string, body: string) {
     return this.req<{ html_url: string; number: number }>(`${this.repoPath}/pulls`, { method: 'POST', body: JSON.stringify({ head, base, title, body }) });
   }
@@ -117,6 +131,16 @@ export class GitHub {
   release(tag = 'media') {
     return this.req<{ html_url: string; assets: { name: string; size: number }[] }>(`${this.repoPath}/releases/tags/${tag}`).catch(() => null);
   }
+
+  // ---- team management (owner only; the token needs "Administration: Read and write")
+  collaborators() { return this.req<{ login: string; avatar_url: string; permissions?: { admin: boolean; push: boolean } }[]>(`${this.repoPath}/collaborators?per_page=100`); }
+  invitations() { return this.req<{ id: number; invitee: { login: string } | null }[]>(`${this.repoPath}/invitations?per_page=100`); }
+  invite(login: string) { return this.req(`${this.repoPath}/collaborators/${encodeURIComponent(login)}`, { method: 'PUT', body: JSON.stringify({ permission: 'push' }) }); }
+  uninvite(id: number) { return this.req(`${this.repoPath}/invitations/${id}`, { method: 'DELETE' }); }
+  removeCollaborator(login: string) { return this.req(`${this.repoPath}/collaborators/${encodeURIComponent(login)}`, { method: 'DELETE' }); }
+  rulesets() { return this.req<{ id: number; name: string; enforcement: string; target: string }[]>(`${this.repoPath}/rulesets?per_page=100`); }
+  createRuleset(body: unknown) { return this.req<{ id: number }>(`${this.repoPath}/rulesets`, { method: 'POST', body: JSON.stringify(body) }); }
+  updateRuleset(id: number, body: unknown) { return this.req<{ id: number }>(`${this.repoPath}/rulesets/${id}`, { method: 'PUT', body: JSON.stringify(body) }); }
 
   pages() { return this.req<{ html_url: string; status: string; build_type: string }>(`${this.repoPath}/pages`).catch(() => null); }
 }

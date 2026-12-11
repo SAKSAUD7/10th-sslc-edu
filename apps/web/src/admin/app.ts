@@ -10,7 +10,9 @@ type ChaptersFile = { subject: { years: number[]; [k: string]: unknown }; chapte
 type Site = { announcement: { on: boolean; text: string; linkText: string; link: string }; hero: { kicker?: string; title: string; highlight: string; lede: string }; footerNote: string; hiddenVideos: string[] };
 type Board = { paper: string; year: number; q: string; marks: number; question: string; answer: string };
 type Video = { id: string; chapter: number; n: number; title: string; folder: string; notesFile: string | null; notesMd: string | null; duration: number | null; board: Board[]; transcriptLen: number; mp4?: string; narrationJson?: boolean; url?: string };
-type Snapshot = { chapters: ChaptersFile; site: Site; transcripts: Record<string, string[]>; videos: Video[]; motifs: string[]; liveUrl: string; owner: string; repo: string };
+type Role = 'owner' | 'editor' | 'viewer';
+type Team = { default: Role; users: Record<string, Role> };
+type Snapshot = { chapters: ChaptersFile; site: Site; transcripts: Record<string, string[]>; videos: Video[]; motifs: string[]; liveUrl: string; owner: string; repo: string; team: Team };
 
 const snap: Snapshot = JSON.parse(document.getElementById('admin-data')!.textContent || '{}');
 const ROOT = (document.querySelector('[data-root]') as HTMLAnchorElement).href; // the site's home, relative-safe
@@ -19,7 +21,7 @@ const app = document.getElementById('adm')!;
 // ------------------------------------------------------------------ state
 const LS = 'ace-admin:conn', LSS = 'ace-admin:settings';
 const loadJSON = <T>(k: string, s: Storage, d: T): T => { try { return { ...d, ...JSON.parse(s.getItem(k) || '{}') }; } catch { return d; } };
-const settings = loadJSON(LSS, localStorage, { saveMode: 'direct' as 'direct' | 'review', remember: true });
+const settings = loadJSON(LSS, localStorage, { saveMode: 'direct' as 'direct' | 'review', remember: true, demoRole: 'owner' as Role });
 let conn: Conn | null = (() => { const c = loadJSON<Partial<Conn>>(LS, localStorage, {}); const s = loadJSON<Partial<Conn>>(LS, sessionStorage, {}); const x = c.token ? c : s; return x.token ? (x as Conn) : null; })();
 let gh: GitHub | null = null;
 let demo = false;
@@ -33,7 +35,31 @@ const data = {
   loaded: false,
 };
 const REVIEW_BRANCH = 'cms-edits';
-const readBranch = () => (settings.saveMode === 'review' ? REVIEW_BRANCH : 'main');
+
+// ------------------------------------------------------------------ roles
+// Who may do what. The role map lives in the repo (TEAM_FILE, always read from main, so nobody can grant
+// themselves a role from their own branch). GitHub enforces the real boundary: only the repo owner (admin)
+// can write to main; collaborators (editors) can only push branches and open pull requests, which the
+// owner approves (see the "Protect main" step on the Team page). The UI never gives anyone more than
+// their GitHub permission allows: a role is the lower of the map's role and what the token can do.
+const TEAM_FILE = 'packages/catalog/data/admin-roles.json';
+const RANK: Record<Role, number> = { viewer: 0, editor: 1, owner: 2 };
+const ROLE_INFO: Record<Role, { label: string; what: string }> = {
+  owner: { label: 'Owner', what: 'Everything: edits publish straight away (or via review, by choice), publishes the site, manages the team.' },
+  editor: { label: 'Editor', what: 'Can edit chapters, videos, board questions and site text. Every save goes to their own pull request, and goes live only after the owner approves and merges it.' },
+  viewer: { label: 'Viewer', what: 'Can look at everything in the admin with live data, but cannot save, publish or change anything.' },
+};
+let team: Team = structuredClone(snap.team || { default: 'viewer', users: {} });
+let role: Role = 'owner';
+let roleNote = ''; // why the role is lower than the map says, if it is
+const minRole = (a: Role, b: Role) => (RANK[a] <= RANK[b] ? a : b);
+const listedRole = (login: string) => Object.entries(team.users).find(([k]) => k.toLowerCase() === login.toLowerCase())?.[1];
+const can = (want: Role) => RANK[demo ? settings.demoRole : role] >= RANK[want];
+const curRole = () => (demo ? settings.demoRole : role);
+const editorBranch = () => `cms-${(me?.login || 'editor').toLowerCase().replace(/[^a-z0-9-]/g, '-')}`;
+const reviewing = () => curRole() === 'editor' || (curRole() === 'owner' && settings.saveMode === 'review');
+const reviewBranch = () => (curRole() === 'editor' ? editorBranch() : REVIEW_BRANCH);
+const readBranch = () => (reviewing() && !demo ? reviewBranch() : 'main');
 
 // ------------------------------------------------------------------ helpers
 const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -139,15 +165,18 @@ async function busy<T>(btn: HTMLElement | null, label: string, fn: () => Promise
 
 // Save files: in demo mode only the page's copy changes; otherwise one commit (straight to main, or to the review branch + PR).
 async function save(files: FileChange[], message: string): Promise<boolean> {
+  if (!can('editor')) { toast('You have view-only access, so this was not saved. Ask the owner for the Editor role.', 'err'); throw new Error('View-only access'); }
   if (demo || !gh) { toast('Demo mode: the change shows here but is not saved. Connect GitHub to save for real.', 'info'); return true; }
-  const msg = `${message}\n\nMade in the ACE admin portal.`;
-  if (settings.saveMode === 'review') {
-    await gh.ensureBranch(REVIEW_BRANCH, 'main');
-    const r = await gh.commit(files, msg, REVIEW_BRANCH);
-    const prs = await gh.req<{ html_url: string }[]>(`${gh.repoPath}/pulls?head=${gh.c.owner}:${REVIEW_BRANCH}&state=open`);
-    const pr = prs[0] || (await gh.openPR(REVIEW_BRANCH, 'main', 'Website edits from the admin portal', 'Changes made in the ACE admin portal. Merge to publish them.'));
-    toast('Saved for review. Merge the pull request to publish.', 'ok', { href: pr.html_url, text: 'Open the pull request' });
-    void r;
+  const msg = `${message}\n\nMade in the ACE admin portal${me ? ` by ${me.login} (${ROLE_INFO[role].label})` : ''}.`;
+  if (reviewing()) {
+    const branch = reviewBranch();
+    await gh.freshReviewBranch(branch, 'main');
+    gh.c.branch = branch;
+    await gh.commit(files, msg, branch);
+    const prs = await gh.openPRsFrom(branch);
+    const who = role === 'editor' && me ? ` from ${me.login}` : '';
+    const pr = prs[0] || (await gh.openPR(branch, 'main', `Website edits${who} (admin portal)`, `Changes made in the ACE admin portal${who}. ${role === 'editor' ? 'The owner reviews and approves them; merging publishes them.' : 'Merge to publish them.'}`));
+    toast(role === 'editor' ? 'Saved for review. The owner approves it before it goes live.' : 'Saved for review. Merge the pull request to publish.', 'ok', { href: pr.html_url, text: 'Open the pull request' });
   } else {
     const r = await gh.commit(files, msg, 'main');
     toast('Saved. The website updates in about 3–5 minutes.', 'ok', { href: r.url, text: 'See the change' });
@@ -200,25 +229,47 @@ async function notesOf(v: Video): Promise<string> {
 }
 
 // ------------------------------------------------------------------ shell
-const NAV = [
-  ['dashboard', 'Dashboard', I.home], ['chapters', 'Chapters', I.book], ['videos', 'Videos', I.play], ['new-video', 'Add a video', I.plus],
-  ['questions', 'Board questions', I.q], ['site', 'Site content', I.text], ['publish', 'Publishing', I.rocket], ['settings', 'Settings', I.gear], ['help', 'Help', I.help],
-] as const;
+Object.assign(I, { team: icon('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 6 4.8"/>') });
+const NAV: [string, string, string, Role][] = [
+  ['dashboard', 'Dashboard', I.home, 'viewer'], ['chapters', 'Chapters', I.book, 'viewer'], ['videos', 'Videos', I.play, 'viewer'], ['new-video', 'Add a video', I.plus, 'editor'],
+  ['questions', 'Board questions', I.q, 'viewer'], ['site', 'Site content', I.text, 'viewer'], ['publish', 'Publishing', I.rocket, 'viewer'], ['team', 'Team & roles', (I as Record<string, string>).team, 'owner'],
+  ['settings', 'Settings', I.gear, 'viewer'], ['help', 'Help', I.help, 'viewer'],
+];
+
+// Viewers see every screen, but nothing that would save: inputs become read-only and save buttons are disabled.
+// (save() refuses too, and GitHub would refuse their token anyway.)
+function lockWrites() {
+  if (can('editor')) return;
+  app.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('.body form input:not([type=search]), .body form textarea, .body textarea').forEach((el) => {
+    if (el.type === 'checkbox' || el.type === 'radio' || el.type === 'file') (el as HTMLInputElement).disabled = true; else el.readOnly = true;
+  });
+  app.querySelectorAll<HTMLElement>('.body form select, .body form button[type=submit], .main [data-act]:not([data-act=demo]):not([data-act=signout]), .main a[href="#new-video"]').forEach((el) => {
+    if (el instanceof HTMLAnchorElement) { el.removeAttribute('href'); el.setAttribute('aria-disabled', 'true'); el.classList.add('is-off'); }
+    else el.setAttribute('disabled', '');
+    el.title = 'View-only access';
+  });
+}
 
 function shell(route: string, title: string, body: string, actions = '') {
-  const user = demo ? `<span class="who demo">Demo mode</span>` : me ? `<span class="who"><img src="${esc(me.avatar_url)}" alt="" width="24" height="24">${esc(me.login)}</span>` : '';
+  const r = curRole();
+  const badge = `<span class="role-chip ${r}">${ROLE_INFO[r].label}</span>`;
+  const user = demo ? `<span class="who demo">Demo mode ${badge}</span>` : me ? `<span class="who"><img src="${esc(me.avatar_url)}" alt="" width="24" height="24">${esc(me.login)} ${badge}</span>` : '';
   app.className = "layout"; app.innerHTML = `
   <aside class="side">
     <a class="brand" href="#dashboard"><b>ACE</b><span>Admin</span></a>
-    <nav>${NAV.map(([r, l, ic]) => `<a href="#${r}" ${route === r || (r === 'videos' && route === 'video') || (r === 'chapters' && route === 'chapter') ? 'aria-current="page"' : ''}>${ic}<span>${l}</span></a>`).join('')}</nav>
+    <nav>${NAV.filter((n) => can(n[3])).map(([r, l, ic]) => `<a href="#${r}" ${route === r || (r === 'videos' && route === 'video') || (r === 'chapters' && route === 'chapter') ? 'aria-current="page"' : ''}>${ic}<span>${l}</span></a>`).join('')}</nav>
     <div class="side-foot">${user}<a href="${esc(ROOT)}" target="_blank" rel="noopener">${I.ext}<span>Open the website</span></a></div>
   </aside>
   <section class="main">
     ${demo ? `<div class="banner">You're looking at demo mode: real data, but nothing is saved. <a href="#settings">Connect GitHub</a> to make changes.</div>` : ''}
-    ${settings.saveMode === 'review' && !demo ? `<div class="banner review">Review mode: changes go to a pull request first. Merge it on GitHub to publish.</div>` : ''}
+    ${roleNote && !demo ? `<div class="banner">${esc(roleNote)}</div>` : ''}
+    ${r === 'viewer' ? `<div class="banner view">View-only access: you can look at everything, but you can't save or publish.${demo ? '' : ' Ask the owner for the Editor role if you need to make changes.'}</div>` : ''}
+    ${r === 'editor' ? `<div class="banner review">Editor: your saves go to your own pull request. The owner approves it before it goes live.</div>` : ''}
+    ${r === 'owner' && settings.saveMode === 'review' && !demo ? `<div class="banner review">Review mode: changes go to a pull request first. Merge it on GitHub to publish.</div>` : ''}
     <header class="top"><h1>${esc(title)}</h1><div class="acts">${actions}</div></header>
     <div class="body">${body}</div>
   </section>`;
+  lockWrites();
 }
 
 // ------------------------------------------------------------------ views
@@ -230,15 +281,23 @@ function viewSignIn() {
       <h1>Manage the website</h1>
       <p class="muted">Edit chapters, videos, board questions and the home page. Each save is a change in the GitHub repository, and the website republishes itself a few minutes later.</p>
       <form id="si-form" class="form">
-        <label>GitHub access token<input name="token" type="password" autocomplete="off" required placeholder="github_pat_…"></label>
+        <label>GitHub access token<input name="token" type="password" autocomplete="off" required placeholder="github_pat_… or ghp_…"></label>
         <details class="howto"><summary>How do I get a token? (2 minutes, once)</summary>
+          <p class="muted small">What you can do here depends on your role, which the owner sets on the Team page. Pick the steps for yours.</p>
+          <p><b>Owner</b> (the repository's owner)</p>
           <ol>
             <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub › New fine-grained token</a>.</li>
             <li>Name it "ACE admin". Under <b>Repository access</b>, pick <b>Only select repositories</b> and choose <b>${esc(snap.repo)}</b>.</li>
-            <li>Under <b>Permissions</b>, set <b>Contents: Read and write</b>, <b>Actions: Read and write</b> and <b>Pull requests: Read and write</b>.</li>
-            <li>Generate it, copy it, and paste it above.</li>
+            <li>Under <b>Permissions</b>, set <b>Contents</b>, <b>Actions</b>, <b>Pull requests</b> and <b>Administration</b> to <b>Read and write</b> (Administration is only for the Team page).</li>
           </ol>
-          <p class="muted">The token stays in this browser only. Anyone with it can change the site, so don't share it.</p>
+          <p><b>Editor</b> (someone the owner invited)</p>
+          <ol>
+            <li>Accept the invitation from GitHub (check your email or <a href="https://github.com/${esc(snap.owner)}/${esc(snap.repo)}/invitations" target="_blank" rel="noopener">open it here</a>).</li>
+            <li>Open <a href="https://github.com/settings/tokens/new?scopes=public_repo&amp;description=ACE%20admin" target="_blank" rel="noopener">GitHub › New classic token</a>, keep the <b>public_repo</b> box ticked, and generate it. (GitHub's newer fine-grained tokens can't reach a repository you were invited to, so editors use a classic one.)</li>
+          </ol>
+          <p><b>Viewer</b></p>
+          <ol><li>Open <a href="https://github.com/settings/tokens/new?description=ACE%20admin%20(read%20only)" target="_blank" rel="noopener">GitHub › New classic token</a>, tick nothing, and generate it. It can only read.</li></ol>
+          <p class="muted">Copy the token and paste it above. It stays in this browser only. A token with write access can change the site, so don't share it.</p>
         </details>
         <div class="row2"><label>Owner<input name="owner" value="${esc(conn?.owner || snap.owner)}" required></label><label>Repository<input name="repo" value="${esc(conn?.repo || snap.repo)}" required></label></div>
         <label class="check"><input type="checkbox" name="remember" ${settings.remember ? 'checked' : ''}> Keep me signed in on this device</label>
@@ -262,11 +321,22 @@ function viewSignIn() {
 }
 
 async function connect(c: Conn) {
-  const g = new GitHub({ ...c, branch: readBranch() });
+  const g = new GitHub({ ...c, branch: 'main' });
   const [u, r] = await Promise.all([g.user(), g.repoInfo()]);
-  if (r.permissions && !r.permissions.push) throw new Error(`Connected as ${u.login}, but this token can't save to ${r.full_name}. Give it "Contents: Read and write".`);
-  if (settings.saveMode === 'review') await g.ensureBranch(REVIEW_BRANCH, 'main').catch(() => (g.c.branch = 'main'));
+  const p = r.permissions || {};
+  const ghRole: Role = p.admin ? 'owner' : p.push ? 'editor' : 'viewer';
+  const t = await g.read(TEAM_FILE, r.default_branch).catch(() => null);
+  if (t) { try { team = { default: 'viewer', users: {}, ...JSON.parse(t.text) }; } catch { /* keep the bundled copy */ } }
+  const listed = listedRole(u.login);
+  // The repository owner is always Owner, so the owner can never lock themselves out with the role map.
+  const wanted: Role = ghRole === 'owner' ? 'owner' : listed ?? team.default ?? 'viewer';
+  role = minRole(wanted, ghRole);
+  roleNote = RANK[wanted] > RANK[role]
+    ? `The team list makes you ${ROLE_INFO[wanted].label}, but this token can't write to ${r.full_name}. ${ghRole === 'viewer' ? 'Accept the collaborator invitation on GitHub, then sign in with a token that has write access (see "How do I get a token?").' : ''}`
+    : '';
   gh = g; me = u; demo = false; conn = c;
+  g.c.branch = readBranch();
+  if (reviewing()) await g.freshReviewBranch(g.c.branch, 'main').catch(() => (g.c.branch = 'main'));
   (settings.remember ? localStorage : sessionStorage).setItem(LS, JSON.stringify(c));
   (settings.remember ? sessionStorage : localStorage).removeItem(LS);
   await loadLive();
@@ -303,7 +373,7 @@ async function viewDashboard() {
           <a class="btn primary" href="#new-video">${I.plus} Add a video</a>
           <a class="btn" href="#site">${I.text} Edit the announcement</a>
           <a class="btn" href="#questions">${I.q} Add a board question</a>
-          <button class="btn" data-act="publish">${I.rocket} Publish the site now</button>
+          ${can('owner') ? `<button class="btn" data-act="publish">${I.rocket} Publish the site now</button>` : ''}
         </div>
       </div>
       <div class="card">
@@ -692,11 +762,11 @@ async function viewPublish() {
     <div class="card steps">
       <h2>How publishing works</h2>
       <ol>
-        <li><b>You save</b> something here. It becomes a change (a commit) in the GitHub repository${settings.saveMode === 'review' ? ', on a pull request you merge first' : ''}.</li>
+        <li><b>You save</b> something here. It becomes a change (a commit) in the GitHub repository${curRole() === 'editor' ? ', on your own pull request that the owner approves and merges first' : reviewing() ? ', on a pull request you merge first' : ''}.</li>
         <li><b>GitHub rebuilds the site</b> with the Site workflow: it lists new videos, makes 720p web copies and posters, and builds every page. It takes about 3–5 minutes, longer when new videos need encoding.</li>
         <li><b>The new version goes live</b> on <a href="${esc(snap.liveUrl)}" target="_blank" rel="noopener">${esc(snap.liveUrl.replace(/^https:\/\//, ''))}</a>.</li>
       </ol>
-      <div class="qa"><button class="btn primary" data-act="publish">${I.rocket} Publish now</button><a class="btn" href="${esc(ghUrl('/actions/workflows/site.yml'))}" target="_blank" rel="noopener">${I.ext} Workflow on GitHub</a></div>
+      <div class="qa">${can('owner') ? `<button class="btn primary" data-act="publish">${I.rocket} Publish now</button>` : '<span class="muted small">Only the owner can start a publish.</span>'}<a class="btn" href="${esc(ghUrl('/actions/workflows/site.yml'))}" target="_blank" rel="noopener">${I.ext} Workflow on GitHub</a></div>
     </div>
     <div class="grid2">
       <div class="card"><h2>Recent publishes</h2><div id="p-runs"><p class="muted">${demo ? 'Connect GitHub to see this.' : 'Loading…'}</p></div></div>
@@ -722,15 +792,22 @@ function viewSettings() {
       ${demo || !gh ? `<p class="muted">Not connected. You're in demo mode.</p><a class="btn primary" href="#signin">Connect GitHub</a>`
         : `<p>Connected as <b>${esc(me?.login)}</b> to <a href="${esc(ghUrl())}" target="_blank" rel="noopener">${esc(`${gh.c.owner}/${gh.c.repo}`)}</a>.</p><button class="btn" data-act="signout">Sign out on this device</button>`}
     </div>
-    <div class="card form">
+    <div class="card">
+      <h2>Your role: ${ROLE_INFO[curRole()].label}</h2>
+      <p class="muted">${esc(ROLE_INFO[curRole()].what)}</p>
+      ${demo ? `<label class="inline">Preview the admin as <select id="demo-role">${(['owner', 'editor', 'viewer'] as Role[]).map((x) => `<option value="${x}" ${x === settings.demoRole ? 'selected' : ''}>${ROLE_INFO[x].label}</option>`).join('')}</select></label>` : can('owner') ? '<p class="small">Manage who has which role on <a href="#team">Team &amp; roles</a>.</p>' : ''}
+    </div>
+    ${curRole() === 'owner' ? `<div class="card form">
       <h2>When I save</h2>
       <label class="radio"><input type="radio" name="mode" value="direct" ${settings.saveMode === 'direct' ? 'checked' : ''}><span><b>Publish straight away</b><small>Changes go to main and the site updates in a few minutes. Simplest.</small></span></label>
       <label class="radio"><input type="radio" name="mode" value="review" ${settings.saveMode === 'review' ? 'checked' : ''}><span><b>Send for review first</b><small>Changes collect on a "${REVIEW_BRANCH}" branch with one pull request. Merge it on GitHub when you're happy.</small></span></label>
-    </div>`);
+    </div>` : curRole() === 'editor' ? `<div class="card"><h2>When I save</h2><p class="muted">Your changes collect on your own branch${me ? ` (<span class="mono">${esc(editorBranch())}</span>)` : ''} with one pull request. The owner approves and merges it to publish. After it is merged, your next save starts a fresh one.</p></div>` : ''}`);
+  const dr = app.querySelector<HTMLSelectElement>('#demo-role');
+  if (dr) dr.onchange = () => { settings.demoRole = dr.value as Role; localStorage.setItem(LSS, JSON.stringify(settings)); toast(`Previewing as ${ROLE_INFO[settings.demoRole].label}.`, 'info'); viewSettings(); };
   app.querySelectorAll<HTMLInputElement>('[name=mode]').forEach((r) => (r.onchange = async () => {
     settings.saveMode = r.value as 'direct' | 'review';
     localStorage.setItem(LSS, JSON.stringify(settings));
-    if (gh && !demo) { gh.c.branch = readBranch(); if (settings.saveMode === 'review') await gh.ensureBranch(REVIEW_BRANCH, 'main').catch(() => {}); await loadLive().catch(() => {}); }
+    if (gh && !demo) { gh.c.branch = readBranch(); if (reviewing()) await gh.freshReviewBranch(REVIEW_BRANCH, 'main').catch(() => {}); await loadLive().catch(() => {}); }
     toast(settings.saveMode === 'review' ? 'Saves now go to a pull request for review.' : 'Saves now publish straight away.', 'info');
     viewSettings();
   }));
@@ -741,6 +818,136 @@ function viewSettings() {
     location.hash = '#signin'; route();
   };
 }
+
+// ------------------------------------------------------------------ team & roles (owner only)
+const RULESET_NAME = 'ACE admin: protect main';
+const rulesetBody = () => ({
+  name: RULESET_NAME, target: 'branch', enforcement: 'active',
+  conditions: { ref_name: { include: ['~DEFAULT_BRANCH'], exclude: [] } },
+  // Repository admins (the owner) may still save straight to main and merge without a review.
+  bypass_actors: [{ actor_id: 5, actor_type: 'RepositoryRole', bypass_mode: 'always' }],
+  rules: [
+    { type: 'deletion' },
+    { type: 'non_fast_forward' },
+    // Everyone else goes through a pull request that a code owner (see .github/CODEOWNERS) approves.
+    { type: 'pull_request', parameters: { required_approving_review_count: 1, dismiss_stale_reviews_on_push: true, require_code_owner_review: true, require_last_push_approval: false, required_review_thread_resolution: false } },
+  ],
+});
+
+async function viewTeam() {
+  const owner = conn?.owner || snap.owner;
+  const draft: Team = structuredClone(team);
+  if (!listedRole(owner)) draft.users = { [owner]: 'owner', ...draft.users };
+  const roleSel = (name: string, cur: Role, opts: Role[] = ['editor', 'viewer']) => `<select name="${esc(name)}">${opts.map((x) => `<option value="${x}" ${x === cur ? 'selected' : ''}>${ROLE_INFO[x].label}</option>`).join('')}</select>`;
+  shell('team', 'Team & roles', `
+    <p class="lead muted">Choose who can do what in this admin. GitHub enforces it: only the owner can change the live site directly; editors can only propose changes that the owner approves.</p>
+    <div class="roles3">${(['owner', 'editor', 'viewer'] as Role[]).map((x) => `<div class="card role-card"><span class="role-chip ${x}">${ROLE_INFO[x].label}</span><p class="small">${esc(ROLE_INFO[x].what)}</p></div>`).join('')}</div>
+    <div class="card" id="t-protect"><h2>1. Protect the live site</h2><p class="muted">${demo ? 'Connect GitHub to check this.' : 'Checking…'}</p></div>
+    <form class="card form" id="t-form">
+      <h2>2. People</h2>
+      <table class="tbl"><thead><tr><th>GitHub username</th><th>Role</th><th>Access on GitHub</th><th></th></tr></thead><tbody id="t-rows"></tbody></table>
+      <div class="row3 t-add">
+        <label>Add someone <small>(their GitHub username)</small><input name="newlogin" placeholder="e.g. priya-k" autocomplete="off" pattern="[A-Za-z0-9-]{1,39}"></label>
+        <label>Role${roleSel('newrole', 'editor')}</label>
+        <div class="formacts"><button class="btn" type="button" data-act="t-add">${I.plus} Add</button></div>
+      </div>
+      <label class="inline">Anyone else who signs in gets ${roleSel('default', draft.default)}</label>
+      <p class="muted small">Saving writes the list to <span class="mono">${TEAM_FILE}</span>. Editors also need write access on GitHub: use <b>Invite</b> after saving (or add them under <a href="${esc(ghUrl('/settings/access'))}" target="_blank" rel="noopener">Settings › Collaborators</a>). Viewers need no invitation.</p>
+      <div class="formacts"><button class="btn primary" type="submit">Save the team</button></div>
+    </form>`);
+  let collab: Map<string, boolean> | null = null; // login -> has write
+  let invites = new Map<string, number>();
+  let accessErr = '';
+  const rows = () => {
+    $('#t-rows').innerHTML = Object.entries(draft.users).map(([login, r]) => {
+      const isOwner = login.toLowerCase() === owner.toLowerCase();
+      const has = collab?.get(login.toLowerCase());
+      const inv = invites.get(login.toLowerCase());
+      const access = isOwner ? '<span class="pill ok">Owner</span>'
+        : collab == null ? `<span class="pill mute" title="${esc(accessErr)}">unknown</span>`
+        : has ? '<span class="pill ok">Can write</span>' : inv ? '<span class="pill run">Invited</span>' : '<span class="pill mute">Read only</span>';
+      const act = isOwner || demo ? '' : r === 'editor' && !has && !inv && collab ? `<button class="btn sm" type="button" data-act="t-invite" data-login="${esc(login)}">Invite</button>`
+        : r !== 'editor' && (has || inv) ? `<button class="btn sm" type="button" data-act="t-revoke" data-login="${esc(login)}">Remove write access</button>` : '';
+      return `<tr><td><a href="https://github.com/${esc(login)}" target="_blank" rel="noopener"><b>${esc(login)}</b></a></td>
+        <td>${isOwner ? '<span class="role-chip owner">Owner</span>' : roleSel(`r:${login}`, r)}</td><td>${access}</td>
+        <td class="acts-c">${act}${isOwner ? '' : ` <button class="btn sm ghost" type="button" data-act="t-del" data-login="${esc(login)}">Remove</button>`}</td></tr>`;
+    }).join('');
+  };
+  rows();
+  const f = $<HTMLFormElement>('#t-form');
+  f.onchange = (e) => {
+    const el = e.target as HTMLSelectElement;
+    if (el.name.startsWith('r:')) draft.users[el.name.slice(2)] = el.value as Role;
+    if (el.name === 'default') draft.default = el.value as Role;
+    rows();
+  };
+  const refreshAccess = async () => {
+    if (!gh || demo) return;
+    try {
+      const [cs, inv] = await Promise.all([gh.collaborators(), gh.invitations()]);
+      collab = new Map(cs.map((c) => [c.login.toLowerCase(), !!c.permissions?.push]));
+      invites = new Map(inv.filter((i) => i.invitee).map((i) => [i.invitee!.login.toLowerCase(), i.id]));
+    } catch (e) { collab = null; accessErr = e instanceof Error ? e.message : String(e); }
+    rows();
+  };
+  f.onsubmit = async (e) => {
+    e.preventDefault();
+    await busy($('#t-form button[type=submit]'), 'Saving…', async () => {
+      const users = Object.fromEntries(Object.entries(draft.users).sort(([a, x], [b, y]) => RANK[y] - RANK[x] || a.localeCompare(b)));
+      const out: Team = { default: draft.default, users };
+      await save([{ path: TEAM_FILE, text: JSON.stringify(out, null, 2) + '\n' }], 'Admin: update team roles');
+      if (!reviewing()) team = structuredClone(out);
+    });
+  };
+  app.onclick = async (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>('[data-act]');
+    if (!b) return;
+    const login = b.dataset.login || '';
+    if (b.dataset.act === 't-add') {
+      const l = val('newlogin');
+      if (!/^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}$/.test(l)) return toast('Type a GitHub username (letters, numbers and dashes).', 'err');
+      if (listed(draft, l)) return toast(`${l} is already on the list.`, 'info');
+      draft.users[l] = $<HTMLSelectElement>('[name=newrole]').value as Role;
+      $<HTMLInputElement>('[name=newlogin]').value = '';
+      rows();
+      toast(`Added ${l}. Save the team to keep it${draft.users[l] === 'editor' ? ', then Invite them' : ''}.`, 'info');
+    }
+    if (b.dataset.act === 't-del') { delete draft.users[login]; rows(); }
+    if (b.dataset.act === 't-invite' && gh) {
+      await busy(b, 'Inviting…', async () => { await gh!.invite(login); toast(`Invited ${login}. They accept it on GitHub, then sign in here with a classic token (see the sign-in page).`, 'ok'); await refreshAccess(); });
+    }
+    if (b.dataset.act === 't-revoke' && gh) {
+      if (!(await confirmBox(`Remove ${login}'s write access?`, 'They will no longer be able to push to the repository or open pull requests from its branches. They can still read it.', 'Remove access'))) return;
+      await busy(b, 'Removing…', async () => {
+        const id = invites.get(login.toLowerCase());
+        if (id) await gh!.uninvite(id); else await gh!.removeCollaborator(login);
+        toast(`${login} no longer has write access.`, 'ok'); await refreshAccess();
+      });
+    }
+    if (b.dataset.act === 't-protect' && gh) {
+      await busy(b, 'Turning on…', async () => {
+        const id = Number(b.dataset.id || 0);
+        if (id) await gh!.updateRuleset(id, rulesetBody()); else await gh!.createRuleset(rulesetBody());
+        toast('The live site is protected. Only you can change main directly now.', 'ok'); await protect();
+      });
+    }
+  };
+  const protect = async () => {
+    const box = $('#t-protect');
+    if (!gh || demo) return;
+    let rs: { id: number; name: string; enforcement: string }[] | null = null, err = '';
+    try { rs = await gh.rulesets(); } catch (e) { err = e instanceof Error ? e.message : String(e); }
+    const mine = rs?.find((r) => r.name === RULESET_NAME);
+    const on = mine?.enforcement === 'active';
+    box.innerHTML = `<div class="rowhead"><h2>1. Protect the live site</h2>${rs ? (on ? '<span class="pill ok">On</span>' : '<span class="pill warn">Off</span>') : ''}</div>
+      <p class="muted">This GitHub rule is what makes the roles real. With it on, nobody but you can change <span class="mono">main</span> (the live site) directly. Editors' changes arrive as pull requests, and only your approval (you are the code owner) lets them merge. You can still save straight to main.</p>
+      ${rs ? (on ? `<p class="small">Rule "${esc(RULESET_NAME)}" is active. <a href="${esc(ghUrl('/settings/rules'))}" target="_blank" rel="noopener">See it on GitHub</a></p>`
+        : `<button class="btn primary" type="button" data-act="t-protect" data-id="${mine?.id || ''}">Turn on protection</button>`)
+        : `<p class="small">Couldn't check the rules: ${esc(err)}</p><p class="small">Give your token <b>Administration: Read and write</b> to do this here, or set it up yourself in <a href="${esc(ghUrl('/settings/rules'))}" target="_blank" rel="noopener">Settings › Rules</a>: a branch ruleset for the default branch with "Require a pull request" (1 approval, code owner review), "Block force pushes" and "Restrict deletions", and Repository admin in the bypass list.</p>`}`;
+  };
+  await Promise.all([protect(), refreshAccess()]);
+}
+const listed = (t: Team, login: string) => Object.keys(t.users).some((k) => k.toLowerCase() === login.toLowerCase());
 
 function viewHelp() {
   shell('help', 'Help', `
@@ -756,6 +963,7 @@ function viewHelp() {
       <div class="card prose"><h2>Good to know</h2>
         <p>Every save is a commit in GitHub, so nothing is ever lost: the History on GitHub has every earlier version.</p>
         <p>The admin page itself is public, but it can't change anything without a GitHub token with write access to the repository.</p>
+        <p><b>Roles:</b> the owner can do everything; editors' saves become a pull request the owner approves; viewers can only look. The owner sets roles on Team &amp; roles.</p>
         <p>Videos larger than 95 MB can't be uploaded from a browser (GitHub's limit). Push those with git, in the same folder layout.</p>
         <p>Students' progress, notes and saved lessons live in their own browsers, so they aren't visible here.</p>
       </div>
@@ -764,6 +972,7 @@ function viewHelp() {
 
 // ------------------------------------------------------------------ router
 async function publishNow(btn: HTMLElement) {
+  if (!can('owner')) return toast('Only the owner can publish the site.', 'err');
   if (demo || !gh) return toast('Demo mode: connect GitHub to publish.', 'info');
   if (!(await confirmBox('Publish the site now?', 'GitHub rebuilds the website from main. It usually takes 3–5 minutes.', 'Publish'))) return;
   await busy(btn, 'Starting…', async () => { await gh!.dispatch('site.yml', 'main'); toast('Publishing has started. It takes a few minutes.', 'ok', { href: ghUrl('/actions/workflows/site.yml'), text: 'Watch it' }); });
@@ -785,7 +994,8 @@ async function route() {
   else if (h.startsWith('chapter-')) viewChapter(+h.slice(8));
   else if (h === 'videos') viewVideos();
   else if (h.startsWith('video-')) await viewVideo(h.slice(6));
-  else if (h === 'new-video') viewNewVideo();
+  else if (h === 'new-video') can('editor') ? viewNewVideo() : await viewDashboard();
+  else if (h === 'team') can('owner') ? await viewTeam() : await viewDashboard();
   else if (h === 'questions') viewQuestions();
   else if (h === 'site') viewSite();
   else if (h === 'publish') await viewPublish();

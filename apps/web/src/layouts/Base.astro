@@ -107,7 +107,7 @@ const glyphs = [['π', 8, 18], ['√', 82, 12], ['Σ', 70, 62], ['θ', 14, 70], 
     // Installable app with offline pages, on the real site only (not inside an embedded preview).
     try {
       const m = document.querySelector<HTMLLinkElement>('link[rel=manifest]');
-      if (m && 'serviceWorker' in navigator && location.protocol === 'https:' && window.top === window && /github\.io$|^localhost$/.test(location.hostname))
+      if (m && 'serviceWorker' in navigator && location.protocol === 'https:' && window.top === window && /github\.io$|(^|\.)360devrise\.online$|^localhost$/.test(location.hostname))
         addEventListener('load', () => navigator.serviceWorker.register(new URL('sw.js', m.href)).catch(() => {}));
     } catch {}
   </script>
